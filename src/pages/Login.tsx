@@ -5,6 +5,7 @@ import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { AuthLayout } from "@/components/AuthLayout";
 import { IconLock, IconLogIn, IconMail, IconQrCode } from "@/components/icons";
 import { QrScannerModal } from "@/components/QrScannerModal";
+import { GoogleGlyph } from "@/components/SocialAuthButtons";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -35,6 +36,11 @@ export default function Login() {
   const [error, setError] = useState<string | null>(null);
   const [info, setInfo] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  // Form email/mật khẩu là phụ — mặc định ẩn để không "dội" khách mới. Người
+  // đã có tài khoản bấm "Đăng nhập bằng email" để mở.
+  const [showEmail, setShowEmail] = useState(false);
+  const [oauthBusy, setOauthBusy] = useState(false);
+  const [oauthError, setOauthError] = useState<string | null>(null);
   const [scannerOpen, setScannerOpen] = useState(false);
 
   // Dòng họ demo (cấu hình động ở /admin) — cho khách xem thử TRƯỚC khi đăng
@@ -47,6 +53,26 @@ export default function Login() {
   // Nhiều dòng họ demo → nút "Xem thử" mở dòng họ đầu tiên.
   const demoClanId = demoClanIds?.[0];
 
+  // Đăng nhập bằng Google (1 chạm) — kênh chính. Sau OAuth quay lại đúng link
+  // khách muốn xem (next) hoặc /clans.
+  async function signInGoogle() {
+    track("login_click", { method: "google" });
+    setOauthError(null);
+    setOauthBusy(true);
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: {
+        redirectTo: next
+          ? `${window.location.origin}${next}`
+          : `${window.location.origin}/clans`,
+      },
+    });
+    // Thành công thì trình duyệt đang chuyển hướng; chỉ rơi vào đây khi lỗi.
+    if (error) {
+      setOauthError(error.message);
+      setOauthBusy(false);
+    }
+  }
 
   function onScan(text: string) {
     setScannerOpen(false);
@@ -70,57 +96,37 @@ export default function Login() {
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
-
-    if (busy) return;
-
     setError(null);
     setInfo(null);
     setBusy(true);
-
     try {
-      const normalizedEmail = email.trim();
-
       if (mode === "password") {
-        const { error: authError } = await supabase.auth.signInWithPassword({
-          email: normalizedEmail,
+        const { error } = await supabase.auth.signInWithPassword({
+          email,
           password,
         });
-
-        if (authError) {
-          setError(authError.message);
-          return;
+        if (error) setError(error.message);
+        else {
+          track("signed_in", { method: "password" });
+          navigate(next ?? "/");
         }
-
-        track("signed_in", { method: "password" });
-        navigate(next ?? "/");
       } else {
-        const { error: otpError } = await supabase.auth.signInWithOtp({
-          email: normalizedEmail,
+        const { error } = await supabase.auth.signInWithOtp({
+          email,
           options: {
             emailRedirectTo: `${window.location.origin}${next ?? "/clans"}`,
           },
         });
-
-        if (otpError) {
-          setError(otpError.message);
-          return;
+        if (error) setError(error.message);
+        else {
+          track("login_link_sent");
+          setInfo(t`Đã gửi liên kết đăng nhập. Kiểm tra email của bạn.`);
         }
-
-        track("login_link_sent");
-        setInfo(t`Đã gửi liên kết đăng nhập. Kiểm tra email của bạn.`);
       }
-    } catch (err) {
-      console.error("[Login] Authentication failed:", err);
-      setError(
-        err instanceof Error
-          ? err.message
-          : "Không thể kết nối để đăng nhập. Vui lòng kiểm tra mạng và thử lại.",
-      );
     } finally {
       setBusy(false);
     }
   }
-
 
   return (
     <AuthLayout
@@ -128,6 +134,36 @@ export default function Login() {
       subtitle={t`Xem cây gia phả và cùng vun đắp dòng họ của bạn.`}
     >
       <div className="space-y-5">
+        {/* Google — kênh chính, nút to, 1 chạm, không cần nhớ mật khẩu. */}
+        <div className="space-y-2">
+          {/* icon-audit: ok — logo Google là icon thương hiệu, không dùng bộ icon chung */}
+          <Button
+            type="button"
+            onClick={signInGoogle}
+            disabled={oauthBusy}
+            className="w-full text-base"
+          >
+            {oauthBusy ? (
+              t`Đang chuyển tới Google…`
+            ) : (
+              <span className="inline-flex items-center gap-2">
+                <span className="grid h-6 w-6 place-items-center rounded-full bg-white">
+                  <GoogleGlyph />
+                </span>
+                {t`Tiếp tục với Google`}
+              </span>
+            )}
+          </Button>
+          <p className="text-center text-sm text-muted-foreground">
+            {t`Nhanh & an toàn — không cần nhớ mật khẩu.`}
+          </p>
+          {oauthError && (
+            <Alert variant="destructive">
+              <AlertDescription>{oauthError}</AlertDescription>
+            </Alert>
+          )}
+        </div>
+
         {/* Xem thử gia phả mẫu — không cần đăng nhập. Cho khách mới thấy sản
             phẩm trước, rồi mới mời đăng nhập/đăng ký. */}
         {demoClanId && (
@@ -140,11 +176,20 @@ export default function Login() {
           </Link>
         )}
 
-        {/* Đăng nhập email/mật khẩu — phương thức mặc định. */}
-        <form
-          onSubmit={onSubmit}
-          className="space-y-5 border-t border-divider pt-5"
-        >
+        {/* Đăng nhập bằng email/mật khẩu — phụ, ẩn sau một nút gạt. */}
+        {!showEmail ? (
+          <button
+            type="button"
+            onClick={() => setShowEmail(true)}
+            className="block w-full text-center text-base text-primary hover:underline"
+          >
+            {t`Đăng nhập bằng email & mật khẩu`}
+          </button>
+        ) : (
+          <form
+            onSubmit={onSubmit}
+            className="space-y-5 border-t border-divider pt-5"
+          >
             <div className="space-y-2">
               <Label htmlFor="email" required>
                 Email
@@ -237,7 +282,8 @@ export default function Login() {
                 ? t`Đăng nhập bằng liên kết qua email`
                 : t`Dùng mật khẩu`}
             </button>
-        </form>
+          </form>
+        )}
 
         <p className="text-center text-base text-muted-foreground">
           {t`Chưa có tài khoản?`}{" "}
