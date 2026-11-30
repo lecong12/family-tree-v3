@@ -4,7 +4,7 @@ Web app SaaS đa-dòng-họ (multi-tenant) để quản lý và hiển thị gia
 
 Thiết kế chi tiết ở [`plan.md`](./plan.md) (kiến trúc, schema, RLS, design system, lịch âm, sự kiện). Mỗi tính năng lớn có plan riêng trong [`docs/`](./docs) (`plan-*.md`).
 
-## Tech stack.
+## Tech stack..
 
 | Lớp | Lựa chọn |
 |---|---|
