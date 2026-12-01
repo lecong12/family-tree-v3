@@ -247,7 +247,8 @@ export async function findOrCreateFamily(
   if (wifeId) query = query.eq("wife_id", wifeId);
   else query = query.is("wife_id", null);
 
-  const { data: existing } = await query.maybeSingle();
+  const { data: existing, error: lookupError } = await query.maybeSingle();
+  if (lookupError) throw new Error(lookupError.message);
   if (existing) return { id: existing.id };
 
   // Create new
