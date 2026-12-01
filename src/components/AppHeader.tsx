@@ -21,7 +21,7 @@ export function AppHeader() {
   return (
     <>
       <header className="border-b bg-background sticky top-0 z-30">
-        <div className="container max-w-4xl flex items-center justify-between gap-2 px-4 h-[64px]">
+        <div className="container max-w-4xl xl:max-w-6xl 2xl:max-w-7xl flex items-center justify-between gap-2 px-4 h-[64px]">
           <div className="flex items-center gap-1 shrink-0 xl:absolute xl:left-3 xl:top-3">
             {!isHome && (
               <button
