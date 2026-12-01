@@ -41,7 +41,7 @@ phủ một "ảnh nền mờ" lên mosaic (photomosaic) để nhìn xa ra hình
   thứ tự theo `position` lưu DB).
 - **Răng cưa**: mỗi cạnh chung giữa 2 mảnh có "lồi/lõm" xác định bằng hash cạnh
   (deterministic) → 2 mảnh kề luôn khớp. Vẽ bằng SVG path/`clipPath`.
-- **Sắp xếp**: mặc định theo đời (thế hệ) rồi tuổi → hàng trên là cụ, hàng dưới là cháu;
+- **Sắp xếp**: mặc định theo đời (thế hệ) rồi tuổi → hàng trên là cố, hàng dưới là cháu;
   tuỳ chọn: theo thời gian upload / kéo-thả tay (admin).
 - Render: **Canvas 2D** (không cần Three.js) cho xem + xuất PNG; chỉ nạp mảnh trong
   khung nhìn, thumbnail trước – ảnh gốc khi zoom.

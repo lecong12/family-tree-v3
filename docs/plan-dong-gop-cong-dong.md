@@ -71,7 +71,7 @@ Nguyên tắc phụ:
 
 - **Tổng quan (`Dashboard`)**: khối mới **"Cả nhà đang kể"** đặt *trên* "Tiến độ hoàn thiện" (cho ẩn/hiện qua "Tuỳ chỉnh trang chủ" sẵn có):
   - Dải số: *tuần này 23 lượt ghé · 5 người góp · 3 ký ức mới · 2 ảnh chờ nhận diện · 1 câu hỏi chưa ai trả lời*.
-  - Dòng hoạt động gần đây (ảnh nhỏ + "cháu Minh kể về cụ Tư · 2 giờ trước"), bấm vào mở đúng chỗ.
+  - Dòng hoạt động gần đây (ảnh nhỏ + "cháu Minh kể về cố Tư · 2 giờ trước"), bấm vào mở đúng chỗ.
   - Hàng việc admin: *4 dữ kiện chờ xác nhận* → `Contributions`.
   - Nút to: **"Gửi link mời góp"** và **"Đặt câu hỏi cho ông bà"**.
 - **Menu**: mục **"Cộng đồng"** (gộp Đóng góp + Câu hỏi + Ảnh nhận diện + Link đã gửi), badge số chờ xử lý.
@@ -108,11 +108,11 @@ Bộ mẫu theo tình huống — lời viết như **nhắn vào nhóm Zalo/Fac
 |---|---|---|
 | **Đây là ai?** | ảnh cũ, các mặt đánh số, "Cả nhà ơi, ai nhận ra người trong ảnh không?" + QR | "Cả nhà ơi 🙏 con mới tìm được tấm ảnh này trong album của ông, chụp khoảng năm {năm}. Con chỉ nhận ra được {2} người thôi. Ai biết những người còn lại là ai, làm nghề gì thì bấm vào link ghi giúp con với nha, không cần đăng ký đâu ạ 👇 {link}" |
 | **Hỏi ông bà** | chân dung bà + câu hỏi chữ to + nút ghi âm | "Cả nhà ơi, tuần này mình cùng hỏi {bà nội} một câu nha: “{câu hỏi}”. Ai đang ở gần bà thì hỏi giúp rồi bấm link ghi âm lại chừng một phút thôi, để con cháu ở xa cũng được nghe bà kể ❤️ {link}" |
-| **Hồ sơ còn thiếu** | chân dung + "Nhà mình mới biết được 8/14 điều về cụ" + danh sách ✓ / ○ | "Cả nhà ơi, con đang làm hồ sơ cho {cụ Tư} trong gia phả mà còn thiếu {nghề của cụ, ngày giỗ, một kỷ niệm về cụ}. Ai nhớ chút nào kể giúp con với, một câu thôi cũng quý lắm ạ. Con sẽ ghi tên người kể vào hồ sơ luôn 🙏 {link}" |
+| **Hồ sơ còn thiếu** | chân dung + "Nhà mình mới biết được 8/14 điều về cố" + danh sách ✓ / ○ | "Cả nhà ơi, con đang làm hồ sơ cho {cố Tư} trong gia phả mà còn thiếu {nghề của cố, ngày giỗ, một kỷ niệm về cố}. Ai nhớ chút nào kể giúp con với, một câu thôi cũng quý lắm ạ. Con sẽ ghi tên người kể vào hồ sơ luôn 🙏 {link}" |
 | **Kể về người này** | ảnh + tên + năm sinh–mất | "Sắp tới ngày giỗ {bà Năm} rồi. Ai còn nhớ kỷ niệm gì với bà, món bà hay nấu, câu bà hay dặn… thì kể lại giúp con nha, để mấy đứa nhỏ sau này còn biết về bà 👇 {link}" |
-| **Họ đang lớn lên** | 4 ô số: ký ức mới, người được nhận ra, người đã góp, số thế hệ | "Cảm ơn cả nhà nha! Tháng này nhà mình đã kể thêm được {12} chuyện và nhận ra {5} người trong ảnh cũ 🥰 Vẫn còn {6} cụ chưa có chuyện kể với {2} tấm ảnh chưa ai biết, ai rảnh thì vào giúp thêm nha {link}" |
-| **Ngày giỗ / tảo mộ** | ngày âm/dương + tên người | "Cả nhà ơi, {ngày} này là giỗ {cụ}. Ai có ảnh cũ hay chuyện về cụ thì gửi vào đây giúp con, hôm giỗ cả nhà cùng xem lại nha {link}" |
-| **Cảm ơn người góp** | "Cảm ơn {tên} đã kể chuyện về {cụ}" | "Cảm ơn {cô Hai} đã kể chuyện hồi cụ đi kéo xe ở Hải Phòng, con đọc mà xúc động quá 😭 Cả nhà vào đọc nha, ai biết thêm thì kể tiếp giúp con {link}" |
+| **Họ đang lớn lên** | 4 ô số: ký ức mới, người được nhận ra, người đã góp, số thế hệ | "Cảm ơn cả nhà nha! Tháng này nhà mình đã kể thêm được {12} chuyện và nhận ra {5} người trong ảnh cũ 🥰 Vẫn còn {6} cố chưa có chuyện kể với {2} tấm ảnh chưa ai biết, ai rảnh thì vào giúp thêm nha {link}" |
+| **Ngày giỗ / tảo mộ** | ngày âm/dương + tên người | "Cả nhà ơi, {ngày} này là giỗ {cố}. Ai có ảnh cũ hay chuyện về cố thì gửi vào đây giúp con, hôm giỗ cả nhà cùng xem lại nha {link}" |
+| **Cảm ơn người góp** | "Cảm ơn {tên} đã kể chuyện về {cố}" | "Cảm ơn {cô Hai} đã kể chuyện hồi cố đi kéo xe ở Hải Phòng, con đọc mà xúc động quá 😭 Cả nhà vào đọc nha, ai biết thêm thì kể tiếp giúp con {link}" |
 
 Ba giọng cho mỗi mẫu: **thân mật** (như trên — nhóm gia đình nhỏ), **lễ phép** (nhóm họ lớn, có các cụ: "Kính thưa các cụ, các ông bà, cô chú…", bỏ emoji), **ngắn** (Story / bình luận: một câu + link).
 
@@ -170,7 +170,7 @@ Một hồ sơ người được **chia thành các mảnh**. Mỗi người th�
 - Mảnh **ký ức**: duyệt nhiều cái cùng lúc, giữ cả, ghi rõ ai kể; hoặc "gộp thành một đoạn" (P4: nhờ Claude qua MCP soạn bản nháp từ các mảnh, admin sửa rồi duyệt).
 - Nút **"Hỏi lại người góp"** (trạng thái `needs_info` đã có) và **"Kêu gọi góp mảnh còn thiếu"** → ra mẫu chia sẻ "Hồ sơ còn thiếu" (4.3).
 - **Thanh tiến độ hồ sơ** "8/14 mảnh" hiện ở Chi tiết người, danh bạ, và "Tiến độ hoàn thiện" ở Tổng quan → admin biết hồ sơ nào cần kêu gọi.
-- Duyệt xong: ghi `audit_log`, người góp nhận thông báo "đóng góp của bạn đã được đưa vào hồ sơ cụ Tư", tên họ vào mục ghi công của hồ sơ.
+- Duyệt xong: ghi `audit_log`, người góp nhận thông báo "đóng góp của bạn đã được đưa vào hồ sơ cố Tư", tên họ vào mục ghi công của hồ sơ.
 
 **Dữ liệu**: không cần bảng mới cho dữ kiện — dùng `contributions` với `contribution_type = 'edit_person'` nhưng **mỗi bản ghi một mảnh** (`proposed_data = {field, value, source, confidence}`) thay vì cả hồ sơ, thêm cột `field text` + index `(person_id, field, status)` để gom nhanh. `apply_contribution` nhận một mảnh. Mảnh ký ức dùng `person_memories` với `kind` thêm `'fact_note'` + cột `topic` (nghề nghiệp, học vấn, …). Màn "Gom hồ sơ" đọc qua RPC `person_contribution_pieces(person_id)` trả về theo mảnh.
 

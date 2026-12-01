@@ -28,7 +28,7 @@ Scope `clan_id`; soft-delete `deleted_at`; `created_at/updated_at`; audit +
 RLS như persons (đọc: `is_clan_member`; sửa: `can_edit_clan`).
 - `id uuid pk`, `clan_id uuid` (cascade)
 - `kind` enum `resting_place_kind`: `grave | ashes_temple | columbarium | scattered | other`
-- `name text` — nhãn tự đặt, vd "Tháp họ Cao", "Mộ cụ Tổ" (tuỳ chọn)
+- `name text` — nhãn tự đặt, vd "Tháp họ Cao", "Mộ cố Tổ" (tuỳ chọn)
 - `location_name text` — nghĩa trang / tên chùa / tên cơ sở-tháp / nơi rải
 - `location_detail text` — lô–hàng–số (mộ) HOẶC ngăn/tầng/kệ/số hũ (tro cốt)
 - `address text` — địa chỉ

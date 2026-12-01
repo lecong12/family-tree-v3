@@ -340,7 +340,7 @@ cơ sở dữ liệu lưu; người Việt đọc `20/09/2026`.
 | Mốc thời gian có giờ (`created_at`…) | `formatDate()` / `formatDateTime()` | `20/09/2026`, `20/09/2026 14:05` |
 | Thời gian tương đối | `formatRelative()` | `3 ngày trước` |
 | Ngày của một **sự kiện** (dương hoặc âm) | `eventWhenText()` | `20/09/2026 (dương lịch)` · `Ngày 3 tháng 3 (ÂL)` |
-| Chỉ cần năm | `.slice(0, 4)` là được | `cụ Tường (1920–1998)` |
+| Chỉ cần năm | `.slice(0, 4)` là được | `cố Tường (1920–1998)` |
 
 ## Hai cái bẫy, đều đã sập
 
