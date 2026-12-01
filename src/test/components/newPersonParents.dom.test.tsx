@@ -153,4 +153,37 @@ describe("NewPersonForm parent selection", () => {
       "birth_family_id",
     );
   });
+
+  it("supports linking a single parent", async () => {
+    renderForm();
+    fireEvent.change(screen.getByTestId("person-name-input"), {
+      target: { value: "Nguyễn Văn Có Mẹ" },
+    });
+    fireEvent.click(
+      screen.getByRole("button", {
+        name: "Chọn cha/mẹ đã có (không bắt buộc)",
+      }),
+    );
+
+    const filters = await screen.findAllByPlaceholderText(
+      "Gõ tên để lọc (không cần dấu)",
+    );
+    fireEvent.change(filters[1], { target: { value: "Tran Thi Me" } });
+    fireEvent.click(await screen.findByText(mother.full_name));
+    fireEvent.click(screen.getByTestId("person-submit-button"));
+
+    await waitFor(() => {
+      expect(findOrCreateFamily).toHaveBeenCalledWith({
+        clanId: "clan-1",
+        partnerA: { id: mother.id, gender: "F" },
+        partnerB: null,
+      });
+      expect(createPerson).toHaveBeenCalledWith(
+        expect.objectContaining({
+          full_name: "Nguyễn Văn Có Mẹ",
+          birth_family_id: "birth-family-1",
+        }),
+      );
+    });
+  });
 });

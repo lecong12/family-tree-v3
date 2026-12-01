@@ -19286,3 +19286,79 @@ msgstr "Ý kiến"
 #: src/pages/ConnectAiAuthorize.tsx
 msgid "Yêu cầu kết nối không hợp lệ"
 msgstr "Yêu cầu kết nối không hợp lệ"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người cha đã chọn."
+msgstr "Không tìm thấy người cha đã chọn."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người mẹ đã chọn."
+msgstr "Không tìm thấy người mẹ đã chọn."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn cha hoặc mẹ trong danh sách."
+msgstr "Chọn cha hoặc mẹ trong danh sách."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Ẩn lựa chọn cha/mẹ"
+msgstr "Ẩn lựa chọn cha/mẹ"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn cha/mẹ đã có (không bắt buộc)"
+msgstr "Chọn cha/mẹ đã có (không bắt buộc)"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
+msgstr "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tải được danh sách người trong dòng họ."
+msgstr "Không tải được danh sách người trong dòng họ."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn người nam làm cha."
+msgstr "Chọn người nam làm cha."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nếu chưa rõ cha, có thể để trống."
+msgstr "Nếu chưa rõ cha, có thể để trống."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tải được danh sách người."
+msgstr "Không tải được danh sách người."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người cha phù hợp."
+msgstr "Không tìm thấy người cha phù hợp."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nhập tên để tìm cha."
+msgstr "Nhập tên để tìm cha."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Bỏ chọn cha"
+msgstr "Bỏ chọn cha"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn người nữ làm mẹ."
+msgstr "Chọn người nữ làm mẹ."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nếu chưa rõ mẹ, có thể để trống."
+msgstr "Nếu chưa rõ mẹ, có thể để trống."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người mẹ phù hợp."
+msgstr "Không tìm thấy người mẹ phù hợp."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nhập tên để tìm mẹ."
+msgstr "Nhập tên để tìm mẹ."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Bỏ chọn mẹ"
+msgstr "Bỏ chọn mẹ"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."
+msgstr "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."

@@ -19286,3 +19286,79 @@ msgstr "Opinion"
 #: src/pages/ConnectAiAuthorize.tsx
 msgid "Yêu cầu kết nối không hợp lệ"
 msgstr "Invalid connection request"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người cha đã chọn."
+msgstr "The selected father could not be found."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người mẹ đã chọn."
+msgstr "The selected mother could not be found."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn cha hoặc mẹ trong danh sách."
+msgstr "Select a father or mother from the list."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Ẩn lựa chọn cha/mẹ"
+msgstr "Hide parent selection"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn cha/mẹ đã có (không bắt buộc)"
+msgstr "Choose existing parents (optional)"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
+msgstr "Search for a father or mother in the clan. Choose one or both, or leave blank and add them later."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tải được danh sách người trong dòng họ."
+msgstr "Could not load people in this clan."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn người nam làm cha."
+msgstr "Choose a male person as the father."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nếu chưa rõ cha, có thể để trống."
+msgstr "Leave blank if the father is unknown."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tải được danh sách người."
+msgstr "Could not load the people list."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người cha phù hợp."
+msgstr "No matching father found."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nhập tên để tìm cha."
+msgstr "Type a name to find the father."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Bỏ chọn cha"
+msgstr "Clear father selection"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn người nữ làm mẹ."
+msgstr "Choose a female person as the mother."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nếu chưa rõ mẹ, có thể để trống."
+msgstr "Leave blank if the mother is unknown."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người mẹ phù hợp."
+msgstr "No matching mother found."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nhập tên để tìm mẹ."
+msgstr "Type a name to find the mother."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Bỏ chọn mẹ"
+msgstr "Clear mother selection"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."
+msgstr "Add one person to the clan and optionally choose existing parents."
