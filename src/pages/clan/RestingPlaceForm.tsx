@@ -307,7 +307,7 @@ export default function RestingPlaceForm({
               icon={<IconGrave />}
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder={t`vd: Mộ cụ Tổ, Tháp họ Cao`}
+              placeholder={t`vd: Mộ cố Tổ, Tháp họ Cao`}
               maxLength={200}
             />
           </div>

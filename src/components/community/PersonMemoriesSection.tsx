@@ -175,7 +175,7 @@ export function PersonMemoriesSection({
                     { label: "Ngày giỗ (âm lịch)", done: !!facts.death_anniv_lunar_day },
                     { label: "Quê quán", done: !!facts.birth_place },
                     { label: "Nơi an táng", done: !!facts.burial_place },
-                    { label: "Một kỷ niệm về cụ", done: visibleCount > 0 },
+                    { label: "Một kỷ niệm về cố", done: visibleCount > 0 },
                   ],
                 },
               }

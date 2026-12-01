@@ -181,7 +181,7 @@ export function computeNextSteps(
     gaps.push({
       kind: "gap",
       id: "graves",
-      title: t`Ghi nơi an nghỉ của các cụ`,
+      title: t`Ghi nơi an nghỉ của các cố`,
       hint: t`Mộ phần, chỉ đường, ảnh mộ`,
       to: "graves",
     });

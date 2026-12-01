@@ -430,7 +430,7 @@ export function ContributeDialog({
                     )}
                     <p className="text-xs text-muted-foreground italic">
                       <Trans>
-                        Để thêm thông tin tiểu sử (cụ làm gì, sống ở đâu…),
+                        Để thêm thông tin tiểu sử (cố làm gì, sống ở đâu…),
                         chuyển sang tab{" "}
                       </Trans>
                       <span className="font-medium">{t`Bổ sung tiểu sử`}</span>.
@@ -444,7 +444,7 @@ export function ContributeDialog({
                       value={noteAddition}
                       onChange={(e) => setNoteAddition(e.target.value)}
                       rows={5}
-                      placeholder={t`Cụ từng làm hương trưởng làng X từ 1932 đến 1945…`}
+                      placeholder={t`Cố từng làm hương trưởng làng X từ 1932 đến 1945…`}
                       className="text-sm"
                     />
                   </Field>

@@ -106,7 +106,7 @@ export function parentsOf(idx: RelationsIndex, id: string): Parents {
   };
 }
 
-/** Dòng cha: cha, ông, cụ, kỵ… (tối đa `max` đời). Dừng khi không còn cha ghi nhận. */
+/** Dòng cha: cha, ông, cố, vãi… (tối đa `max` đời). Dừng khi không còn cha ghi nhận. */
 export function paternalLine(
   idx: RelationsIndex,
   id: string,
@@ -240,7 +240,7 @@ export function descendantSummary(rows: DescendantRow[]): string {
   return parts.join(", ");
 }
 
-/** Nhãn dòng cha theo thứ bậc: cha, ông, cụ, kỵ, rồi "tiên tổ đời N". */
+/** Nhãn dòng cha theo thứ bậc: cha, ông, cố, vãi, rồi "tiên tổ đời N". */
 export function ancestorLabel(level: number): string {
   switch (level) {
     case 1:
@@ -248,9 +248,9 @@ export function ancestorLabel(level: number): string {
     case 2:
       return t`Ông`;
     case 3:
-      return t`Cụ`;
+      return t`Cố`;
     case 4:
-      return t`Kỵ`;
+      return t`Vãi`;
     default:
       return t`Tiên tổ (${level} đời trên)`;
   }
@@ -261,7 +261,7 @@ export interface RelationsReport {
   focal: RelPerson;
   /** Đời hiển thị (đã trừ độ lệch đời của dòng họ). */
   generation: number | null;
-  /** Dòng cha: cha, ông, cụ, kỵ… */
+  /** Dòng cha: cha, ông, cố, vãi… */
   line: RelPerson[];
   mother: RelPerson | null;
   spouses: RelPerson[];

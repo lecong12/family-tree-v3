@@ -595,7 +595,7 @@ export const SUGGESTED_QUESTIONS: string[] = [
   "Lời dặn nào của ông bà tổ tiên mà ông/bà nhớ nhất?",
   "Thời chiến tranh gia đình mình đã sống ra sao?",
   "Ông/bà có biết vì sao họ mình về sống ở quê này không?",
-  "Cụ cao nhất mà ông/bà còn nhớ tên là ai, cụ là người thế nào?",
+  "Cố cao nhất mà ông/bà còn nhớ tên là ai, cố là người thế nào?",
   "Có bài hát, câu ca dao nào ông/bà hay hát cho con cháu?",
 ];
 

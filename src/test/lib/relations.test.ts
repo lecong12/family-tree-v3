@@ -38,10 +38,10 @@ const fam = (id: string, h: string | null, w: string | null, order: number | nul
   created_at: null,
 });
 
-// Kỵ → Cụ → Ông → Cha → A; A có vợ W; A có con C1, C2; C1 có con D1.
+// Vãi → Cố → Ông → Cha → A; A có vợ W; A có con C1, C2; C1 có con D1.
 const persons = [
-  person("ky", "Kỵ"),
-  person("cu", "Cụ", { birth_family_id: "f-ky" }),
+  person("ky", "Vãi"),
+  person("cu", "Cố", { birth_family_id: "f-ky" }),
   person("ong", "Ông", { birth_family_id: "f-cu" }),
   person("cha", "Cha", { birth_family_id: "f-ong" }),
   person("mecha", "Mẹ", { gender: "F" }),
@@ -64,10 +64,11 @@ const families = [
 const idx = buildRelationsIndex(persons, families);
 
 describe("relations", () => {
-  it("dòng cha: cha, ông, cụ, kỵ", () => {
+  it("dòng cha: cha, ông, cố, vãi", () => {
     expect(paternalLine(idx, "a").map((p) => p.id)).toEqual(["cha", "ong", "cu", "ky"]);
     expect(ancestorLabel(1)).toBe("Cha");
-    expect(ancestorLabel(4)).toBe("Kỵ");
+    expect(ancestorLabel(3)).toBe("Cố");
+    expect(ancestorLabel(4)).toBe("Vãi");
     expect(ancestorLabel(6)).toContain("6");
   });
 

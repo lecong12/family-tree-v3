@@ -925,7 +925,7 @@ export default function People() {
               facts: [
                 ...personFacts(invitePerson),
                 {
-                  label: t`Một kỷ niệm về cụ`,
+                  label: t`Một kỷ niệm về cố`,
                   done: (communityInfo?.get(invitePerson.id)?.total ?? 0) > 0,
                 },
               ],

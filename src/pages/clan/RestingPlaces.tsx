@@ -109,7 +109,7 @@ export default function RestingPlaces() {
       <PageHeader
         icon={<IconGrave className="h-7 w-7" />}
         title={t`Mộ phần & tro cốt`}
-        description={t`Nơi an nghỉ của các cụ: mộ phần, tro cốt gửi chùa / tháp họ.`}
+        description={t`Nơi an nghỉ của các cố: mộ phần, tro cốt gửi chùa / tháp họ.`}
       />
       <FabGroup
         label={t`Thêm`}

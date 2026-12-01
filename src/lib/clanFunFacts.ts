@@ -99,7 +99,7 @@ export function computeClanFunFacts(opts: {
       id: "oldest",
       icon: "🕯️",
       stat: `${oldest.age} tuổi`,
-      text: `Người thọ nhất họ ta là cụ ${oldest.p.full_name}, hưởng thọ ${oldest.age} tuổi.`,
+      text: `Người thọ nhất họ ta là ${oldest.p.full_name}, hưởng thọ ${oldest.age} tuổi.`,
     });
   }
 
@@ -133,7 +133,7 @@ export function computeClanFunFacts(opts: {
       icon: "👶",
       stat: `${topFam.count} người con`,
       text: parent
-        ? `Cụ ${parent.full_name} là người đông con nhất họ: ${topFam.count} người con.`
+        ? `${parent.full_name} là người đông con nhất họ: ${topFam.count} người con.`
         : `Gia đình đông con nhất họ có ${topFam.count} người con.`,
     });
   }

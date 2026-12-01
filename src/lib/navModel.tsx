@@ -503,7 +503,7 @@ export function buildSections(
       communityItems.push({
         to: `/clans/${clanId}/graves`,
         label: t`Mộ phần & tro cốt`,
-        hint: t`Nơi an nghỉ của các cụ, chỉ đường.`,
+        hint: t`Nơi an nghỉ của các cố, chỉ đường.`,
         icon: <IconGrave className={ic} />,
       });
     }

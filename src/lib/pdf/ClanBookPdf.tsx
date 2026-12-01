@@ -1154,7 +1154,7 @@ export function ClanBookPdf({ clan, data, include, photoByPersonId, coverByItemI
           <SectionTitle id="sec-mophan" style={[styles.h1, serifStyle()]}>Mộ phần & tro cốt</SectionTitle>
           <View style={styles.h1Underline} />
           <Text style={styles.intro}>
-            Nơi an nghỉ của các cụ: mộ phần, tro cốt gửi chùa / tháp họ.
+            Nơi an nghỉ của các cố: mộ phần, tro cốt gửi chùa / tháp họ.
           </Text>
           {chunk(data.restingPlaces, 3).map((row, i) => (
             <View key={i} style={styles.cardRow} wrap={false}>

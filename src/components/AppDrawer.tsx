@@ -163,7 +163,7 @@ export function AppDrawer({ open, onClose }: Props) {
               value={menuQuery}
               onChange={(e) => setMenuQuery(e.target.value)}
               placeholder={t`Tìm trong menu…`}
-              className="h-10 w-full rounded-md border-0 bg-muted/60 pl-8 pr-8 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="h-10 w-full rounded-md border-0 bg-muted/60 pl-8 pr-8 text-[12px] outline-none focus-visible:ring-2 focus-visible:ring-ring"
             />
             {menuQuery && (
               <button
@@ -180,7 +180,7 @@ export function AppDrawer({ open, onClose }: Props) {
 
         <nav className="flex-1 overflow-y-auto py-2">
           {needle && visibleSections.length === 0 && (
-            <p className="px-4 py-3 text-sm text-muted-foreground">
+            <p className="px-4 py-3 text-[12px] text-muted-foreground">
               <Trans>Không có mục nào khớp "{menuQuery}".</Trans>
             </p>
           )}
@@ -229,7 +229,7 @@ export function AppDrawer({ open, onClose }: Props) {
                           onClick={() => pick()}
                           className={({ isActive }) =>
                             cn(
-                              "flex items-center gap-3 px-4 py-2.5 text-sm",
+                              "flex items-center gap-3 px-4 py-2.5 text-[12px]",
                               isItemActive(
                                 item.to,
                                 location,
@@ -280,7 +280,7 @@ export function AppDrawer({ open, onClose }: Props) {
                   {initialOf(profile.display_name ?? user?.email ?? "?")}
                 </div>
                 <div className="min-w-0">
-                  <p className="text-sm font-medium truncate">
+                  <p className="text-[12px] font-medium truncate">
                     {profile.display_name ?? user?.email ?? "—"}
                     {profile.is_platform_admin && (
                       <span
@@ -312,7 +312,7 @@ export function AppDrawer({ open, onClose }: Props) {
           ) : (
             <Button
               variant="outline"
-              className="w-full"
+              className="w-full text-[12px]"
               onClick={() => {
                 onClose();
                 void signOutAndClearCache();

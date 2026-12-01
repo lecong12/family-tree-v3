@@ -2,7 +2,7 @@
 status: published
 title: "Cách xưng hô họ hàng trong gia đình Việt: bác, chú, cô, cậu, dì"
 short: Cách xưng hô họ hàng
-description: "Bảng cách xưng hô họ hàng của người Việt: bác, chú, cô, cậu, dì, thím, mợ, dượng, anh chị em họ, và các đời trên dưới như ông bà, cụ, kỵ, cháu, chắt, chít; khác biệt giữa miền Bắc, Trung, Nam."
+description: "Bảng cách xưng hô họ hàng của người Việt: bác, chú, cô, cậu, dì, thím, mợ, dượng, anh chị em họ, và các đời trên dưới như ông bà, cố, vãi, cháu, chắt, chít; khác biệt giữa miền Bắc, Trung, Nam."
 updated: 2026-11-15
 category: dong_ho_hoc
 tags:
@@ -17,8 +17,8 @@ faq:
     a: Thường gọi là dì; một số vùng ở miền Bắc gọi chị gái của mẹ là bác. Cách gọi thay đổi theo gia đình và vùng miền.
   - q: Con của anh chị em họ gọi là gì?
     a: Con của anh chị em họ thuộc đời cháu so với mình nên thường gọi là cháu (cháu họ). Cách gọi cụ thể phụ thuộc đời và tuổi.
-  - q: Cụ và kỵ khác nhau thế nào?
-    a: Cụ là ông bà của cha mẹ mình (cụ ông, cụ bà); kỵ là cha mẹ của cụ, tức cao hơn một đời nữa.
+  - q: Cố và vãi khác nhau thế nào?
+    a: Cố là ông bà của cha mẹ mình (cố ông, cố bà); vãi là cha mẹ của cố, tức cao hơn một đời nữa.
   - q: Chồng của cô gọi là gì?
     a: Thường gọi là dượng; một số vùng gọi là chú. Chồng của dì cũng gọi tương tự.
 related:
@@ -58,10 +58,10 @@ related:
 
 ## Các đời trên và dưới
 
-<p><strong>Tính từ mình lên trên: cha mẹ, ông bà, cụ, kỵ; tính xuống dưới: con, cháu, chắt, chít.</strong></p>
+<p><strong>Tính từ mình lên trên: cha mẹ, ông bà, cố, vãi; tính xuống dưới: con, cháu, chắt, chít.</strong></p>
 <ul>
-<li>Ông bà của cha mẹ mình: <strong>cụ</strong> (cụ ông, cụ bà)</li>
-<li>Cha mẹ của cụ: <strong>kỵ</strong></li>
+<li>Ông bà của cha mẹ mình: <strong>cố</strong> (cố ông, cố bà)</li>
+<li>Cha mẹ của cố: <strong>vãi</strong></li>
 <li>Con của con: <strong>cháu</strong>; con của cháu: <strong>chắt</strong>; con của chắt: <strong>chít</strong></li>
 </ul>
 <p>Các đời cao hơn nữa thường gọi chung là tiên tổ hoặc ghi rõ số đời trong gia phả.</p>

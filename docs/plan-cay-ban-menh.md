@@ -24,7 +24,7 @@ tạo áp lực:
 phạt, không có cây héo/gãy**. Người trẻ có thêm yếu tố "wow" để chia sẻ.
 
 ### Nguyên tắc cứng
-1. **Cây thuộc về NGƯỜI trong cây (`person_id`), không thuộc tài khoản.** Cụ đã mất và
+1. **Cây thuộc về NGƯỜI trong cây (`person_id`), không thuộc tài khoản.** Cố đã mất và
    em bé chưa có tài khoản vẫn có cây. Khu vườn tự có sẵn mọi người trong cây.
 2. **Không bắt làm gì.** Bỏ app một năm cây vẫn khoẻ và đúng tuổi.
 3. **Không phạt, không điểm sinh trưởng.** Người dùng không bao giờ thấy "cây của bạn

@@ -71,7 +71,7 @@ Tín chủ con là: ... cùng toàn gia quyến ngụ tại: ...
   
 Thành tâm sửa biện hương hoa, lễ vật, trà quả, xin kính cáo tới chư vị Tôn thần và gia tiên. Nay gia đình chúng con đã hoàn tất việc sắm sửa, thiết lập bàn thờ. Chúng con kính mời ngài Bản gia Thổ Công, Táo Quân, Long Mạch giáng lâm trước án chứng giám lòng thành.
   
-Chúng con kính mời các cụ Tổ khảo, Tổ tỷ, chư vị Hương linh nội ngoại họ... thương xót con cháu, giáng lâm án tọa, thọ hưởng lễ vật. Cúi xin các ngài che chở, phù hộ độ trì cho toàn gia quyến chúng con luôn được bình an, sức khỏe dồi dào, gia đạo hưng vượng.
+Chúng con kính mời các cố Tổ khảo, Tổ tỷ, chư vị Hương linh nội ngoại họ... thương xót con cháu, giáng lâm án tọa, thọ hưởng lễ vật. Cúi xin các ngài che chở, phù hộ độ trì cho toàn gia quyến chúng con luôn được bình an, sức khỏe dồi dào, gia đạo hưng vượng.
   
 Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.  
 Nam mô A Di Đà Phật! (3 lần)
