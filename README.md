@@ -149,3 +149,4 @@ Dữ liệu gia phả lịch sử và bài Sổ tay Văn hoá nằm ở repo ri�
 Mỗi tính năng phải kèm test (Vitest unit + RLS integration): chưa có test = chưa xong.
 
 Commit messages dùng [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `chore:`, `docs:`, `test:`.
+Đã chuyển sang nhánh Develop để phát triển app
