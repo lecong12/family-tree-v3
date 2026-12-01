@@ -11,6 +11,21 @@ export default {
       screens: { "2xl": "1280px" },
     },
     extend: {
+      fontSize: {
+        xs: ["calc(0.75rem - 1pt)", { lineHeight: "1rem" }],
+        sm: ["calc(0.875rem - 1pt)", { lineHeight: "1.25rem" }],
+        base: ["16px", { lineHeight: "1.5rem" }],
+        lg: ["calc(1.125rem - 1pt)", { lineHeight: "1.75rem" }],
+        xl: ["calc(1.25rem - 1pt)", { lineHeight: "1.75rem" }],
+        "2xl": ["calc(1.5rem - 1pt)", { lineHeight: "2rem" }],
+        "3xl": ["calc(1.875rem - 1pt)", { lineHeight: "2.25rem" }],
+        "4xl": ["calc(2.25rem - 1pt)", { lineHeight: "2.5rem" }],
+        "5xl": ["calc(3rem - 1pt)", { lineHeight: "1" }],
+        "6xl": ["calc(3.75rem - 1pt)", { lineHeight: "1" }],
+        "7xl": ["calc(4.5rem - 1pt)", { lineHeight: "1" }],
+        "8xl": ["calc(6rem - 1pt)", { lineHeight: "1" }],
+        "9xl": ["calc(8rem - 1pt)", { lineHeight: "1" }],
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

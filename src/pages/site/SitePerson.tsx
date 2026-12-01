@@ -189,7 +189,7 @@ export default function SitePerson() {
             <span className="rounded-full border px-3 py-0.5 text-muted-foreground">{t`Đã mất`}</span>
             <span className="rounded-full border px-3 py-0.5 text-muted-foreground">{person.gender === "M" ? t`Nam` : t`Nữ`}</span>
           </div>
-          <h1 className="clan-name break-words text-[clamp(1.875rem,5vw,2.75rem)] font-bold leading-tight [overflow-wrap:anywhere]">{person.full_name}</h1>
+          <h1 className="clan-name break-words text-[clamp(calc(1.875rem_-_1pt),calc(5vw_-_1pt),calc(2.75rem_-_1pt))] font-bold leading-tight [overflow-wrap:anywhere]">{person.full_name}</h1>
           {(alias || lifespan) && <p className="mt-1.5 text-lg text-muted-foreground">{[alias, lifespan].filter(Boolean).join(" · ")}</p>}
           <div className="mt-5 flex flex-wrap gap-2.5">
             <Button asChild size="sm" className="px-3 text-sm">
@@ -273,7 +273,7 @@ export default function SitePerson() {
               <div className="flex flex-col gap-3">
                 {stories.map((m) => (
                   <blockquote key={m.id} className="rounded-2xl border bg-card px-5 py-4">
-                    <p className="mb-2 line-clamp-4 break-words font-serif text-[17px] leading-7">{m.body}</p>
+                    <p className="mb-2 line-clamp-4 break-words font-serif text-[calc(17px_-_1pt)] leading-7">{m.body}</p>
                     <footer className="text-sm text-muted-foreground">{[m.author_name, m.author_relation].filter(Boolean).join(" · ") || t`Người thân`}</footer>
                   </blockquote>
                 ))}

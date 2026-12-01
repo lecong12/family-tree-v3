@@ -154,6 +154,7 @@
     @apply bg-background text-foreground antialiased;
     font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto,
       sans-serif;
+    font-size: calc(1rem - 1pt);
     line-height: 1.6;
     /* iOS Safari ignores user-scalable=no since iOS 10, so the
        viewport meta alone can't block pinch-zoom. Disabling pinch
@@ -266,7 +267,7 @@
    cream against the darker cards. */
 .f3 svg.main_svg .card-text text {
   font-family: var(--tree-name-font, "Playfair Display"), "Noto Serif", Georgia, serif;
-  font-size: 13px;
+  font-size: calc(13px - 1pt);
   font-weight: 600;
   fill: var(--tree-card-text);
 }
@@ -578,7 +579,7 @@ html[data-bg="on"] aside.bg-background {
 .read-view label {
   color: hsl(var(--muted-foreground));
   font-weight: 400;
-  font-size: 0.875rem;
+  font-size: calc(0.875rem - 1pt);
 }
 /* Dòng trống: nhãn + đúng một ô đang hiện placeholder (chưa nhập) → ẩn cả dòng. */
 .read-view div:has(> label + input:placeholder-shown),
@@ -602,7 +603,7 @@ html[data-bg="on"] aside.bg-background {
   background: transparent !important;
   padding-left: 0 !important;
   color: hsl(var(--foreground));
-  font-size: 1rem;
+  font-size: calc(1rem - 1pt);
 }
 /* Nút chọn kiểu "Thu / Chi" (SegmentedButton): chỉ giữ lựa chọn đang bật. */
 .read-view [role="group"] button[aria-pressed="false"] {
@@ -691,7 +692,7 @@ div[data-color-mode] .w-md-editor {
 .big-md .w-md-editor-preview { background-color: transparent; color: hsl(var(--foreground)); }
 .big-md .w-md-editor-text-input::placeholder { color: hsl(var(--muted-foreground)); opacity: 1; }
 .big-md .w-md-editor-text-pre > code,
-.big-md .w-md-editor-text-input { font-family: inherit !important; font-size: 15px !important; line-height: 1.6 !important; }
+.big-md .w-md-editor-text-input { font-family: inherit !important; font-size: 16px !important; line-height: 1.6 !important; }
 .big-md .w-md-editor-preview { box-shadow: inset 1px 0 0 hsl(var(--border)); }
 .wmde-markdown { background-color: transparent !important; color: hsl(var(--foreground)) !important; font-family: inherit; }
 .wmde-markdown a { color: hsl(var(--primary)); }

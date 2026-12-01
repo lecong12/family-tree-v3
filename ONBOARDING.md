@@ -82,7 +82,7 @@ node mcp-server/build.mjs    # build thử máy chủ MCP
 - **Schema**: migration forward-only, prefix timestamp; sửa schema/policy phải kèm test RLS.
 - **Dữ liệu tách khỏi code**: dữ liệu gia phả lịch sử và bài Sổ tay nằm ở repo riêng `family-tree-data`, không commit
   vào repo này.
-- **UI**: giữ icon, phông, màu rượu vang của web. Trang cấp cao dùng `max-w-4xl py-6 px-4 space-y-6`; nút mặc định size default, icon `h-4 w-4 mr-1.5`.
+- **UI**: giữ icon, phông, màu rượu vang của web. Nội dung trong dòng họ mở rộng theo desktop: `max-w-4xl xl:max-w-6xl 2xl:max-w-7xl`; trang cấp cao dùng `py-6 px-4 space-y-6`. Nút mặc định size default, icon `h-4 w-4 mr-1.5`.
 - **Email**: HTML dựng inline trong edge function (như `notify-events`), không dùng React Email.
 - **Nhập số lượng lớn** (dòng họ lịch sử): làm theo lô nhẹ để không nghẽn server; audit/version/RLS đã tối ưu, log chỉ
   giữ 30 ngày.

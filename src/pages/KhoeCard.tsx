@@ -68,7 +68,7 @@ function CardImage({
         {title}
       </div>
       {subtitle && (
-        <div className="line-clamp-3 break-words text-[15px] opacity-90">
+        <div className="line-clamp-3 break-words text-[calc(15px_-_1pt)] opacity-90">
           {subtitle}
         </div>
       )}

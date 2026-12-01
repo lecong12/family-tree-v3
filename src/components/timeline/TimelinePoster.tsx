@@ -436,7 +436,7 @@ function EraNote({ era, i }: { era?: MilestoneContext | null; i: number }) {
     >
       <div className="mb-1 flex items-center gap-1.5">
         <TimelineIcon name={era.iconKey} className="h-5 w-5 shrink-0" />
-        <p className="font-serif text-[13px] font-bold leading-tight" style={{ color: th.noteInk }}>
+        <p className="font-serif text-[calc(13px_-_1pt)] font-bold leading-tight" style={{ color: th.noteInk }}>
           {era.title}
         </p>
       </div>

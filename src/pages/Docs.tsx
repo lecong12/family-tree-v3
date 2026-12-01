@@ -182,7 +182,7 @@ function DocArticleContent({ article }: { article: DocArticle }) {
         kicker={sectionLabelOf(article.slug)}
         title={article.title}
       />
-      <div className="mt-5 text-[17px] leading-8 sm:text-lg">
+      <div className="mt-5 text-[calc(17px_-_1pt)] leading-8 sm:text-lg">
         <article.Body />
       </div>
     </Article>

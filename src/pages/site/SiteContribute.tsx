@@ -42,7 +42,7 @@ export default function SiteContribute() {
       <section className="border-b bg-card">
         <div className="container max-w-6xl py-12">
           <div className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">{t`Cùng góp`}</div>
-          <h1 className="clan-name my-3 break-words text-[clamp(1.75rem,4.5vw,2.75rem)] font-bold leading-tight [text-wrap:balance]">{title}</h1>
+          <h1 className="clan-name my-3 break-words text-[clamp(calc(1.75rem_-_1pt),calc(4.5vw_-_1pt),calc(2.75rem_-_1pt))] font-bold leading-tight [text-wrap:balance]">{title}</h1>
           <p className="max-w-2xl text-lg text-muted-foreground">
             {mode === "hoi"
               ? t`Chọn một câu hỏi, bấm Trả lời rồi viết (hoặc nói bằng micro trên bàn phím điện thoại). Không cần đăng ký.`

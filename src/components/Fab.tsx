@@ -8,9 +8,9 @@ import type { PanelId, PanelParams } from "@/components/panel/usePanel";
 
 import { t } from "@lingui/core/macro";
 /** Vị trí chung của Fab / FabGroup (góc dưới phải, xem chú thích bên dưới). */
-/** Mép phải của cột nút nổi trên desktop: thẳng với khung nội dung, né khung chat gắn phải. */
+/** Mép phải của cột nút nổi: thẳng với khung nội dung responsive, né khung chat gắn phải. */
 export const FAB_RIGHT_LG =
-  "lg:right-[max(calc(1rem_+_var(--ai-dock-w,0px)),calc((100vw_-_74rem_-_var(--ai-dock-w,0px))/2_+_1rem_+_var(--ai-dock-w,0px)))]";
+  "lg:right-[max(calc(1rem_+_var(--ai-dock-w,0px)),calc((100vw_-_74rem_-_var(--ai-dock-w,0px))/2_+_1rem_+_var(--ai-dock-w,0px)))] xl:right-[max(calc(1rem_+_var(--ai-dock-w,0px)),calc((100vw_-_90rem_-_var(--ai-dock-w,0px))/2_+_1rem_+_var(--ai-dock-w,0px)))] 2xl:right-[max(calc(1rem_+_var(--ai-dock-w,0px)),calc((100vw_-_98rem_-_var(--ai-dock-w,0px))/2_+_1rem_+_var(--ai-dock-w,0px)))]";
 
 /**
  * Điện thoại: cách mép trên thanh tab dưới 1rem — thanh tab tự khai báo chiều cao qua `--tabbar-h` khi đang hiện
@@ -29,8 +29,8 @@ export const FAB_HIDDEN =
  * nút này. Desktop: sát đáy (bottom-6); nút "Trợ lý" và linh vật nằm cao hơn nó. Dưới dialog (z-50) nên
  * không che hộp thoại.
  *
- * Desktop: căn mép phải theo khung nội dung (max-w-4xl = 56rem, nằm bên phải
- * thanh menu rộng 18rem, lề 1rem) thay vì dính mép cửa sổ.
+ * Desktop: căn mép phải theo khung nội dung responsive (56rem / 72rem / 80rem
+ * từ lg / xl / 2xl), nằm bên phải thanh menu rộng 18rem, thay vì dính mép cửa sổ.
  *
  * Truyền `to` (liên kết) hoặc `onClick` (mở form). `active` = đang mở form →
  * hiện dấu X.

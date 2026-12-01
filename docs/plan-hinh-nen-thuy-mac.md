@@ -13,7 +13,8 @@ nhớ lựa chọn. **Không được làm giảm khả năng đọc** — đây
   khoá `family-tree:theme`, có `subscribeTheme`; UI chọn ở `Account.tsx` (`ThemeToggle`) + nút nhanh
   `ThemeQuickToggle` ở header.
 - Nền trang là `bg-background` đặc trên `<div>` của `ClanLayout` / header; nội dung là các thẻ `bg-card`
-  đặc, container `max-w-4xl` ⇒ trên laptop hình nền chỉ lộ ra **hai bên lề và khe giữa các thẻ**.
+  đặc, container dòng họ mở rộng theo màn hình (`max-w-4xl`, `xl:max-w-6xl`, `2xl:max-w-7xl`) ⇒ trên laptop
+  hình nền chỉ lộ ra **hai bên lề và khe giữa các thẻ**.
 - Đã có `public/textures/*.svg` (hoạ tiết lặp, dùng cho khung ảnh) và `public/watermarks/*.png` — là
   tiền lệ cho việc phục vụ asset tĩnh; chưa có cơ chế "hình nền toàn app".
 - Menu trái cố định 288px (`lg:pl-72`), có thể ẩn bằng ☰ (`lib/sidebarHidden.ts`).

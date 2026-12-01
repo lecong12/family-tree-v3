@@ -158,7 +158,7 @@ export function ClanLayout() {
         <MilestoneWatcher clanId={clan.id} />
       )}
       <header className="border-b bg-background sticky top-0 z-30">
-        <div className="container max-w-4xl flex items-center justify-between gap-3 px-4 h-[64px]">
+        <div className="container max-w-4xl xl:max-w-6xl 2xl:max-w-7xl flex items-center justify-between gap-3 px-4 h-[64px]">
           <div className="flex items-center gap-1 shrink-0 xl:absolute xl:left-3 xl:top-3">
             <button
               type="button"
@@ -197,7 +197,7 @@ export function ClanLayout() {
 
       <AppDrawer open={drawerOpen} onClose={() => setDrawerOpen(false)} />
 
-      <main className="container max-w-4xl py-6 px-4 overflow-x-clip">
+      <main className="container max-w-4xl xl:max-w-6xl 2xl:max-w-7xl py-6 px-4 overflow-x-clip">
         {/* Suspense riêng cho vùng nội dung → chuyển tab (trang con lazy) chỉ
             hiện spinner ở đây, GIỮ NGUYÊN thanh nav trên/dưới. */}
         <Suspense fallback={<LoadingState className="min-h-[50vh]" />}>

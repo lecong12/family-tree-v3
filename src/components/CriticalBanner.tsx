@@ -68,7 +68,7 @@ export function CriticalBanner() {
       role="alert"
       className="border-b bg-destructive/10 border-destructive/30 text-destructive-foreground lg:pl-72"
     >
-      <div className="container max-w-4xl flex items-start gap-3 px-4 py-3">
+      <div className="container max-w-4xl xl:max-w-6xl 2xl:max-w-7xl flex items-start gap-3 px-4 py-3">
         <span
           aria-hidden="true"
           className="shrink-0 inline-flex h-7 w-7 items-center justify-center rounded-full bg-destructive text-destructive-foreground text-base font-bold"
