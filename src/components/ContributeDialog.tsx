@@ -72,7 +72,7 @@ type AddPersonAs = "spouse" | "child";
  *     places, bio). Lunar dates + tên tự/húy/thụy are admin-only;
  *     keep the form short for the common case.
  *   - add_note: append a paragraph to the bio. Lightest weight; good
- *     for "cụ làm hương trưởng làng X" style supplemental info.
+ *     for "cố làm hương trưởng làng X" style supplemental info.
  *   - add_person: propose adding a new person related to the focal
  *     (spouse OR child).
  *

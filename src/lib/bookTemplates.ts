@@ -37,7 +37,7 @@ Bộ gia phả gồm các phần: phả ký (lịch sử dòng họ), phả hệ
 
 Về thể lệ ghi chép, cuốn phả này thống nhất như sau: số đời tính từ thuỷ tổ; năm sinh và năm mất ghi trong ngoặc theo dạng (sinh – mất); ngày giỗ ghi theo âm lịch; các con xếp theo thứ tự sinh, con của vợ cả ghi trước, con của vợ sau ghi sau, con ngoài giá thú ghi cuối kèm chú thích; người con gái được ghi đầy đủ, người con dâu, con rể được ghi kèm vợ chồng, còn con cái của con gái ghi theo dòng họ của cha các cháu. Ban biên soạn cố gắng ghi chép khách quan, trung thực, không tô vẽ, không phóng đại, những chỗ chưa rõ thì nói là chưa rõ.
 
-Để con cháu ở xa cũng xem được, ngoài bản in, bộ phả còn được lưu bản điện tử và sẽ được cập nhật khi có thông tin mới. Xin chân thành cảm ơn các cụ cao niên, các trưởng chi, trưởng phái và toàn thể bà con đã đóng góp tư liệu, công sức và tấm lòng cho công việc chung này. Nguyện cho tổ tiên phù hộ, con cháu hiếu thảo, dòng họ trường tồn.
+Để con cháu ở xa cũng xem được, ngoài bản in, bộ phả còn được lưu bản điện tử và sẽ được cập nhật khi có thông tin mới. Xin chân thành cảm ơn các bậc cao niên, các trưởng chi, trưởng phái và toàn thể bà con đã đóng góp tư liệu, công sức và tấm lòng cho công việc chung này. Nguyện cho tổ tiên phù hộ, con cháu hiếu thảo, dòng họ trường tồn.
 
 […], ngày […] tháng […] năm […]
 Thừa mệnh Hội đồng gia tộc họ {họ}
@@ -49,13 +49,13 @@ Gia phả là cuốn sử của một dòng họ. Có phả, con cháu biết r�
 
 ## 2. Tổ phụ và tổ quán
 
-Theo lời truyền lại và các ghi chép còn giữ được, thuỷ tổ họ {họ} là cụ […] (thuỷ tổ khảo), sinh khoảng năm […], vốn người […]. Vào khoảng năm […], vì [loạn lạc / thiếu đất canh tác / theo việc quan], cụ cùng gia quyến đến vùng đất […] khai khẩn, lập ấp, dựng nhà, từ đó sinh con đẻ cháu nối dõi. Cụ bà (thuỷ tổ tỷ) là […], người […], tính tình hiền hậu, tảo tần, được con cháu đời đời kính nhớ. Về các đời trước thuỷ tổ, vì không có tài liệu xác thực nên phả không ghi, để tránh nhận nhầm tổ tiên và tránh kéo dài những chuyện xa xôi không liên quan đến quê hương hiện tại.
+Theo lời truyền lại và các ghi chép còn giữ được, thuỷ tổ họ {họ} là cố […] (thuỷ tổ khảo), sinh khoảng năm […], vốn người […]. Vào khoảng năm […], vì [loạn lạc / thiếu đất canh tác / theo việc quan], cố cùng gia quyến đến vùng đất […] khai khẩn, lập ấp, dựng nhà, từ đó sinh con đẻ cháu nối dõi. Cố bà (thuỷ tổ tỷ) là […], người […], tính tình hiền hậu, tảo tần, được con cháu đời đời kính nhớ. Về các đời trước thuỷ tổ, vì không có tài liệu xác thực nên phả không ghi, để tránh nhận nhầm tổ tiên và tránh kéo dài những chuyện xa xôi không liên quan đến quê hương hiện tại.
 
 Vùng đất tổ tiên chọn làm nơi lập nghiệp nằm ở […], phía đông giáp […], phía tây giáp […], phía nam giáp […], phía bắc giáp […]. Nơi đây có sông […] chảy qua, đồng ruộng phì nhiêu, đường đi lại thuận tiện; có chợ […], đình […], chùa […]. Cùng sinh sống trên mảnh đất này còn có các dòng họ […], hai bên gắn bó, thông gia, giúp đỡ nhau qua nhiều thế hệ. Nhà thờ họ và khu mộ tổ nằm ở […]. (Có thể kèm bản đồ xóm ấp vẽ tay hoặc lấy từ bản đồ trực tuyến.)
 
 ## 3. Sự phát triển của dòng họ
 
-Từ cụ thuỷ tổ, họ {họ} sinh ra các chi, các phái. Đến nay dòng họ đã trải qua […] đời, gồm […] chi: […]. Tổng số con cháu được ghi trong phả là […] người, trong đó nam […], nữ […]. Con cháu đã kết thông gia với nhiều dòng họ trong vùng và ngoài vùng, làm cho tình nghĩa xóm làng ngày thêm rộng.
+Từ cố thuỷ tổ, họ {họ} sinh ra các chi, các phái. Đến nay dòng họ đã trải qua […] đời, gồm […] chi: […]. Tổng số con cháu được ghi trong phả là […] người, trong đó nam […], nữ […]. Con cháu đã kết thông gia với nhiều dòng họ trong vùng và ngoài vùng, làm cho tình nghĩa xóm làng ngày thêm rộng.
 
 ## 4. Truyền thống của dòng họ
 
@@ -78,7 +78,7 @@ Họ {họ} có đặc điểm là cần cù, thật thà, trọng nghĩa, biế
 Phương hướng sắp tới: tiếp tục xây dựng dòng họ văn hoá, gia đình hạnh phúc; giữ gìn và tu bổ nhà thờ, khu mộ tổ; duy trì quỹ khuyến học, khuyến tài; mỗi năm tổ chức họp họ, giỗ tổ để con cháu có dịp gặp gỡ; cập nhật gia phả thường xuyên để không ai bị bỏ sót.`,
     ngoai_pha: `## 1. Nhà thờ họ
 
-Nhà thờ họ {họ} toạ lạc tại […], xây dựng năm […], được trùng tu vào các năm […]. Nhà thờ gồm […] gian, bên trong đặt bàn thờ thuỷ tổ, bài vị các cụ và các đồ thờ truyền lại. Việc hương khói do ông […] (trưởng họ) cùng ông […] (thủ từ) đảm nhiệm. Mọi người con trong họ khi về quê đều có bổn phận thắp hương nhà thờ trước khi về nhà.
+Nhà thờ họ {họ} toạ lạc tại […], xây dựng năm […], được trùng tu vào các năm […]. Nhà thờ gồm […] gian, bên trong đặt bàn thờ thuỷ tổ, bài vị các cố và các đồ thờ truyền lại. Việc hương khói do ông […] (trưởng họ) cùng ông […] (thủ từ) đảm nhiệm. Mọi người con trong họ khi về quê đều có bổn phận thắp hương nhà thờ trước khi về nhà.
 
 ## 2. Hội đồng gia tộc
 
@@ -94,7 +94,7 @@ Xưa, họ có […] sào ruộng hương hỏa giao cho […] canh tác, hoa l�
 
 ## 5. Mộ phần
 
-Mộ thuỷ tổ và các cụ đời đầu đặt tại […]. Các chi có khu mộ riêng, ghi trong mục Mộ phần của sổ này. Mỗi dịp Thanh minh, con cháu cùng nhau phát quang, sửa sang mồ mả.
+Mộ thuỷ tổ và các cố đời đầu đặt tại […]. Các chi có khu mộ riêng, ghi trong mục Mộ phần của sổ này. Mỗi dịp Thanh minh, con cháu cùng nhau phát quang, sửa sang mồ mả.
 
 ## 6. Người học vị và các quan hệ cưới gả
 
@@ -102,7 +102,7 @@ Danh sách người có học vị, người có công với quê hương đất
 
 ## 7. Tiểu sử nhân vật tiêu biểu
 
-Những người có đóng góp nổi bật cho dòng họ và quê hương: cụ […] (đời […]), […, hành trạng tóm tắt]; ông […] (đời […]), […]; bà […] (đời […]), […]. Mỗi người ghi ngắn gọn họ tên, năm sinh – mất, quê quán, quá trình học tập, công tác và những việc đáng nhớ.`,
+Những người có đóng góp nổi bật cho dòng họ và quê hương: cố […] (đời […]), […, hành trạng tóm tắt]; ông […] (đời […]), […]; bà […] (đời […]), […]. Mỗi người ghi ngắn gọn họ tên, năm sinh – mất, quê quán, quá trình học tập, công tác và những việc đáng nhớ.`,
     phu_khao: `## 1. Địa chí quê hương
 
 Quê hương họ {họ} là vùng […], thuộc […]. Xưa gọi là […], đến thời […] đổi thành […], nay thuộc xã […]. Đây là vùng đất bằng phẳng, có sông […] bồi đắp phù sa, khí hậu [nóng ẩm, bốn mùa rõ rệt], cư dân sống chủ yếu bằng nghề nông, cấy lúa nước, trồng màu, kết hợp chăn nuôi và nghề phụ.
@@ -151,7 +151,7 @@ Mong muốn của chúng tôi là con cháu biết giữ gìn tình ruột thị
 
 Việc cúng giỗ ông bà do […] đảm nhiệm; con cháu các nhà khác về góp một mâm cỗ hoặc góp tiền theo khả năng. Ngày giỗ ông là […] âm lịch, ngày giỗ bà là […] âm lịch. Ngoài ra, cả nhà có thói quen quây quần vào đêm giao thừa và mồng Hai Tết để chúc nhau và thăm mộ ông bà.
 
-Mộ ông bà đặt tại […]. Mỗi năm vào dịp Thanh minh hoặc cuối năm, các con cháu cùng nhau ra thăm, dọn cỏ, thắp hương. Mộ các cụ khác trong gia đình: […] (xem thêm mục Mộ phần). Ai đi xa không về được thì nhờ người nhà thắp hương thay và gọi điện báo cho cả nhà biết.
+Mộ ông bà đặt tại […]. Mỗi năm vào dịp Thanh minh hoặc cuối năm, các con cháu cùng nhau ra thăm, dọn cỏ, thắp hương. Mộ các cố khác trong gia đình: […] (xem thêm mục Mộ phần). Ai đi xa không về được thì nhờ người nhà thắp hương thay và gọi điện báo cho cả nhà biết.
 
 Quan hệ thông gia: các con, cháu của gia đình đã kết hôn với các gia đình […], được ghi trong bảng cưới gả của sổ này.`,
     phu_khao: `Gia đình qua các thời kỳ đã sống ở nhiều nơi: ban đầu ở […], sau chuyển về […] vào năm […]. Ngôi nhà ông bà đã ở lâu nhất là ngôi nhà […], nay [vẫn còn / đã được xây lại]. Quanh nhà có […] cây quen thuộc, nhiều con cháu còn nhớ mùi hương của [hoa, quả] và tiếng gọi cơm chiều của bà.
@@ -176,11 +176,11 @@ Thừa mệnh Hội đồng gia tộc họ {họ}
 Ban biên soạn`,
     phaky: `## 1. Phát tích và tổ quán
 
-Họ {họ} định cư tại […] từ khoảng năm […]. Vị tổ khai khoa là cụ […], sinh năm […], thuở nhỏ nổi tiếng thông minh, chăm học. Năm […], cụ đỗ […] khoa […], sau được bổ làm […], nổi tiếng thanh liêm, gần dân. Lúc cáo quan về quê, cụ mở lớp dạy học, nhiều học trò trong vùng thành đạt. Cụ bà là […], nổi tiếng đảm đang, giữ vững nếp nhà để cụ yên tâm theo đuổi việc học và việc nước.
+Họ {họ} định cư tại […] từ khoảng năm […]. Vị tổ khai khoa là cố […], sinh năm […], thuở nhỏ nổi tiếng thông minh, chăm học. Năm […], cố đỗ […] khoa […], sau được bổ làm […], nổi tiếng thanh liêm, gần dân. Lúc cáo quan về quê, cố mở lớp dạy học, nhiều học trò trong vùng thành đạt. Cố bà là […], nổi tiếng đảm đang, giữ vững nếp nhà để cố yên tâm theo đuổi việc học và việc nước.
 
 ## 2. Truyền thống khoa bảng
 
-Từ cụ tổ khai khoa, qua các đời, họ {họ} có […] vị đỗ đại khoa, […] vị đỗ cử nhân, […] vị đỗ tú tài; thời hiện đại có […] người đạt học vị tiến sĩ, […] thạc sĩ, […] nhà giáo, nhà nghiên cứu, bác sĩ, kỹ sư. Nhiều người giữ trọng trách trong bộ máy nhà nước và các cơ quan khoa học, giáo dục. Danh sách chi tiết ghi ở phần ngoại phả và Bảng vàng.
+Từ cố tổ khai khoa, qua các đời, họ {họ} có […] vị đỗ đại khoa, […] vị đỗ cử nhân, […] vị đỗ tú tài; thời hiện đại có […] người đạt học vị tiến sĩ, […] thạc sĩ, […] nhà giáo, nhà nghiên cứu, bác sĩ, kỹ sư. Nhiều người giữ trọng trách trong bộ máy nhà nước và các cơ quan khoa học, giáo dục. Danh sách chi tiết ghi ở phần ngoại phả và Bảng vàng.
 
 ## 3. Gia phong
 
@@ -212,7 +212,7 @@ Mộ các bậc đỗ đạt đặt tại […], đã được tu bổ năm […
 ## 5. Quan hệ cưới gả
 
 Dòng họ có nhiều đời kết thông gia với các gia đình hiếu học trong vùng như […]. Các quan hệ này được tổng hợp trong bảng cưới gả.`,
-    phu_khao: `Quê hương họ {họ} từ lâu được biết đến là vùng đất hiếu học. Ở đây có văn chỉ thờ […], xây dựng năm […], nơi các bậc khoa bảng trong làng, trong tổng làm lễ vào các dịp xuân thu nhị kỳ. Trường học xưa của làng do cụ […] mở, nhiều học trò sau này đỗ đạt, làm quan.
+    phu_khao: `Quê hương họ {họ} từ lâu được biết đến là vùng đất hiếu học. Ở đây có văn chỉ thờ […], xây dựng năm […], nơi các bậc khoa bảng trong làng, trong tổng làm lễ vào các dịp xuân thu nhị kỳ. Trường học xưa của làng do cố […] mở, nhiều học trò sau này đỗ đạt, làm quan.
 
 Các dòng họ khoa bảng cùng địa phương gồm: […]. Nhiều gia đình có truyền thống thông gia, trao đổi sách vở, cùng lập quỹ khuyến học chung. Những địa danh gắn với việc học: giếng […], cánh đồng […], bến […], nơi các nho sinh ngày xưa thường ngồi đọc sách.
 
@@ -229,13 +229,13 @@ Các dòng họ khoa bảng cùng địa phương gồm: […]. Nhiều gia đì
 
 Cuốn gia phả này vì vậy ghi hai điều song song: thế thứ của dòng họ và câu chuyện của nghề. Chúng tôi muốn con cháu biết ông tổ nghề là ai, nghề ra đời thế nào, những người thợ giỏi qua từng đời đã để lại điều gì, để nghề không bị mai một giữa thời đổi thay.
 
-Ban biên soạn đã đến thăm các cơ sở làm nghề, ghi chép lời kể của các nghệ nhân cao tuổi, sưu tầm dụng cụ, mẫu sản phẩm và tư liệu cũ. Còn nhiều điều chưa ghi hết, rất mong con cháu đồng lòng bổ sung.
+Ban biên soạn đã đến thăm các cơ sở làm nghề, ghi chép lời kể của các nghệ nhân cao tuổi, sưu tầm dụng cố, mẫu sản phẩm và tư liệu cũ. Còn nhiều điều chưa ghi hết, rất mong con cháu đồng lòng bổ sung.
 
 […], ngày […] tháng […] năm […]
 Ban biên soạn gia phả họ {họ}`,
     phaky: `## 1. Tổ họ và nguồn gốc nghề
 
-Tổ họ {họ} là cụ […], đến làng […] vào khoảng năm […]. Theo truyền khẩu, cụ vốn là thợ giỏi nghề […], được học từ […], về sau mang nghề về quê hương và truyền dạy cho con cháu. Từ đó nghề trở thành nghề gia truyền của dòng họ, rồi lan ra cả làng. Cụ được con cháu và dân làng suy tôn là [tổ nghề / thành hoàng làng].
+Tổ họ {họ} là cố […], đến làng […] vào khoảng năm […]. Theo truyền khẩu, cố vốn là thợ giỏi nghề […], được học từ […], về sau mang nghề về quê hương và truyền dạy cho con cháu. Từ đó nghề trở thành nghề gia truyền của dòng họ, rồi lan ra cả làng. Cố được con cháu và dân làng suy tôn là [tổ nghề / thành hoàng làng].
 
 ## 2. Quá trình phát triển của nghề
 
@@ -243,7 +243,7 @@ Thuở đầu, nghề chỉ làm theo hộ gia đình, sản phẩm dùng trong 
 
 ## 3. Những người thợ giỏi
 
-Các đời trong họ có nhiều người thợ nổi tiếng: cụ […] (đời […]) nổi danh với […]; ông […] (đời […]) cải tiến […] giúp sản phẩm bền đẹp hơn; bà […] giữ bí quyết […] và truyền cho con dâu, con gái. Một số người được công nhận là nghệ nhân, thợ giỏi: […].
+Các đời trong họ có nhiều người thợ nổi tiếng: cố […] (đời […]) nổi danh với […]; ông […] (đời […]) cải tiến […] giúp sản phẩm bền đẹp hơn; bà […] giữ bí quyết […] và truyền cho con dâu, con gái. Một số người được công nhận là nghệ nhân, thợ giỏi: […].
 
 ## 4. Gia phong của người làm nghề
 
@@ -251,10 +251,10 @@ Thợ họ {họ} giữ mấy điều răn: làm nghề phải chính trực, kh
 
 ## 5. Phương hướng
 
-Dòng họ mong muốn giữ gìn nghề cha ông, đào tạo lớp trẻ kế tục, lưu giữ dụng cụ và sản phẩm tiêu biểu, ghi lại bí quyết nghề thành tài liệu, đồng thời mở rộng thị trường, xây dựng thương hiệu chung của làng nghề, vừa giữ cốt cách truyền thống vừa phù hợp thời đại.`,
+Dòng họ mong muốn giữ gìn nghề cha ông, đào tạo lớp trẻ kế tục, lưu giữ dụng cố và sản phẩm tiêu biểu, ghi lại bí quyết nghề thành tài liệu, đồng thời mở rộng thị trường, xây dựng thương hiệu chung của làng nghề, vừa giữ cốt cách truyền thống vừa phù hợp thời đại.`,
     ngoai_pha: `## 1. Nhà thờ họ và đền thờ tổ nghề
 
-Nhà thờ họ {họ} toạ lạc tại […]. Ngoài việc thờ tổ tiên, dòng họ còn thờ tổ nghề tại […], nơi lưu giữ những dụng cụ cổ, mẫu sản phẩm đầu tiên và bài vị các bậc thợ giỏi.
+Nhà thờ họ {họ} toạ lạc tại […]. Ngoài việc thờ tổ tiên, dòng họ còn thờ tổ nghề tại […], nơi lưu giữ những dụng cố cổ, mẫu sản phẩm đầu tiên và bài vị các bậc thợ giỏi.
 
 ## 2. Lễ cúng tổ nghề
 
@@ -266,14 +266,14 @@ Hội đồng gia tộc gồm trưởng họ và đại diện các chi, có th�
 
 ## 4. Mộ phần và ngày giỗ
 
-Mộ tổ và các cụ thợ cả đặt tại […]. Ngày giỗ các cụ được ghi trong danh sách ngày giỗ ở các trang sau.
+Mộ tổ và các cố thợ cả đặt tại […]. Ngày giỗ các cố được ghi trong danh sách ngày giỗ ở các trang sau.
 
 ## 5. Quan hệ cưới gả
 
 Dòng họ có nhiều đời thông gia với các gia đình làm nghề cùng làng, tạo nên mối liên kết bền chặt về cả nghề lẫn tình. Chi tiết xem bảng cưới gả.`,
     phu_khao: `## 1. Nghề truyền thống
 
-Nghề […] của làng gồm các công đoạn chính: […]. Dụng cụ chủ yếu: […]. Nguyên liệu lấy từ […]. Sản phẩm tiêu biểu: […], có đặc điểm […] khiến người mua dễ nhận ra. Một số bí quyết được giữ trong dòng họ: […].
+Nghề […] của làng gồm các công đoạn chính: […]. Dụng cố chủ yếu: […]. Nguyên liệu lấy từ […]. Sản phẩm tiêu biểu: […], có đặc điểm […] khiến người mua dễ nhận ra. Một số bí quyết được giữ trong dòng họ: […].
 
 ## 2. Địa chí làng nghề
 
@@ -301,11 +301,11 @@ Thừa mệnh Hội đồng gia tộc họ {họ}
 Ban biên soạn`,
     phaky: `## PHẦN MỘT – GIA PHẢ CỔ (BẢN DỊCH)
 
-Gia phả cổ do cụ […] soạn năm […], gồm […] tờ, viết bằng chữ Hán trên giấy dó, hiện lưu tại […]. Nội dung bản gốc có thể tóm lược như sau: mở đầu là lời tựa của người soạn, nói về ý nghĩa của việc lập phả, sau đó ghi lai lịch của thuỷ tổ, nơi định cư ban đầu, rồi thế thứ các đời, chức tước, ngày sinh, ngày mất, nơi chôn cất của từng người, cuối cùng là lời dặn dò con cháu.
+Gia phả cổ do cố […] soạn năm […], gồm […] tờ, viết bằng chữ Hán trên giấy dó, hiện lưu tại […]. Nội dung bản gốc có thể tóm lược như sau: mở đầu là lời tựa của người soạn, nói về ý nghĩa của việc lập phả, sau đó ghi lai lịch của thuỷ tổ, nơi định cư ban đầu, rồi thế thứ các đời, chức tước, ngày sinh, ngày mất, nơi chôn cất của từng người, cuối cùng là lời dặn dò con cháu.
 
-[Dán bản dịch nguyên văn lời tựa và phần tiểu sử các cụ đời đầu ở đây.]
+[Dán bản dịch nguyên văn lời tựa và phần tiểu sử các cố đời đầu ở đây.]
 
-Khi đối chiếu bản gốc với thực tế, ban biên soạn nhận thấy một số điểm cần lưu ý: tên một số địa danh trong phả đã thay đổi so với hiện nay (ví dụ làng […] nay là […]); một số năm tháng ghi theo niên hiệu cũ, đã được quy đổi sang dương lịch và ghi chú trong ngoặc; có vài trang bị mối mọt, đã được bổ sung theo lời kể của các cụ.
+Khi đối chiếu bản gốc với thực tế, ban biên soạn nhận thấy một số điểm cần lưu ý: tên một số địa danh trong phả đã thay đổi so với hiện nay (ví dụ làng […] nay là […]); một số năm tháng ghi theo niên hiệu cũ, đã được quy đổi sang dương lịch và ghi chú trong ngoặc; có vài trang bị mối mọt, đã được bổ sung theo lời kể của các bậc cao niên.
 
 ## PHẦN HAI – NỐI TIẾP CÁC ĐỜI SAU
 
@@ -328,7 +328,7 @@ Hằng năm, họ giỗ tổ vào ngày […] âm lịch và cúng các dịp T�
 
 ## 4. Mộ phần
 
-Mộ thuỷ tổ và các cụ đời đầu đặt tại […]; một số ngôi mộ đã di dời hoặc thất lạc, ban biên soạn đã cố gắng tìm lại, kết quả ghi trong mục Mộ phần.
+Mộ thuỷ tổ và các cố đời đầu đặt tại […]; một số ngôi mộ đã di dời hoặc thất lạc, ban biên soạn đã cố gắng tìm lại, kết quả ghi trong mục Mộ phần.
 
 ## 5. Quan hệ cưới gả và người học vị
 
@@ -339,7 +339,7 @@ Gia phả cổ ghi nơi định cư của tổ tiên là […]. Đối chiếu v
 
 ## Đình, chùa, miếu mạo
 
-Làng có đình thờ […], chùa […], miếu […]. Theo gia phả cổ, các cụ trong họ đã có công tạo dựng và đóng góp tu bổ, được ghi trên bia: […].
+Làng có đình thờ […], chùa […], miếu […]. Theo gia phả cổ, các cố trong họ đã có công tạo dựng và đóng góp tu bổ, được ghi trên bia: […].
 
 ## Nghề truyền thống và đời sống
 
@@ -352,9 +352,9 @@ Dân làng chủ yếu làm nông, kết hợp nghề phụ […]. Phong tục c
     name: msg`Lập phả lần đầu (từ ký ức, điền dã)`,
     hint: "Chưa có gia phả cổ; dựng từ lời kể, mồ mả, giấy tờ.",
     place_line: "[Thôn/xã], [huyện], [tỉnh]",
-    preface: `Dòng họ {họ} chưa từng có gia phả. Qua chiến tranh, đói kém và những lần dời chuyển, giấy tờ của các cụ đã thất lạc gần hết, chỉ còn lại ký ức và lời kể truyền miệng. Nhiều đời nay, việc nhớ tổ tiên, nhớ ngày giỗ, nhớ ai là anh em họ hàng đều dựa vào trí nhớ của các cụ và lời kể truyền miệng. Năm tháng trôi qua, các cụ lần lượt ra đi, nhiều điều theo đó mà mai một. Chúng tôi nhận ra rằng nếu không ghi lại ngay bây giờ thì thế hệ sau sẽ không còn biết mình thuộc về đâu.
+    preface: `Dòng họ {họ} chưa từng có gia phả. Qua chiến tranh, đói kém và những lần dời chuyển, giấy tờ của các cố đã thất lạc gần hết, chỉ còn lại ký ức và lời kể truyền miệng. Nhiều đời nay, việc nhớ tổ tiên, nhớ ngày giỗ, nhớ ai là anh em họ hàng đều dựa vào trí nhớ của các bậc cao niên và lời kể truyền miệng. Năm tháng trôi qua, các bậc cao niên lần lượt ra đi, nhiều điều theo đó mà mai một. Chúng tôi nhận ra rằng nếu không ghi lại ngay bây giờ thì thế hệ sau sẽ không còn biết mình thuộc về đâu.
 
-Từ năm […], theo sáng kiến của ông […], một nhóm anh em trong họ đã bắt tay vào việc dựng gia phả lần đầu. Chúng tôi lần lượt đến từng gia đình, ghi chép lời kể của các cụ cao niên, thăm hỏi các khu mộ, chép lại bia mộ và bài vị, thu thập giấy tờ ruộng đất, sổ hộ tịch, giấy khen và ảnh cũ. Có những cuộc phỏng vấn phải đi lại nhiều lần mới đủ thông tin.
+Từ năm […], theo sáng kiến của ông […], một nhóm anh em trong họ đã bắt tay vào việc dựng gia phả lần đầu. Chúng tôi lần lượt đến từng gia đình, ghi chép lời kể của các bậc cao niên, thăm hỏi các khu mộ, chép lại bia mộ và bài vị, thu thập giấy tờ ruộng đất, sổ hộ tịch, giấy khen và ảnh cũ. Có những cuộc phỏng vấn phải đi lại nhiều lần mới đủ thông tin.
 
 Vì làm lần đầu, bộ phả không tránh khỏi thiếu sót. Những chỗ lời kể của mọi người khác nhau, chúng tôi đã đối chiếu và chọn cách ghi hợp lý nhất, đồng thời ghi chú rõ; những chỗ chưa biết, chúng tôi ghi là "chưa rõ" chứ không đoán. Rất mong con cháu bốn phương nếu biết thêm thông tin thì báo cho người giữ phả để cùng hoàn thiện.
 
@@ -367,13 +367,13 @@ Thừa mệnh bà con trong họ
 Người chủ trì: […]`,
     phaky: `## 1. Nguồn tư liệu
 
-Do dòng họ chưa có gia phả gốc nên bộ phả này được dựng từ các nguồn: lời kể của các cụ […] (sinh năm […]), […] và […]; hệ thống mồ mả tại […]; bài vị trên bàn thờ các gia đình; văn tự mua bán, chia ruộng đất; sổ hộ tịch và giấy tờ tuỳ thân; các tấm ảnh cũ và giấy khen, bằng khen còn giữ được.
+Do dòng họ chưa có gia phả gốc nên bộ phả này được dựng từ các nguồn: lời kể của các bậc cao niên […] (sinh năm […]), […] và […]; hệ thống mồ mả tại […]; bài vị trên bàn thờ các gia đình; văn tự mua bán, chia ruộng đất; sổ hộ tịch và giấy tờ tuỳ thân; các tấm ảnh cũ và giấy khen, bằng khen còn giữ được.
 
 ## 2. Gốc gác của dòng họ
 
-Theo lời kể truyền miệng, tổ tiên họ {họ} xưa ở […], vào khoảng năm […] thì dời đến […] sinh sống. Người xa nhất mà con cháu còn nhớ được là cụ […] và cụ bà […]. Do thiếu tài liệu, chưa thể biết rõ hơn về các đời trước đó; nếu sau này tìm thấy thêm thông tin, xin bổ sung vào bản phả.
+Theo lời kể truyền miệng, tổ tiên họ {họ} xưa ở […], vào khoảng năm […] thì dời đến […] sinh sống. Người xa nhất mà con cháu còn nhớ được là cố […] và cố bà […]. Do thiếu tài liệu, chưa thể biết rõ hơn về các đời trước đó; nếu sau này tìm thấy thêm thông tin, xin bổ sung vào bản phả.
 
-Những chỗ lời kể chưa thống nhất: về nơi sinh của cụ […] có người nói ở […], người nói ở […]; chúng tôi ghi theo […] vì […]. Về năm mất của cụ […], ghi theo bia mộ là […], còn lời kể là […].
+Những chỗ lời kể chưa thống nhất: về nơi sinh của cố […] có người nói ở […], người nói ở […]; chúng tôi ghi theo […] vì […]. Về năm mất của cố […], ghi theo bia mộ là […], còn lời kể là […].
 
 ## 3. Cuộc sống qua các đời
 
@@ -396,18 +396,18 @@ Quỹ họ do con cháu đóng góp tự nguyện, giao ông/bà […] giữ, th
 
 ## 3. Mộ phần
 
-Các khu mộ đã tìm thấy: […] (ghi rõ vị trí và tên người trên bia). Những ngôi mộ chưa tìm được: […]. Các ngôi mộ đã di dời hoặc cải táng: […]. Dòng họ mong bà con ai biết nơi chôn cất của các cụ thì báo lại để ghi vào sổ.
+Các khu mộ đã tìm thấy: […] (ghi rõ vị trí và tên người trên bia). Những ngôi mộ chưa tìm được: […]. Các ngôi mộ đã di dời hoặc cải táng: […]. Dòng họ mong bà con ai biết nơi chôn cất của các cố thì báo lại để ghi vào sổ.
 
 ## 4. Danh sách ngày giỗ
 
-Ngày giỗ của các cụ và những người đã khuất được lập thành danh sách ở các trang sau, để con cháu biết mà thắp hương, về dự đầy đủ.
+Ngày giỗ của các cố và những người đã khuất được lập thành danh sách ở các trang sau, để con cháu biết mà thắp hương, về dự đầy đủ.
 
 ## 5. Quan hệ cưới gả
 
 Các mối quan hệ thông gia của dòng họ được ghi trong bảng cưới gả. Nhờ đó, con cháu biết mình có họ hàng bên ngoại với những dòng họ nào, để giữ tình thân và tránh kết hôn trong phạm vi ba đời.`,
     phu_khao: `## Địa chí xóm ấp
 
-Nơi dòng họ sinh sống hiện nay là […], thuộc xã […], huyện […]. Theo lời các cụ, vùng này xưa gọi là […], có […] hộ dân, phần lớn làm nông. Phía đông giáp […], phía tây giáp […]; có con sông/ngòi […] chảy qua, là nguồn nước tưới tiêu và đường đi lại.
+Nơi dòng họ sinh sống hiện nay là […], thuộc xã […], huyện […]. Theo lời các bậc cao niên, vùng này xưa gọi là […], có […] hộ dân, phần lớn làm nông. Phía đông giáp […], phía tây giáp […]; có con sông/ngòi […] chảy qua, là nguồn nước tưới tiêu và đường đi lại.
 
 ## Đình, miếu, chợ, bến đò
 

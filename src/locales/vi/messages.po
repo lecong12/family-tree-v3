@@ -4477,16 +4477,16 @@ msgid "Cong nét đứt"
 msgstr "Cong nét đứt"
 
 #: src/lib/relations.ts
-msgid "Cụ"
-msgstr "Cụ"
+msgid "Cố"
+msgstr "Cố"
 
 #: src/pages/Podcast.tsx
 msgid "Cũ nhất"
 msgstr "Cũ nhất"
 
 #: src/components/ContributeDialog.tsx
-msgid "Cụ từng làm hương trưởng làng X từ 1932 đến 1945…"
-msgstr "Cụ từng làm hương trưởng làng X từ 1932 đến 1945…"
+msgid "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
+msgstr "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
 
 #: src/pages/clan/Heritage.tsx
 msgid "Của dòng họ"
@@ -6525,8 +6525,8 @@ msgid "Để sau"
 msgstr "Để sau"
 
 #: src/components/ContributeDialog.tsx
-msgid "Để thêm thông tin tiểu sử (cụ làm gì, sống ở đâu…), chuyển sang tab "
-msgstr "Để thêm thông tin tiểu sử (cụ làm gì, sống ở đâu…), chuyển sang tab "
+msgid "Để thêm thông tin tiểu sử (cố làm gì, sống ở đâu…), chuyển sang tab "
+msgstr "Để thêm thông tin tiểu sử (cố làm gì, sống ở đâu…), chuyển sang tab "
 
 #: src/components/PersonFormFields.tsx
 msgid "Để trống nếu còn sống. Ưu tiên ghi ngày âm — chỉ cần nhớ ngày giỗ là đủ: điền tháng/ngày âm, bỏ trống năm cũng được."
@@ -7715,8 +7715,8 @@ msgid "Ghi nhận đóng góp và thành tích."
 msgstr "Ghi nhận đóng góp và thành tích."
 
 #: src/lib/nextSteps.ts
-msgid "Ghi nơi an nghỉ của các cụ"
-msgstr "Ghi nơi an nghỉ của các cụ"
+msgid "Ghi nơi an nghỉ của các cố"
+msgstr "Ghi nơi an nghỉ của các cố"
 
 #: src/components/community/CommunitySharePanel.tsx
 msgid "Ghi tên của bạn để bắt đầu khoanh mặt."
@@ -10343,8 +10343,8 @@ msgid "kinship-picker-{0}-input"
 msgstr "kinship-picker-{0}-input"
 
 #: src/lib/relations.ts
-msgid "Kỵ"
-msgstr "Kỵ"
+msgid "Vãi"
+msgstr "Vãi"
 
 #: src/pages/site/SitePerson.tsx
 msgid "Ký ức gia đình"
@@ -12009,8 +12009,8 @@ msgid "một hoặc nhiều"
 msgstr "một hoặc nhiều"
 
 #: src/pages/clan/People.tsx
-msgid "Một kỷ niệm về cụ"
-msgstr "Một kỷ niệm về cụ"
+msgid "Một kỷ niệm về cố"
+msgstr "Một kỷ niệm về cố"
 
 #: src/components/community/MemoryForm.tsx
 msgid "Một kỷ niệm, món ăn hay nấu, câu hay dặn, công việc ngày trước…"
@@ -13292,12 +13292,12 @@ msgid "Nơi an nghỉ của các bậc tiền nhân trong dòng họ, để con 
 msgstr "Nơi an nghỉ của các bậc tiền nhân trong dòng họ, để con cháu biết đường về thăm viếng."
 
 #: src/lib/navModel.tsx
-msgid "Nơi an nghỉ của các cụ, chỉ đường."
-msgstr "Nơi an nghỉ của các cụ, chỉ đường."
+msgid "Nơi an nghỉ của các cố, chỉ đường."
+msgstr "Nơi an nghỉ của các cố, chỉ đường."
 
 #: src/pages/clan/RestingPlaces.tsx
-msgid "Nơi an nghỉ của các cụ: mộ phần, tro cốt gửi chùa / tháp họ."
-msgstr "Nơi an nghỉ của các cụ: mộ phần, tro cốt gửi chùa / tháp họ."
+msgid "Nơi an nghỉ của các cố: mộ phần, tro cốt gửi chùa / tháp họ."
+msgstr "Nơi an nghỉ của các cố: mộ phần, tro cốt gửi chùa / tháp họ."
 
 #. placeholder {0}: Object.keys(map.data.graves).length
 #: src/pages/site/SiteHome.tsx
@@ -18087,8 +18087,8 @@ msgid "vd: Lô B, hàng 3, số 12"
 msgstr "vd: Lô B, hàng 3, số 12"
 
 #: src/pages/clan/RestingPlaceForm.tsx
-msgid "vd: Mộ cụ Tổ, Tháp họ Cao"
-msgstr "vd: Mộ cụ Tổ, Tháp họ Cao"
+msgid "vd: Mộ cố Tổ, Tháp họ Cao"
+msgstr "vd: Mộ cố Tổ, Tháp họ Cao"
 
 #: src/components/timeline/TimelineMilestoneForm.tsx
 msgid "vd: Năm ấy cả nhà góp công góp của dựng lại từ đường, con cháu khắp nơi về dự lễ."

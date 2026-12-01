@@ -4477,15 +4477,15 @@ msgid "Cong nét đứt"
 msgstr "Curved dashed"
 
 #: src/lib/relations.ts
-msgid "Cụ"
-msgstr "Great-grandfather (Cụ)"
+msgid "Cố"
+msgstr "Great-grandfather (Cố)"
 
 #: src/pages/Podcast.tsx
 msgid "Cũ nhất"
 msgstr "Oldest"
 
 #: src/components/ContributeDialog.tsx
-msgid "Cụ từng làm hương trưởng làng X từ 1932 đến 1945…"
+msgid "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
 msgstr "Served as village head of X from 1932 to 1945…"
 
 #: src/pages/clan/Heritage.tsx
@@ -6525,7 +6525,7 @@ msgid "Để sau"
 msgstr "Later"
 
 #: src/components/ContributeDialog.tsx
-msgid "Để thêm thông tin tiểu sử (cụ làm gì, sống ở đâu…), chuyển sang tab "
+msgid "Để thêm thông tin tiểu sử (cố làm gì, sống ở đâu…), chuyển sang tab "
 msgstr "To add biography details (what the ancestor did, where they lived…), switch to the "
 
 #: src/components/PersonFormFields.tsx
@@ -7715,7 +7715,7 @@ msgid "Ghi nhận đóng góp và thành tích."
 msgstr "Recognize contributions and achievements."
 
 #: src/lib/nextSteps.ts
-msgid "Ghi nơi an nghỉ của các cụ"
+msgid "Ghi nơi an nghỉ của các cố"
 msgstr "Record the ancestors' resting places"
 
 #: src/components/community/CommunitySharePanel.tsx
@@ -10343,8 +10343,8 @@ msgid "kinship-picker-{0}-input"
 msgstr "kinship-picker-{0}-input"
 
 #: src/lib/relations.ts
-msgid "Kỵ"
-msgstr "Great-great-grandfather (Kỵ)"
+msgid "Vãi"
+msgstr "Great-great-grandfather (Vãi)"
 
 #: src/pages/site/SitePerson.tsx
 msgid "Ký ức gia đình"
@@ -12009,7 +12009,7 @@ msgid "một hoặc nhiều"
 msgstr "one or more"
 
 #: src/pages/clan/People.tsx
-msgid "Một kỷ niệm về cụ"
+msgid "Một kỷ niệm về cố"
 msgstr "A memory of them"
 
 #: src/components/community/MemoryForm.tsx
@@ -13292,11 +13292,11 @@ msgid "Nơi an nghỉ của các bậc tiền nhân trong dòng họ, để con 
 msgstr "The resting places of the clan's ancestors, so descendants know where to pay their respects."
 
 #: src/lib/navModel.tsx
-msgid "Nơi an nghỉ của các cụ, chỉ đường."
+msgid "Nơi an nghỉ của các cố, chỉ đường."
 msgstr "The ancestors' resting places, with directions."
 
 #: src/pages/clan/RestingPlaces.tsx
-msgid "Nơi an nghỉ của các cụ: mộ phần, tro cốt gửi chùa / tháp họ."
+msgid "Nơi an nghỉ của các cố: mộ phần, tro cốt gửi chùa / tháp họ."
 msgstr "The ancestors' resting places: graves, ashes kept at a pagoda / clan tower."
 
 #. placeholder {0}: Object.keys(map.data.graves).length
@@ -18087,7 +18087,7 @@ msgid "vd: Lô B, hàng 3, số 12"
 msgstr "e.g. Plot B, row 3, number 12"
 
 #: src/pages/clan/RestingPlaceForm.tsx
-msgid "vd: Mộ cụ Tổ, Tháp họ Cao"
+msgid "vd: Mộ cố Tổ, Tháp họ Cao"
 msgstr "e.g. The founding ancestor's grave, the Cao clan tower"
 
 #: src/components/timeline/TimelineMilestoneForm.tsx

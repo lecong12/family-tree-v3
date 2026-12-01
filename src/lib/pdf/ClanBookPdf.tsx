@@ -698,7 +698,7 @@ export function ClanBookPdf({ clan, data, include, photoByPersonId, coverByItemI
     if (hit) return hit;
     const p = personById.get(id);
     if (!p) return undefined;
-    // Nhiều cụ đời trước chỉ ghi được năm ÂM LỊCH (không có ngày dương).
+    // Nhiều cố đời trước chỉ ghi được năm ÂM LỊCH (không có ngày dương).
     // Bỏ qua thì cả một đời in ra trống trơn dù gia phả có ghi năm.
     const b = p.birth_date?.slice(0, 4) ?? p.birth_lunar_year ?? null;
     const d = p.death_date?.slice(0, 4) ?? p.death_lunar_year ?? null;
