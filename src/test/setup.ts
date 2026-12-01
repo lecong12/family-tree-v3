@@ -6,6 +6,19 @@ import { expect, vi } from "vitest";
 import { i18n } from "@/lib/i18n";
 import * as matchers from "@testing-library/jest-dom/matchers";
 
+// Node 25+ exposes a disabled global localStorage property by default.
+// Vitest's jsdom environment skips keys already present on the Node global,
+// so expose the storage owned by jsdom to keep DOM tests working.
+const jsdom = (globalThis as typeof globalThis & { jsdom?: { window: Window } })
+  .jsdom;
+if (jsdom) {
+  Object.defineProperty(globalThis, "localStorage", {
+    configurable: true,
+    value: jsdom.window.localStorage,
+    writable: true,
+  });
+}
+
 // Load .env.local for SUPABASE_URL + keys
 config({ path: ".env.local" });
 config({ path: ".env" });
