@@ -1,5 +1,8 @@
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, describe, expect, it, vi } from "vitest";
 
+vi.mock("../../../mcp-server/src/photo", () => ({
+  checkImageUrl: async () => undefined,
+}));
 import { RESOURCE_OPS } from "../../../mcp-server/src/resources";
 
 import { addMember, adminClient, createTestClan, createTestUser, deleteUser, type TestUser } from "../supabase-helpers";

@@ -1,5 +1,5 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
-import { join } from "node:path";
+import { join, relative } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { contributeUrl, questionUrl, shareLinkPath, shareLinkUrl, shareTokenPath } from "@/lib/shareUrls";
@@ -46,8 +46,12 @@ describe("shareUrlsGuard", () => {
       return statSync(p).isDirectory() ? (f === "test" || f === "locales" ? [] : walk(p)) : /\.(ts|tsx)$/.test(f) ? [p] : [];
     });
   it("không ghép chuỗi /share/${…} ngoài các file cho phép", () => {
+    const srcRoot = join(process.cwd(), "src");
     const allowed = ["lib/shareUrls.ts", "pages/site/ClanSiteRoot.tsx"];
-    const bad = walk(join(process.cwd(), "src")).filter((f) => !allowed.some((a) => f.endsWith(a)) && /\/share\/\$\{/.test(readFileSync(f, "utf8")));
+    const bad = walk(srcRoot).filter((f) => {
+      const rel = relative(srcRoot, f).replace(/\\/g, "/");
+      return !allowed.includes(rel) && /\/share\/\$\{/.test(readFileSync(f, "utf8"));
+    });
     expect(bad).toEqual([]);
   });
 });
