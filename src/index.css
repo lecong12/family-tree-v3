@@ -142,9 +142,10 @@
     @apply border-border;
   }
 
-  /* Base font size — 17px, scales with user system preference via rem */
+  /* Base font size — 16px: cân đối hơn cho màn hình sử dụng lâu,
+     đồng thời vẫn tôn trọng thiết lập kích thước chữ của trình duyệt qua rem. */
   html {
-    font-size: 17px;
+    font-size: 16px;
     /* Chừa sẵn chỗ thanh cuộn: mở ngăn kéo khoá cuộn trang (overflow:hidden)
        làm thanh cuộn biến mất → layout giật sang phải. Có gutter thì không lệch. */
     scrollbar-gutter: stable;
