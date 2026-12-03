@@ -153,7 +153,7 @@ export function RelationsPdf({
   return (
     <Document
       title={`Tra cứu quan hệ - ${focal.full_name}`}
-      author="Dòng Họ Việt"
+      author="GIA PHẢ V3"
       subject={`Quan hệ của ${focal.full_name} — ${clanLabel}`}
     >
       <WatermarkContext.Provider
@@ -313,7 +313,7 @@ export function RelationsPdf({
             </>
           )}
           <Text style={{ fontSize: 9, color: COLORS.muted, marginTop: 6 }}>
-            Tài liệu lập từ gia phả {clanLabel} trên Dòng Họ Việt.
+            Tài liệu lập từ gia phả {clanLabel} trên GIA PHẢ V3.
           </Text>
         </Page>
       </WatermarkContext.Provider>

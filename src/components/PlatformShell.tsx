@@ -46,7 +46,7 @@ export function PlatformShell({
             className="clan-name inline-flex items-center gap-2 text-xl font-semibold text-primary"
           >
             <AppLogo size={28} className="rounded" />
-            {t`Dòng Họ Việt`}
+            {t`GIA PHẢ V3`}
           </Link>
           <Button size="sm" asChild>
             <Link to="/login">

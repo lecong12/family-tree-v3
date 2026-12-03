@@ -47,7 +47,6 @@ msgstr " · chưa có ảnh"
 msgid " · đã đóng"
 msgstr " · đã đóng"
 
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/Merge.tsx
 msgid " · đã mất"
@@ -99,7 +98,6 @@ msgstr " · miếu hiệu {0}"
 #. placeholder {0}: p.birth_date.slice(0, 4)
 #. placeholder {0}: peerPerson.birth_date.slice(0, 4)
 #: src/components/RelationshipGroup.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/InlawsNew.tsx
 #: src/pages/clan/InlawsNew.tsx
 #: src/pages/clan/InlawsNew.tsx
@@ -183,6 +181,10 @@ msgstr "— Chọn —"
 #: src/pages/admin/GiaPha.tsx
 msgid "— Chọn dòng họ —"
 msgstr "— Chọn dòng họ —"
+
+#: src/components/tree/TreeGuide.tsx
+msgid "— chọn xem hồ sơ / xem nhánh"
+msgstr "— chọn xem hồ sơ / xem nhánh"
 
 #: src/components/tree/TreeGuide.tsx
 msgid "— đặt làm trung tâm"
@@ -537,8 +539,6 @@ msgid "{0} người đã góp"
 msgstr "{0} người đã góp"
 
 #. placeholder {0}: mosaic.data.tiles.length
-#. placeholder {0}: sections.mosaic.tiles.length
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "{0} người đã góp mảnh ảnh"
 msgstr "{0} người đã góp mảnh ảnh"
@@ -553,11 +553,6 @@ msgstr "{0} người, {1} gia đình"
 #: src/pages/clan/Cemeteries.tsx
 msgid "{0} nơi an nghỉ"
 msgstr "{0} nơi an nghỉ"
-
-#. placeholder {0}: data.community.recipient_label
-#: src/pages/Share.tsx
-msgid "{0} ơi, cả nhà nhờ bạn đóng góp chuyện ông bà, ảnh cũ"
-msgstr "{0} ơi, cả nhà nhờ bạn đóng góp chuyện ông bà, ảnh cũ"
 
 #. placeholder {0}: pad2(m)
 #: src/components/ui/date-picker.tsx
@@ -668,6 +663,10 @@ msgstr "{count} chưa đọc"
 msgid "{count} thông báo chưa đọc"
 msgstr "{count} thông báo chưa đọc"
 
+#: src/components/ClanFormFields.tsx
+msgid "{d} đời quanh người làm tâm"
+msgstr "{d} đời quanh người làm tâm"
+
 #: src/components/ApiTokenPanels.tsx
 msgid "{d} ngày"
 msgstr "{d} ngày"
@@ -745,7 +744,6 @@ msgid "{n} đóng góp"
 msgstr "{n} đóng góp"
 
 #: src/components/MapOverviewCard.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "{n} người"
 msgstr "{n} người"
@@ -1201,6 +1199,10 @@ msgstr "Ẩn khỏi canvas"
 msgid "Ẩn link đã hết hạn / thu hồi"
 msgstr "Ẩn link đã hết hạn / thu hồi"
 
+#: src/pages/clan/NewPerson.tsx
+msgid "Ẩn lựa chọn cha/mẹ"
+msgstr "Ẩn lựa chọn cha/mẹ"
+
 #: src/pages/clan/MosaicDetail.tsx
 msgid "Ẩn mảnh"
 msgstr "Ẩn mảnh"
@@ -1242,6 +1244,10 @@ msgstr "Anh chị em"
 #: src/pages/clan/Relations.tsx
 msgid "Anh chị em ({0})"
 msgstr "Anh chị em ({0})"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Anh chị em cùng cha mẹ có đường nối cùng một màu; nhà khác thì màu khác. Nhờ vậy dễ biết ai là con của ai khi các đường nối chồng lên nhau."
+msgstr "Anh chị em cùng cha mẹ có đường nối cùng một màu; nhà khác thì màu khác. Nhờ vậy dễ biết ai là con của ai khi các đường nối chồng lên nhau."
 
 #: src/pages/site/SiteContribute.tsx
 msgid "Ảnh chụp ngày trước — kèm vài dòng cho biết chụp ở đâu, có những ai."
@@ -1296,7 +1302,6 @@ msgstr "Ảnh được tự cắt vuông và nén nhỏ (≈360 px, dưới 40 K
 msgid "Ảnh ghép"
 msgstr "Ảnh ghép"
 
-#: src/components/share/ShareOverview.tsx
 #: src/components/ShareSectionsCard.tsx
 #: src/lib/clanFeatures.ts
 #: src/lib/nextSteps.ts
@@ -1423,6 +1428,10 @@ msgstr "Áp cho avatar của mọi thành viên trong họ."
 #: src/pages/CustomsDetail.tsx
 msgid "Áp dụng"
 msgstr "Áp dụng"
+
+#: src/components/ClanFormFields.tsx
+msgid "Áp dụng khi mọi người mở trang Cây gia phả. Ai cũng có thể đổi tạm bằng ô \"Số đời\" trên cây."
+msgstr "Áp dụng khi mọi người mở trang Cây gia phả. Ai cũng có thể đổi tạm bằng ô \"Số đời\" trên cây."
 
 #: src/components/gallery/GalleryScene.tsx
 #: src/components/gallery/GalleryScene.tsx
@@ -1784,7 +1793,6 @@ msgstr "Bản đồ"
 
 #: src/components/HomeCustomizeDrawer.tsx
 #: src/components/MapOverviewCard.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/lib/nextSteps.ts
 #: src/lib/pageTitle.ts
 #: src/pages/clan/MapStats.tsx
@@ -1868,7 +1876,6 @@ msgstr "Bằng email"
 msgid "Bằng link"
 msgstr "Bằng link"
 
-#: src/components/share/ShareOverview.tsx
 #: src/components/ShareSectionsCard.tsx
 #: src/lib/clanFeatures.ts
 #: src/lib/navModel.tsx
@@ -1895,7 +1902,6 @@ msgstr "Bảng tin dòng họ"
 msgid "Bảng vàng"
 msgstr "Bảng vàng"
 
-#: src/components/share/ShareOverview.tsx
 #: src/components/ShareSectionsCard.tsx
 #: src/lib/clanFeatures.ts
 #: src/lib/navModel.tsx
@@ -2117,9 +2123,17 @@ msgstr "Bỏ bản nháp"
 msgid "Bỏ chọn"
 msgstr "Bỏ chọn"
 
+#: src/pages/clan/NewPerson.tsx
+msgid "Bỏ chọn cha"
+msgstr "Bỏ chọn cha"
+
 #: src/pages/admin/PodcastPage.tsx
 msgid "Bỏ chọn để ẩn tập không phù hợp (không xoá khỏi kho)."
 msgstr "Bỏ chọn để ẩn tập không phù hợp (không xoá khỏi kho)."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Bỏ chọn mẹ"
+msgstr "Bỏ chọn mẹ"
 
 #: src/pages/clan/TreeCanvases.tsx
 msgid "Bố cục đã lưu sẽ bị xoá vĩnh viễn."
@@ -2292,10 +2306,6 @@ msgstr "Cả nhà cùng đóng góp chuyện ông bà"
 msgid "Cả nhà cùng hỏi, ông bà cùng kể"
 msgstr "Cả nhà cùng hỏi, ông bà cùng kể"
 
-#: src/pages/Share.tsx
-msgid "Cả nhà đang cùng đóng góp chuyện ông bà, ảnh cũ — bạn góp một chút nhé"
-msgstr "Cả nhà đang cùng đóng góp chuyện ông bà, ảnh cũ — bạn góp một chút nhé"
-
 #: src/components/community/ContributeLinkPanel.tsx
 msgid "Cả nhà ơi"
 msgstr "Cả nhà ơi"
@@ -2459,14 +2469,9 @@ msgstr "Cách xem"
 msgid "Cách xưng hô"
 msgstr "Cách xưng hô"
 
-#: src/components/InstallAppButton.tsx
-#: src/components/InstallAppButton.tsx
-msgid "Cài app"
-msgstr "Cài app"
-
-#: src/components/InstallAppButton.tsx
-msgid "Cài app lên màn hình chính"
-msgstr "Cài app lên màn hình chính"
+#: src/components/HeaderActions.tsx
+msgid "Cài app lên màn hình"
+msgstr "Cài app lên màn hình"
 
 #: src/lib/timeline/eras.ts
 msgid "Cải cách của Hồ Quý Ly"
@@ -2728,7 +2733,6 @@ msgstr "cây"
 
 #: src/components/ClanLayout.tsx
 #: src/components/timeline/TimelineIcon.tsx
-#: src/pages/Share.tsx
 msgid "Cây"
 msgstr "Cây"
 
@@ -2742,23 +2746,20 @@ msgstr "Cây 3D"
 
 #: src/components/InlawFamilyCard.tsx
 #: src/components/InlawFamilyCard.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/lib/navModel.tsx
 #: src/lib/pageTitle.ts
 #: src/pages/clan/ShareHub.tsx
 #: src/pages/clan/Tree.tsx
 #: src/pages/clan/Tree.tsx
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 #: src/pages/site/SitePerson.tsx
 msgid "Cây gia phả"
 msgstr "Cây gia phả"
 
-#. placeholder {0}: data.clan_name
-#: src/pages/Share.tsx
-msgid "Cây gia phả {0}: các đời, ngày giỗ và thông tin thành viên."
-msgstr "Cây gia phả {0}: các đời, ngày giỗ và thông tin thành viên."
+#. placeholder {0}: clan.name
+#: src/pages/clan/Tree.tsx
+msgid "Cây gia phả {0}"
+msgstr "Cây gia phả {0}"
 
 #: src/components/ClanFormFields.tsx
 msgid "Cây gia phả & Danh bạ"
@@ -2796,6 +2797,8 @@ msgstr "Cây tự xếp"
 #: src/components/QuickAddSheet.tsx
 #: src/lib/relations.ts
 #: src/pages/clan/Import.tsx
+#: src/pages/clan/NewPerson.tsx
+#: src/pages/clan/NewPerson.tsx
 msgid "Cha"
 msgstr "Cha"
 
@@ -2813,7 +2816,6 @@ msgstr "Cha mất"
 
 #: src/components/InlawFamilyCard.tsx
 #: src/components/PersonRelationsQuick.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
 msgid "Cha mẹ"
@@ -2854,6 +2856,10 @@ msgstr "Chạm thẻ để bung / thu nhánh"
 #: src/components/tree/TreeGuide.tsx
 msgid "Chạm thẻ để đặt trung tâm"
 msgstr "Chạm thẻ để đặt trung tâm"
+
+#: src/components/tree/TreeGuide.tsx
+msgid "Chạm thẻ để xem hồ sơ / xem nhánh"
+msgstr "Chạm thẻ để xem hồ sơ / xem nhánh"
 
 #. placeholder {0}: community.recipient_label
 #: src/components/community/CommunitySharePanel.tsx
@@ -3034,16 +3040,10 @@ msgstr "Chỉ đánh dấu đã dùng"
 msgid "Chỉ đọc"
 msgstr "Chỉ đọc"
 
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
 msgid "Chỉ đường"
 msgstr "Chỉ đường"
-
-#: src/components/SharedHeritageCard.tsx
-msgid "Chỉ đường →"
-msgstr "Chỉ đường →"
 
 #: src/components/OtherParentPicker.tsx
 msgid "Chỉ ghi {focalName} là cha/mẹ của con này."
@@ -3133,13 +3133,8 @@ msgstr "Chỉ thành viên được mời xem được."
 
 #: src/pages/AnnouncementDetail.tsx
 #: src/pages/clan/ContributionDetail.tsx
-#: src/pages/Share.tsx
 msgid "Chi tiết"
 msgstr "Chi tiết"
-
-#: src/pages/Share.tsx
-msgid "Chi tiết & nguồn"
-msgstr "Chi tiết & nguồn"
 
 #: src/components/PersonFormFields.tsx
 msgid "Chi tiết bổ sung"
@@ -3179,10 +3174,6 @@ msgstr "Chia cắt ở vĩ tuyến 17"
 msgid "Chia sẻ"
 msgstr "Chia sẻ"
 
-#: src/components/ShareAppQrButton.tsx
-msgid "Chia sẻ app qua mã QR"
-msgstr "Chia sẻ app qua mã QR"
-
 #: src/pages/site/SitePost.tsx
 msgid "Chia sẻ bài này"
 msgstr "Chia sẻ bài này"
@@ -3216,14 +3207,6 @@ msgstr "Chia sẻ hồ sơ"
 msgid "Chia sẻ link"
 msgstr "Chia sẻ link"
 
-#: src/components/ShareAppQrButton.tsx
-msgid "Chia sẻ QR"
-msgstr "Chia sẻ QR"
-
-#: src/components/ShareAppQrButton.tsx
-msgid "Chia sẻ qua mã QR"
-msgstr "Chia sẻ qua mã QR"
-
 #: src/components/ShareTreeButton.tsx
 msgid "Chia sẻ qua ứng dụng…"
 msgstr "Chia sẻ qua ứng dụng…"
@@ -3247,6 +3230,14 @@ msgstr "Chỉnh hiện vật 3D"
 #: src/components/CaptchaNotice.tsx
 msgid "Chính sách quyền riêng tư"
 msgstr "Chính sách quyền riêng tư"
+
+#: src/lib/navModel.tsx
+msgid "Chính sách riêng tư"
+msgstr "Chính sách riêng tư"
+
+#: src/pages/clan/Tree.tsx
+msgid "Chỉnh sửa"
+msgstr "Chỉnh sửa"
 
 #: src/pages/clan/Dashboard.tsx
 #: src/pages/clan/Dashboard.tsx
@@ -3381,6 +3372,14 @@ msgstr "Chọn cả trang này ({count})"
 #: src/components/community/CommunitySharePanel.tsx
 msgid "Chọn câu hỏi · bấm Trả lời · viết (hoặc bấm 🎤 trên bàn phím để nói) · bấm Gửi. Không cần đăng ký."
 msgstr "Chọn câu hỏi · bấm Trả lời · viết (hoặc bấm 🎤 trên bàn phím để nói) · bấm Gửi. Không cần đăng ký."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn cha hoặc mẹ trong danh sách."
+msgstr "Chọn cha hoặc mẹ trong danh sách."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn cha/mẹ đã có (không bắt buộc)"
+msgstr "Chọn cha/mẹ đã có (không bắt buộc)"
 
 #: src/pages/clan/Todo.tsx
 msgid "Chọn để xử lý hàng loạt"
@@ -3533,6 +3532,14 @@ msgstr "Chọn người cần xem"
 msgid "Chọn người đã có"
 msgstr "Chọn người đã có"
 
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn người nam làm cha."
+msgstr "Chọn người nam làm cha."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Chọn người nữ làm mẹ."
+msgstr "Chọn người nữ làm mẹ."
+
 #: src/pages/clan/AddParent.tsx
 #: src/pages/clan/AddSpouse.tsx
 msgid "Chọn người trong danh sách để gắn"
@@ -3608,6 +3615,10 @@ msgstr "Chọn vị trí của bạn trên cây và có ảnh avatar để dùng
 #: src/components/MyProfileCard.tsx
 msgid "Chọn vị trí của tôi trên cây →"
 msgstr "Chọn vị trí của tôi trên cây →"
+
+#: src/components/tree/PersonActionDialog.tsx
+msgid "Chọn việc muốn làm với người này"
+msgstr "Chọn việc muốn làm với người này"
 
 #: src/pages/clan/GoodDays.tsx
 msgid "Chọn việc và khoảng thời gian, hệ thống liệt kê sẵn những ngày đẹp."
@@ -3754,10 +3765,6 @@ msgstr "chưa có con"
 msgid "Chưa có con cái."
 msgstr "Chưa có con cái."
 
-#: src/pages/Share.tsx
-msgid "Chưa có di sản."
-msgstr "Chưa có di sản."
-
 #: src/pages/clan/Contributions.tsx
 #: src/pages/clan/Memories.tsx
 msgid "Chưa có đóng góp nào"
@@ -3791,10 +3798,6 @@ msgstr "Chưa có dữ liệu để xuất"
 msgid "Chưa có dữ liệu khu vực. Nhập<0>\"Nơi ở hiện tại\"</0> cho từng người trong Danh bạ (hoặc chọn Tỉnh / Xã cho mộ phần, di sản) để con cháu hiện lên bản đồ."
 msgstr "Chưa có dữ liệu khu vực. Nhập<0>\"Nơi ở hiện tại\"</0> cho từng người trong Danh bạ (hoặc chọn Tỉnh / Xã cho mộ phần, di sản) để con cháu hiện lên bản đồ."
 
-#: src/pages/Share.tsx
-msgid "Chưa có dữ liệu trong dòng họ."
-msgstr "Chưa có dữ liệu trong dòng họ."
-
 #: src/pages/clan/Cemeteries.tsx
 #: src/pages/clan/Heritage.tsx
 #: src/pages/clan/MapStats.tsx
@@ -3805,6 +3808,10 @@ msgstr "Chưa có dữ liệu."
 #: src/pages/admin/Feedback.tsx
 msgid "Chưa có ghi chú nội bộ."
 msgstr "Chưa có ghi chú nội bộ."
+
+#: src/pages/site/SiteHonor.tsx
+msgid "Chưa có ghi chú thêm."
+msgstr "Chưa có ghi chú thêm."
 
 #: src/pages/clan/HonorBook.tsx
 msgid "Chưa có ghi nhận công đức"
@@ -3874,10 +3881,6 @@ msgstr "Chưa có nội dung"
 #: src/pages/clan/MemoryRooms.tsx
 msgid "Chưa có phòng ký ức"
 msgstr "Chưa có phòng ký ức"
-
-#: src/pages/Share.tsx
-msgid "Chưa có sự kiện hay ngày giỗ."
-msgstr "Chưa có sự kiện hay ngày giỗ."
 
 #: src/pages/site/SiteEvents.tsx
 msgid "Chưa có sự kiện hoặc ngày giỗ nào."
@@ -4078,6 +4081,10 @@ msgstr "Chưa tạo được link"
 msgid "Chung"
 msgstr "Chung"
 
+#: src/lib/navModel.tsx
+msgid "Chúng tôi dùng và bảo vệ dữ liệu thế nào."
+msgstr "Chúng tôi dùng và bảo vệ dữ liệu thế nào."
+
 #: src/components/Tree3DView.tsx
 msgid "Chuột phải"
 msgstr "Chuột phải"
@@ -4150,6 +4157,10 @@ msgstr "CN"
 #: src/components/ContributionDiffView.tsx
 msgid "Có"
 msgstr "Có"
+
+#: src/lib/relations.ts
+msgid "Cố"
+msgstr "Cố"
 
 #: src/components/timeline/TimelineIcon.tsx
 msgid "Cờ"
@@ -4279,6 +4290,10 @@ msgstr "có thể còn thiếu con"
 msgid "Có thể khôi phục từ nhật ký."
 msgstr "Có thể khôi phục từ nhật ký."
 
+#: src/components/ContributeDialog.tsx
+msgid "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
+msgstr "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
+
 #: src/pages/clan/Cemeteries.tsx
 #: src/pages/clan/RestingPlaces.tsx
 msgid "Có vị trí"
@@ -4317,7 +4332,6 @@ msgid "Con cả"
 msgstr "Con cả"
 
 #: src/components/PersonRelationsQuick.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
 msgid "Con cái"
@@ -4344,7 +4358,6 @@ msgid "Con cháu khắp nơi về họp mặt, cùng tưởng nhớ tổ tiên."
 msgstr "Con cháu khắp nơi về họp mặt, cùng tưởng nhớ tổ tiên."
 
 #: src/components/MapOverviewCard.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "Con cháu nhiều nhất ở"
 msgstr "Con cháu nhiều nhất ở"
@@ -4374,6 +4387,11 @@ msgstr "Con chung với ai"
 msgid "con của {0}"
 msgstr "con của {0}"
 
+#: src/components/tree/TreeGuide.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Con dâu"
+msgstr "Con dâu"
+
 #: src/lib/personTimeline.ts
 msgid "Con đầu lòng chào đời"
 msgstr "Con đầu lòng chào đời"
@@ -4383,6 +4401,7 @@ msgid "con gái"
 msgstr "con gái"
 
 #: src/components/tree/TreeGuide.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
 #: src/components/Tree3DView.tsx
 msgid "Con gái"
 msgstr "Con gái"
@@ -4399,6 +4418,11 @@ msgstr "Con này là con chung với ai?"
 #: src/components/community/InviteCardDialog.tsx
 msgid "Còn nhiều trang trống"
 msgstr "Còn nhiều trang trống"
+
+#: src/components/tree/TreeGuide.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Con rể"
+msgstr "Con rể"
 
 #: src/components/ClanStatsPanel.tsx
 #: src/components/ContributionDiffView.tsx
@@ -4419,6 +4443,7 @@ msgid "con trai"
 msgstr "con trai"
 
 #: src/components/tree/TreeGuide.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
 #: src/components/Tree3DView.tsx
 msgid "Con trai"
 msgstr "Con trai"
@@ -4476,17 +4501,9 @@ msgstr "Công khai"
 msgid "Cong nét đứt"
 msgstr "Cong nét đứt"
 
-#: src/lib/relations.ts
-msgid "Cố"
-msgstr "Cố"
-
 #: src/pages/Podcast.tsx
 msgid "Cũ nhất"
 msgstr "Cũ nhất"
-
-#: src/components/ContributeDialog.tsx
-msgid "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
-msgstr "Cố từng làm hương trưởng làng X từ 1932 đến 1945…"
 
 #: src/pages/clan/Heritage.tsx
 msgid "Của dòng họ"
@@ -4512,8 +4529,6 @@ msgstr "Cùng đóng góp"
 msgid "Cùng đóng góp câu chuyện của gia đình"
 msgstr "Cùng đóng góp câu chuyện của gia đình"
 
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 #: src/pages/site/SiteContribute.tsx
 #: src/pages/site/SiteContribute.tsx
@@ -4594,7 +4609,6 @@ msgstr "Đã bật thông báo — bạn sẽ nhận nhắc giỗ, sinh nhật, 
 msgid "Đã bỏ chọn người đại diện"
 msgstr "Đã bỏ chọn người đại diện"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Đã cải táng"
 msgstr "Đã cải táng"
@@ -5964,12 +5978,11 @@ msgstr "Đăng nhập để xác nhận"
 msgid "Đăng nhập để xem đầy đủ"
 msgstr "Đăng nhập để xem đầy đủ"
 
-#: src/pages/Share.tsx
 #: src/pages/site/SiteNotices.tsx
 msgid "Đăng nhập để xem đầy đủ & cùng vun đắp"
 msgstr "Đăng nhập để xem đầy đủ & cùng vun đắp"
 
-#: src/pages/Share.tsx
+#: src/pages/site/ClanSiteRoot.tsx
 msgid "Đăng nhập để xem dòng họ này"
 msgstr "Đăng nhập để xem dòng họ này"
 
@@ -5978,8 +5991,8 @@ msgid "Đăng nhập để xem thêm →"
 msgstr "Đăng nhập để xem thêm →"
 
 #: src/lib/pageTitle.ts
-msgid "Đăng nhập Dòng Họ Việt để quản lý gia phả dòng họ của bạn."
-msgstr "Đăng nhập Dòng Họ Việt để quản lý gia phả dòng họ của bạn."
+msgid "Đăng nhập GIA PHẢ V3 để quản lý gia phả dòng họ của bạn."
+msgstr "Đăng nhập GIA PHẢ V3 để quản lý gia phả dòng họ của bạn."
 
 #: src/pages/JoinClan.tsx
 msgid "Đăng nhập hoặc tạo tài khoản để tham gia."
@@ -6063,6 +6076,10 @@ msgstr "Đang tải hoạt động…"
 #: src/pages/clan/Tree.tsx
 msgid "Đang tải khung 3D…"
 msgstr "Đang tải khung 3D…"
+
+#: src/components/HeaderActions.tsx
+msgid "Đang tải lại…"
+msgstr "Đang tải lại…"
 
 #: src/components/PhotoUploadField.tsx
 msgid "Đang tải lên server…"
@@ -6164,8 +6181,9 @@ msgstr "đang tải…"
 #: src/pages/CustomsDetail.tsx
 #: src/pages/KhoeCard.tsx
 #: src/pages/MyFeedback.tsx
-#: src/pages/Share.tsx
+#: src/pages/site/ClanSiteRoot.tsx
 #: src/pages/site/SiteBoard.tsx
+#: src/pages/site/SiteHeritageItem.tsx
 #: src/pages/site/SiteHeritageItem.tsx
 #: src/pages/site/SiteListParts.tsx
 #: src/pages/site/SitePerson.tsx
@@ -6261,14 +6279,8 @@ msgid "Đang xác nhận…"
 msgstr "Đang xác nhận…"
 
 #: src/pages/ResetPassword.tsx
-msgid "Đang xác thực liên kết… Nếu bạn mở trực tiếp trang này, hãy bấm vào liên kết trong email \"Đặt lại mật khẩu Dòng Họ Việt\"."
-msgstr "Đang xác thực liên kết… Nếu bạn mở trực tiếp trang này, hãy bấm vào liên kết trong email \"Đặt lại mật khẩu Dòng Họ Việt\"."
-
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
-msgid "Đang xem qua liên kết chia sẻ."
-msgstr "Đang xem qua liên kết chia sẻ."
+msgid "Đang xác thực liên kết… Nếu bạn mở trực tiếp trang này, hãy bấm vào liên kết trong email \"Đặt lại mật khẩu GIA PHẢ V3\"."
+msgstr "Đang xác thực liên kết… Nếu bạn mở trực tiếp trang này, hãy bấm vào liên kết trong email \"Đặt lại mật khẩu GIA PHẢ V3\"."
 
 #: src/components/BranchesSection.tsx
 #: src/components/PhotoUploadField.tsx
@@ -6371,8 +6383,8 @@ msgid "Danh sách dòng họ"
 msgstr "Danh sách dòng họ"
 
 #: src/lib/pageTitle.ts
-msgid "Danh sách dòng họ bạn đang quản lý hoặc tham gia trên Dòng Họ Việt."
-msgstr "Danh sách dòng họ bạn đang quản lý hoặc tham gia trên Dòng Họ Việt."
+msgid "Danh sách dòng họ bạn đang quản lý hoặc tham gia trên GIA PHẢ V3."
+msgstr "Danh sách dòng họ bạn đang quản lý hoặc tham gia trên GIA PHẢ V3."
 
 #: src/lib/navModel.tsx
 msgid "Danh sách dòng họ bạn tham gia."
@@ -6418,6 +6430,10 @@ msgstr "Đặt lại canvas?"
 msgid "Đặt lại mật khẩu"
 msgstr "Đặt lại mật khẩu"
 
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Đặt lại tất cả về mặc định"
+msgstr "Đặt lại tất cả về mặc định"
+
 #: src/pages/clan/TreeCanvas.tsx
 msgid "Đặt lại về ban đầu"
 msgstr "Đặt lại về ban đầu"
@@ -6459,7 +6475,6 @@ msgstr "Đặt tên, dán địa chỉ kết nối rồi bấm Continue"
 msgid "Dấu mốc cuộc đời"
 msgstr "Dấu mốc cuộc đời"
 
-#: src/components/tree/TreeGuide.tsx
 #: src/components/Tree3DView.tsx
 msgid "Dâu/rể"
 msgstr "Dâu/rể"
@@ -6481,6 +6496,10 @@ msgstr "Đây là ai? · đã khoanh {0} người"
 #: src/components/community/MemoryCard.tsx
 msgid "Đây là ai? Khoanh mặt người bạn nhận ra"
 msgstr "Đây là ai? Khoanh mặt người bạn nhận ra"
+
+#: src/pages/clan/Tree.tsx
+msgid "Đây là bạn"
+msgstr "Đây là bạn"
 
 #: src/components/McpGuidePanel.tsx
 msgid "Đây là địa chỉ máy bạn (localhost), ứng dụng AI trên mạng không truy cập được. Hãy sửa thành địa chỉ công khai của hệ thống."
@@ -6559,7 +6578,6 @@ msgstr "Đề xuất gộp"
 msgid "Đề xuất gửi qua link chia sẻ (khách)."
 msgstr "Đề xuất gửi qua link chia sẻ (khách)."
 
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/clan/PersonDetail.tsx
 msgid "Đề xuất sửa"
@@ -6625,7 +6643,6 @@ msgstr "Di cư, lập nghiệp nơi mới"
 #: src/lib/timeline/suggestions.ts
 #: src/pages/clan/ShareHub.tsx
 #: src/pages/clan/ShareHub.tsx
-#: src/pages/Share.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 #: src/pages/site/SiteHeritageItem.tsx
@@ -6637,15 +6654,10 @@ msgstr "Di sản"
 msgid "Di sản & tư liệu"
 msgstr "Di sản & tư liệu"
 
-#: src/pages/Share.tsx
-msgid "Di sản & Văn hoá"
-msgstr "Di sản & Văn hoá"
-
 #: src/lib/nextSteps.ts
 msgid "Di sản của dòng họ"
 msgstr "Di sản của dòng họ"
 
-#: src/components/share/ShareOverview.tsx
 #: src/lib/clanFeatures.ts
 #: src/lib/navModel.tsx
 #: src/lib/pageTitle.ts
@@ -6675,8 +6687,6 @@ msgstr "Di sản, Mộ phần, Sự kiện, Bảng tin… chọn ở thẻ \"Tra
 msgid "Di sản, văn hoá, hiện vật."
 msgstr "Di sản, văn hoá, hiện vật."
 
-#: src/components/SharedHeritageCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/Cemeteries.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
@@ -6743,13 +6753,13 @@ msgstr "Điều hướng"
 msgid "Điều hướng chính"
 msgstr "Điều hướng chính"
 
-#: src/components/AppDrawer.tsx
-msgid "Điều khoản"
-msgstr "Điều khoản"
-
 #: src/components/CaptchaNotice.tsx
 msgid "Điều khoản dịch vụ"
 msgstr "Điều khoản dịch vụ"
+
+#: src/lib/navModel.tsx
+msgid "Điều khoản sử dụng"
+msgstr "Điều khoản sử dụng"
 
 #: src/pages/clan/Import.tsx
 msgid "Định dạng .xlsx hoặc .csv. Các cột:"
@@ -6852,6 +6862,10 @@ msgstr "Đọc danh sách Trang"
 msgid "Độc lập và kháng chiến chống Pháp"
 msgstr "Độc lập và kháng chiến chống Pháp"
 
+#: src/components/share/ShareTree.tsx
+msgid "Đọc thông tin của người này: tiểu sử, quan hệ, ngày giỗ, nơi an nghỉ…"
+msgstr "Đọc thông tin của người này: tiểu sử, quan hệ, ngày giỗ, nơi an nghỉ…"
+
 #: src/pages/site/SitePost.tsx
 msgid "Đọc tiếp"
 msgstr "Đọc tiếp"
@@ -6864,7 +6878,6 @@ msgstr "Đọc tiếp"
 msgid "Đổi"
 msgstr "Đổi"
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "đời"
 msgstr "đời"
@@ -7041,13 +7054,13 @@ msgstr "Đơn vị này đang được dùng trong địa chỉ thành viên."
 #: src/components/QuickDateFixSheet.tsx
 #: src/components/SidePanel.tsx
 #: src/components/SidePanel.tsx
+#: src/components/timeline/TimelinePoster.tsx
 #: src/components/Toast.tsx
+#: src/components/tree/PersonActionDialog.tsx
 #: src/pages/admin/PodcastPage.tsx
 #: src/pages/clan/Tree.tsx
 #: src/pages/clan/Tree.tsx
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
+#: src/pages/site/SiteHonor.tsx
 #: src/pages/site/SiteNotices.tsx
 msgid "Đóng"
 msgstr "Đóng"
@@ -7201,10 +7214,6 @@ msgstr "Dòng họ"
 msgid "Dòng họ {shortName}"
 msgstr "Dòng họ {shortName}"
 
-#: src/components/share/ShareOverview.tsx
-msgid "Dòng họ & cây gia phả"
-msgstr "Dòng họ & cây gia phả"
-
 #: src/pages/Clans.tsx
 msgid "Dòng họ bạn tham gia hoặc theo dõi."
 msgstr "Dòng họ bạn tham gia hoặc theo dõi."
@@ -7295,13 +7304,6 @@ msgid "Dòng họ tổ chức lễ lớn, con cháu về dự đông đủ."
 msgstr "Dòng họ tổ chức lễ lớn, con cháu về dự đông đủ."
 
 #: src/components/AppDrawer.tsx
-#: src/components/AppHeader.tsx
-#: src/components/AuthLayout.tsx
-#: src/components/PlatformShell.tsx
-msgid "Dòng Họ Việt"
-msgstr "Dòng Họ Việt"
-
-#: src/components/AppDrawer.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 msgid "Đóng menu"
 msgstr "Đóng menu"
@@ -7352,9 +7354,6 @@ msgstr "Dòng thời gian cuộc đời"
 msgid "Dòng thời gian dòng họ"
 msgstr "Dòng thời gian dòng họ"
 
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
 #: src/pages/site/SiteNotices.tsx
 msgid "Đóng thông báo"
 msgstr "Đóng thông báo"
@@ -7384,6 +7383,11 @@ msgstr "Đưa {0} lên"
 #: src/components/RelationshipGroup.tsx
 msgid "Đưa {0} xuống"
 msgstr "Đưa {0} xuống"
+
+#: src/components/share/ShareTree.tsx
+#: src/pages/clan/Tree.tsx
+msgid "Đưa người này vào giữa cây để thấy ngay tổ tiên và con cháu quanh họ."
+msgstr "Đưa người này vào giữa cây để thấy ngay tổ tiên và con cháu quanh họ."
 
 #: src/components/community/ApplyMemoryPanel.tsx
 msgid "Đưa vào đâu"
@@ -7494,6 +7498,10 @@ msgstr "Đường nối"
 msgid "Đường nối tuỳ chỉnh"
 msgstr "Đường nối tuỳ chỉnh"
 
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Đường nối xuống con trai màu vàng kim, xuống con gái màu vàng hồng. Mọi nhà dùng chung hai màu này."
+msgstr "Đường nối xuống con trai màu vàng kim, xuống con gái màu vàng hồng. Mọi nhà dùng chung hai màu này."
+
 #: src/components/MyProfileCard.tsx
 msgid "Đường trực hệ"
 msgstr "Đường trực hệ"
@@ -7509,6 +7517,14 @@ msgstr "Đường trực hệ (chỉ xem)"
 #: src/lib/nextSteps.ts
 msgid "Đường về Thuỷ tổ của bạn"
 msgstr "Đường về Thuỷ tổ của bạn"
+
+#: src/components/tree/TreeGuide.tsx
+msgid "Đường xuống con gái"
+msgstr "Đường xuống con gái"
+
+#: src/components/tree/TreeGuide.tsx
+msgid "Đường xuống con trai"
+msgstr "Đường xuống con trai"
 
 #: src/pages/clan/ContributionDetail.tsx
 #: src/pages/clan/Memories.tsx
@@ -7640,7 +7656,6 @@ msgstr "GEDCOM, CSV — đem dữ liệu đi hoặc nạp từ phần mềm khá
 msgid "Ghi âm"
 msgstr "Ghi âm"
 
-#: src/components/SharedHeritageCard.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/site/SiteHeritageItem.tsx
 msgid "Ghi âm kể chuyện"
@@ -7730,7 +7745,6 @@ msgstr "Ghi thu chi, ai cũng xem được"
 msgid "Ghi từ thôn/xã/huyện đến tỉnh theo địa danh hành chính đương thời để người tìm không nhầm lẫn."
 msgstr "Ghi từ thôn/xã/huyện đến tỉnh theo địa danh hành chính đương thời để người tìm không nhầm lẫn."
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/clan/BoardPostDetail.tsx
 #: src/pages/site/SiteBoard.tsx
 #: src/pages/site/SiteBoard.tsx
@@ -7794,8 +7808,6 @@ msgid "Gia phả"
 msgstr "Gia phả"
 
 #. placeholder {0}: data.clan_name
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 msgid "Gia phả {0}"
 msgstr "Gia phả {0}"
@@ -7824,6 +7836,13 @@ msgstr "Gia phả dòng họ"
 #: src/pages/admin/GiaPha.tsx
 msgid "Gia phả lớn có thể mất vài phút. Có thể tạm dừng rồi tiếp tục sau — tiến độ được lưu trên máy chủ."
 msgstr "Gia phả lớn có thể mất vài phút. Có thể tạm dừng rồi tiếp tục sau — tiến độ được lưu trên máy chủ."
+
+#: src/components/AppDrawer.tsx
+#: src/components/AppHeader.tsx
+#: src/components/AuthLayout.tsx
+#: src/components/PlatformShell.tsx
+msgid "GIA PHẢ V3"
+msgstr "GIA PHẢ V3"
 
 #: src/pages/site/ClanSiteLayout.tsx
 msgid "Gia phả, bảng tin và những câu chuyện của dòng họ — để con cháu ở xa vẫn biết đường về."
@@ -7880,10 +7899,6 @@ msgstr "Giấy khai sinh · bia mộ · gia phả cũ · nghe bố mẹ kể…"
 msgid "Giấy ngà"
 msgstr "Giấy ngà"
 
-#: src/pages/Share.tsx
-msgid "Giỗ"
-msgstr "Giỗ"
-
 #: src/components/ui/date-picker.tsx
 msgid "Giờ"
 msgstr "Giờ"
@@ -7909,7 +7924,6 @@ msgstr "Giờ hắc đạo (tránh)"
 msgid "Giờ hoàng đạo (tốt)"
 msgstr "Giờ hoàng đạo (tốt)"
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "Giỗ tổ"
 msgstr "Giỗ tổ"
@@ -7972,7 +7986,6 @@ msgstr "Giới thiệu"
 #: src/components/QuickAddSheet.tsx
 #: src/components/QuickAddSheet.tsx
 #: src/components/QuickAddSheet.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/clan/Relations.tsx
@@ -8349,8 +8362,6 @@ msgstr "Gửi thông báo test"
 msgid "Gửi tin nhắn"
 msgstr "Gửi tin nhắn"
 
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Gửi tro cốt ở chùa"
 msgstr "Gửi tro cốt ở chùa"
@@ -8514,7 +8525,6 @@ msgstr "Hiện hướng dẫn"
 msgid "Hiện hướng dẫn 3 bước"
 msgstr "Hiện hướng dẫn 3 bước"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Hiện hữu"
 msgstr "Hiện hữu"
@@ -8590,8 +8600,6 @@ msgid "Hiệu lực (ngày)"
 msgstr "Hiệu lực (ngày)"
 
 #: src/components/HeritagePhotosSection.tsx
-#: src/components/SharedHeritageCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
 #: src/pages/site/SiteHeritageItem.tsx
@@ -8622,7 +8630,6 @@ msgstr "Hình nền mờ"
 msgid "Hình nền mờ của sổ"
 msgstr "Hình nền mờ của sổ"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
 #: src/pages/clan/RestingPlaceForm.tsx
 msgid "Hình thức"
@@ -8822,7 +8829,6 @@ msgstr "hỏi {0}"
 msgid "Hỏi {0}"
 msgstr "Hỏi {0}"
 
-#: src/pages/Share.tsx
 #: src/pages/site/SiteContribute.tsx
 msgid "Hỏi & trả lời"
 msgstr "Hỏi & trả lời"
@@ -8834,10 +8840,6 @@ msgstr "Hỏi ai? (không bắt buộc)"
 #: src/pages/Contact.tsx
 msgid "Hỏi cách dùng, hỏi về dữ liệu…"
 msgstr "Hỏi cách dùng, hỏi về dữ liệu…"
-
-#: src/pages/Share.tsx
-msgid "Hỏi đáp"
-msgstr "Hỏi đáp"
 
 #: src/lib/timeline/eras.ts
 msgid "Hội nhập"
@@ -8957,8 +8959,8 @@ msgstr "Hướng dẫn cho trang này"
 
 #: src/lib/pageTitle.ts
 #: src/lib/pageTitle.ts
-msgid "Hướng dẫn dùng Dòng Họ Việt: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung."
-msgstr "Hướng dẫn dùng Dòng Họ Việt: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung."
+msgid "Hướng dẫn dùng GIA PHẢ V3: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung."
+msgstr "Hướng dẫn dùng GIA PHẢ V3: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung."
 
 #: src/lib/navModel.tsx
 msgid "Hướng dẫn dùng từng tính năng."
@@ -9126,8 +9128,12 @@ msgid "Kể chuyện ông bà"
 msgstr "Kể chuyện ông bà"
 
 #: src/pages/clan/HeritageForm.tsx
-msgid "Kể lại bằng lời của bạn… (có thể dùng nút micro trên bàn phím điện thoại để đọc cho máy ghi)"
-msgstr "Kể lại bằng lời của bạn… (có thể dùng nút micro trên bàn phím điện thoại để đọc cho máy ghi)"
+msgid "Kể lại bằng lời của bạn… (hỗ trợ Markdown: ## tiêu đề, - danh sách, > trích dẫn)"
+msgstr "Kể lại bằng lời của bạn… (hỗ trợ Markdown: ## tiêu đề, - danh sách, > trích dẫn)"
+
+#: src/pages/clan/Tree.tsx
+msgid "Kèm cả thành viên chưa gắn vào cây"
+msgstr "Kèm cả thành viên chưa gắn vào cây"
 
 #: src/pages/clan/Tree.tsx
 msgid "Kèm trang “Sơ đồ cây gia phả” (dạng thư mục)"
@@ -9208,8 +9214,6 @@ msgid "Kết quả"
 msgstr "Kết quả"
 
 #: src/components/McpGuidePanel.tsx
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/honor.ts
 #: src/lib/queries/restingPlaces.ts
 #: src/pages/admin/Feedback.tsx
@@ -9935,6 +9939,15 @@ msgstr "Không tải được bài viết."
 msgid "Không tải được danh sách chia sẻ."
 msgstr "Không tải được danh sách chia sẻ."
 
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tải được danh sách người trong dòng họ."
+msgstr "Không tải được danh sách người trong dòng họ."
+
+#: src/pages/clan/NewPerson.tsx
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tải được danh sách người."
+msgstr "Không tải được danh sách người."
+
 #: src/pages/clan/TreeCanvases.tsx
 msgid "Không tải được danh sách:"
 msgstr "Không tải được danh sách:"
@@ -9986,9 +9999,7 @@ msgstr "Không tạo được mã QR"
 msgid "Không tạo được PDF"
 msgstr "Không tạo được PDF"
 
-#: src/pages/clan/HeritageDetail.tsx
-#: src/pages/clan/PersonDetail.tsx
-#: src/pages/clan/RestingPlaceDetail.tsx
+#: src/hooks/useShareQr.ts
 msgid "Không tạo được QR"
 msgstr "Không tạo được QR"
 
@@ -10112,6 +10123,22 @@ msgstr "Không tìm thấy mốc này (có thể đã bị xoá)."
 msgid "Không tìm thấy ngày đẹp phù hợp trong khoảng này."
 msgstr "Không tìm thấy ngày đẹp phù hợp trong khoảng này."
 
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người cha đã chọn."
+msgstr "Không tìm thấy người cha đã chọn."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người cha phù hợp."
+msgstr "Không tìm thấy người cha phù hợp."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người mẹ đã chọn."
+msgstr "Không tìm thấy người mẹ đã chọn."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Không tìm thấy người mẹ phù hợp."
+msgstr "Không tìm thấy người mẹ phù hợp."
+
 #: src/pages/site/SitePerson.tsx
 msgid "Không tìm thấy người này trong cây."
 msgstr "Không tìm thấy người này trong cây."
@@ -10127,11 +10154,6 @@ msgstr "Không tìm thấy tài khoản có email {inviteEmail}. Họ cần đă
 #: src/pages/AnnouncementDetail.tsx
 msgid "Không tìm thấy thông báo này. Có thể đã hết hạn hoặc bị xoá."
 msgstr "Không tìm thấy thông báo này. Có thể đã hết hạn hoặc bị xoá."
-
-#: src/pages/Share.tsx
-#: src/pages/site/FocusPage.tsx
-msgid "Không tìm thấy thông tin người này."
-msgstr "Không tìm thấy thông tin người này."
 
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
@@ -10342,10 +10364,6 @@ msgstr "kinh độ"
 msgid "kinship-picker-{0}-input"
 msgstr "kinship-picker-{0}-input"
 
-#: src/lib/relations.ts
-msgid "Vãi"
-msgstr "Vãi"
-
 #: src/pages/site/SitePerson.tsx
 msgid "Ký ức gia đình"
 msgstr "Ký ức gia đình"
@@ -10360,8 +10378,8 @@ msgid "Là vợ / chồng"
 msgstr "Là vợ / chồng"
 
 #: src/pages/site/ClanSiteLayout.tsx
-msgid "Làm bằng Dòng Họ Việt"
-msgstr "Làm bằng Dòng Họ Việt"
+msgid "Làm bằng GIA PHẢ V3"
+msgstr "Làm bằng GIA PHẢ V3"
 
 #: src/pages/clan/TreeCanvas.tsx
 msgid "Làm lại (Ctrl+Shift+Z)"
@@ -10409,7 +10427,6 @@ msgstr "Làng xã"
 msgid "Làng, xã, thành phố…"
 msgstr "Làng, xã, thành phố…"
 
-#: src/components/SharedHeritageCard.tsx
 #: src/pages/clan/HeritageDetail.tsx
 msgid "Lập / xây năm"
 msgstr "Lập / xây năm"
@@ -10563,8 +10580,8 @@ msgid "Lịch sử cải táng"
 msgstr "Lịch sử cải táng"
 
 #: src/components/BookTextsSection.tsx
-msgid "Lịch sử dòng họ: phát tích, vị tổ khai cơ và tiểu sử; tổ quán (địa lý, lịch sử xóm ấp, đình miếu); truyền thống lao động, văn hoá, yêu nước; đặc điểm dòng họ và phương hướng xây dựng dòng họ văn hoá. Số liệu nam/nữ, số đời, từng chi được sổ tự thêm từ dữ liệu. Xuống dòng để tách đoạn."
-msgstr "Lịch sử dòng họ: phát tích, vị tổ khai cơ và tiểu sử; tổ quán (địa lý, lịch sử xóm ấp, đình miếu); truyền thống lao động, văn hoá, yêu nước; đặc điểm dòng họ và phương hướng xây dựng dòng họ văn hoá. Số liệu nam/nữ, số đời, từng chi được sổ tự thêm từ dữ liệu. Xuống dòng để tách đoạn."
+msgid "Lịch sử dòng họ: phát tích, vị tổ khai cơ và tiểu sử; tổ quán (địa lý, lịch sử xóm ấp, đình miếu); truyền thống lao động, văn hoá, yêu nước; đặc điểm dòng họ và phương hướng xây dựng dòng họ văn hoá. Số liệu nam/nữ, số đời, từng chi được sổ tự thêm từ dữ liệu. Hỗ trợ Markdown (## tiêu đề, - danh sách, > trích dẫn, **đậm**); xuống dòng để tách đoạn."
+msgstr "Lịch sử dòng họ: phát tích, vị tổ khai cơ và tiểu sử; tổ quán (địa lý, lịch sử xóm ấp, đình miếu); truyền thống lao động, văn hoá, yêu nước; đặc điểm dòng họ và phương hướng xây dựng dòng họ văn hoá. Số liệu nam/nữ, số đời, từng chi được sổ tự thêm từ dữ liệu. Hỗ trợ Markdown (## tiêu đề, - danh sách, > trích dẫn, **đậm**); xuống dòng để tách đoạn."
 
 #: src/pages/clan/Audit.tsx
 msgid "Lịch sử mọi thay đổi với người, gia đình và chi. Editor/admin có thể khôi phục."
@@ -10648,6 +10665,10 @@ msgstr "Liên kết họ"
 #: src/pages/KhoeCard.tsx
 msgid "Liên kết không còn hiệu lực"
 msgstr "Liên kết không còn hiệu lực"
+
+#: src/pages/site/ClanSiteRoot.tsx
+msgid "Liên kết này không hợp lệ hoặc đã hết hạn."
+msgstr "Liên kết này không hợp lệ hoặc đã hết hạn."
 
 #: src/components/HeritagePhotosSection.tsx
 #: src/pages/clan/HeritageDetail.tsx
@@ -11297,8 +11318,12 @@ msgid "Mã QR không hợp lệ."
 msgstr "Mã QR không hợp lệ."
 
 #: src/pages/Login.tsx
-msgid "Mã QR không thuộc Dòng Họ Việt. Bỏ qua để bảo vệ tài khoản."
-msgstr "Mã QR không thuộc Dòng Họ Việt. Bỏ qua để bảo vệ tài khoản."
+msgid "Mã QR không thuộc GIA PHẢ V3. Bỏ qua để bảo vệ tài khoản."
+msgstr "Mã QR không thuộc GIA PHẢ V3. Bỏ qua để bảo vệ tài khoản."
+
+#: src/components/HeaderActions.tsx
+msgid "Mã QR mở app"
+msgstr "Mã QR mở app"
 
 #: src/lib/navModel.tsx
 msgid "Mã QR từng người để in/khắc — quét ra trang cá nhân."
@@ -11307,6 +11332,11 @@ msgstr "Mã QR từng người để in/khắc — quét ra trang cá nhân."
 #: src/components/timeline/TimelinePoster.tsx
 msgid "Mã QR xem dòng thời gian"
 msgstr "Mã QR xem dòng thời gian"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Mặc định"
+msgstr "Mặc định"
 
 #: src/components/community/InviteCardDialog.tsx
 msgid "Mặc định (theo lựa chọn ở trên)"
@@ -11364,10 +11394,18 @@ msgstr "mất {0}"
 msgid "Mật khẩu"
 msgstr "Mật khẩu"
 
+#: src/pages/Login.tsx
+msgid "Mật khẩu (tối thiểu 8 ký tự)"
+msgstr "Mật khẩu (tối thiểu 8 ký tự)"
+
 #: src/pages/Account.tsx
 #: src/pages/ResetPassword.tsx
 msgid "Mật khẩu mới"
 msgstr "Mật khẩu mới"
+
+#: src/pages/ResetPassword.tsx
+msgid "Mật khẩu mới (tối thiểu 8 ký tự)"
+msgstr "Mật khẩu mới (tối thiểu 8 ký tự)"
 
 #: src/pages/ResetPassword.tsx
 msgid "Mật khẩu nhập lại không khớp."
@@ -11398,10 +11436,27 @@ msgstr "Mẫu chữ trên ảnh"
 msgid "Màu da bò sẫm, như gia phả xưa"
 msgstr "Màu da bò sẫm, như gia phả xưa"
 
+#: src/components/tree/TreeOptionsPanel.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Màu đường nối trên cây"
+msgstr "Màu đường nối trên cây"
+
 #: src/components/gallery/GalleryScene.tsx
 #: src/components/gallery/GalleryScene.tsx
 msgid "Màu phòng tuỳ chỉnh"
 msgstr "Màu phòng tuỳ chỉnh"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Màu thẻ {label}"
+msgstr "Màu thẻ {label}"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Màu thẻ theo vai"
+msgstr "Màu thẻ theo vai"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Màu theo con trai / con gái"
+msgstr "Màu theo con trai / con gái"
 
 #: src/components/gallery/GalleryScene.tsx
 msgid "Màu trơn"
@@ -11426,6 +11481,8 @@ msgstr "mẹ"
 
 #: src/components/QuickAddSheet.tsx
 #: src/pages/clan/Import.tsx
+#: src/pages/clan/NewPerson.tsx
+#: src/pages/clan/NewPerson.tsx
 #: src/pages/clan/Relations.tsx
 msgid "Mẹ"
 msgstr "Mẹ"
@@ -11484,13 +11541,11 @@ msgstr "Mở"
 msgid "Mở {0}"
 msgstr "Mở {0}"
 
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Mộ / chôn cất"
 msgstr "Mộ / chôn cất"
 
-#: src/components/ShareAppQrButton.tsx
+#: src/components/HeaderActions.tsx
 msgid "Mở camera điện thoại, hướng vào mã QR để mở app."
 msgstr "Mở camera điện thoại, hướng vào mã QR để mở app."
 
@@ -11539,13 +11594,17 @@ msgstr "Mở dòng họ →"
 msgid "Mở dòng họ ↗"
 msgstr "Mở dòng họ ↗"
 
-#: src/components/ShareAppQrButton.tsx
-msgid "Mở Dòng Họ Việt trên điện thoại"
-msgstr "Mở Dòng Họ Việt trên điện thoại"
+#: src/components/HeaderActions.tsx
+msgid "Mở GIA PHẢ V3 trên điện thoại"
+msgstr "Mở GIA PHẢ V3 trên điện thoại"
 
 #: src/pages/clan/Relations.tsx
 msgid "Mở hồ sơ →"
 msgstr "Mở hồ sơ →"
+
+#: src/pages/clan/Tree.tsx
+msgid "Mở hồ sơ đầy đủ ở ngăn bên cạnh: tiểu sử, quan hệ, ngày giỗ, ảnh… Bạn vẫn ở lại trang cây."
+msgstr "Mở hồ sơ đầy đủ ở ngăn bên cạnh: tiểu sử, quan hệ, ngày giỗ, ảnh… Bạn vẫn ở lại trang cây."
 
 #: src/pages/clan/MosaicDetail.tsx
 msgid "Mở lại"
@@ -11589,13 +11648,10 @@ msgstr "Mở Mộ phần & tro cốt → sửa từng nơi và chọn Tỉnh / X
 msgid "Mộ phần"
 msgstr "Mộ phần"
 
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
-#: src/pages/Share.tsx
 msgid "Mộ phần / tro cốt"
 msgstr "Mộ phần / tro cốt"
 
-#: src/components/share/ShareOverview.tsx
 #: src/components/ShareSectionsCard.tsx
 #: src/lib/clanFeatures.ts
 #: src/lib/navModel.tsx
@@ -11907,6 +11963,11 @@ msgstr "Mời người, đổi vai trò, gỡ thành viên."
 msgid "Mời người, đổi vai trò."
 msgstr "Mời người, đổi vai trò."
 
+#: src/components/tree/TreeGuide.tsx
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Mỗi nhà một màu"
+msgstr "Mỗi nhà một màu"
+
 #: src/pages/Podcast.tsx
 msgid "Mới nhất"
 msgstr "Mới nhất"
@@ -12114,9 +12175,6 @@ msgstr "Muốn xem thêm, mở"
 #: src/components/PersonFormFields.tsx
 #: src/components/PersonFormFields.tsx
 #: src/components/RelationshipGroup.tsx
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedPersonCard.tsx
-#: src/components/tree/TreeGuide.tsx
 #: src/components/Tree3DView.tsx
 #: src/pages/clan/Inlaws.tsx
 #: src/pages/clan/Inlaws.tsx
@@ -12174,6 +12232,10 @@ msgstr "Năm {yearNum} đã có {0} mốc khác. Số nhỏ hiện trước, đ�
 msgid "Năm biên soạn"
 msgstr "Năm biên soạn"
 
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Nam cùng huyết thống"
+msgstr "Nam cùng huyết thống"
+
 #: src/components/community/MemoryForm.tsx
 msgid "Năm không hợp lệ"
 msgstr "Năm không hợp lệ"
@@ -12229,6 +12291,10 @@ msgstr "Năm sinh (âm)"
 #: src/components/QuickDateFixSheet.tsx
 msgid "Năm sinh không hợp lệ"
 msgstr "Năm sinh không hợp lệ"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Nam về làm rể"
+msgstr "Nam về làm rể"
 
 #: src/pages/clan/RestingPlaceDetail.tsx
 msgid "Năm xây"
@@ -12288,6 +12354,14 @@ msgstr "Nền: Rồng"
 msgid "Nét đứt"
 msgstr "Nét đứt"
 
+#: src/pages/clan/NewPerson.tsx
+msgid "Nếu chưa rõ cha, có thể để trống."
+msgstr "Nếu chưa rõ cha, có thể để trống."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nếu chưa rõ mẹ, có thể để trống."
+msgstr "Nếu chưa rõ mẹ, có thể để trống."
+
 #: src/lib/tipCatalogue.ts
 msgid "Nếu đã có danh sách trong Excel, có thể nhập hàng loạt thay vì gõ từng người."
 msgstr "Nếu đã có danh sách trong Excel, có thể nhập hàng loạt thay vì gõ từng người."
@@ -12325,6 +12399,7 @@ msgid "Ngang"
 msgstr "Ngang"
 
 #: src/components/CalendarDateInput.tsx
+#: src/pages/site/SiteHonor.tsx
 msgid "Ngày"
 msgstr "Ngày"
 
@@ -12396,7 +12471,6 @@ msgstr "Ngày Giải phóng miền Nam"
 #: src/components/ContributionDiffView.tsx
 #: src/components/EventsCalendar.tsx
 #: src/components/EventsCalendar.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/components/SubscriptionSettings.tsx
 #: src/components/UpcomingCompactRow.tsx
 #: src/components/UpcomingEventRow.tsx
@@ -12451,7 +12525,6 @@ msgstr "Ngày mai"
 
 #: src/components/ContributionDiffView.tsx
 #: src/components/ContributionDiffView.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
@@ -12459,7 +12532,6 @@ msgid "Ngày mất"
 msgstr "Ngày mất"
 
 #: src/components/ContributionDiffView.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 msgid "Ngày mất (âm)"
 msgstr "Ngày mất (âm)"
@@ -12482,7 +12554,6 @@ msgstr "ngày sinh"
 #: src/components/ContributionDiffView.tsx
 #: src/components/PersonFormFields.tsx
 #: src/components/PersonFormFields.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
@@ -12490,7 +12561,6 @@ msgid "Ngày sinh"
 msgstr "Ngày sinh"
 
 #: src/components/ContributionDiffView.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 msgid "Ngày sinh (âm)"
 msgstr "Ngày sinh (âm)"
@@ -12507,7 +12577,6 @@ msgstr "Ngày tạo"
 msgid "Ngày tham gia"
 msgstr "Ngày tham gia"
 
-#: src/pages/Share.tsx
 #: src/pages/site/SiteNotices.tsx
 msgid "Ngày tháng, nơi chốn của người còn sống không hiển thị ở bản xem này."
 msgstr "Ngày tháng, nơi chốn của người còn sống không hiển thị ở bản xem này."
@@ -12618,8 +12687,6 @@ msgid "Ngũ hành {0}"
 msgstr "Ngũ hành {0}"
 
 #: src/components/MapOverviewCard.tsx
-#: src/components/share/ShareOverview.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/pages/clan/MapStats.tsx
 #: src/pages/clan/People.tsx
 #: src/pages/clan/QrExport.tsx
@@ -12647,7 +12714,6 @@ msgstr "Người"
 msgid "Người A"
 msgstr "Người A"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
 #: src/pages/site/SiteGraves.tsx
 msgid "Người an nghỉ"
@@ -12777,7 +12843,6 @@ msgid "Người gửi"
 msgstr "Người gửi"
 
 #: src/components/EventDetailDialog.tsx
-#: src/components/SharedHeritageCard.tsx
 #: src/pages/clan/BoardPostDetail.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/site/SiteHeritageItem.tsx
@@ -12984,8 +13049,6 @@ msgstr "Nhà Hồ"
 msgid "Nhà Lê sơ"
 msgstr "Nhà Lê sơ"
 
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Nhà lưu tro / tháp cốt"
 msgstr "Nhà lưu tro / tháp cốt"
@@ -13111,12 +13174,24 @@ msgid "Nhập lại mật khẩu"
 msgstr "Nhập lại mật khẩu"
 
 #: src/pages/ResetPassword.tsx
+msgid "Nhập lại mật khẩu mới"
+msgstr "Nhập lại mật khẩu mới"
+
+#: src/pages/ResetPassword.tsx
 msgid "Nhập mật khẩu mới cho tài khoản"
 msgstr "Nhập mật khẩu mới cho tài khoản"
 
 #: src/components/BirthOrderPicker.tsx
 msgid "Nhập số (≥ 7)"
 msgstr "Nhập số (≥ 7)"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nhập tên để tìm cha."
+msgstr "Nhập tên để tìm cha."
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Nhập tên để tìm mẹ."
+msgstr "Nhập tên để tìm mẹ."
 
 #: src/components/McpGuidePanel.tsx
 msgid "Nhập tên, dán địa chỉ kết nối vào ô Server URL"
@@ -13257,6 +13332,10 @@ msgstr "Những mục dùng hằng ngày."
 msgid "Những năm đấu tranh giành độc lập"
 msgstr "Những năm đấu tranh giành độc lập"
 
+#: src/pages/clan/Tree.tsx
+msgid "Những người chưa nối được tới Thuỷ tổ (chưa có cha mẹ trong cây) sẽ xếp rời ở cuối sơ đồ. Mặc định tắt cho cây gọn đẹp; danh bạ trong sổ vẫn có đủ mọi người."
+msgstr "Những người chưa nối được tới Thuỷ tổ (chưa có cha mẹ trong cây) sẽ xếp rời ở cuối sơ đồ. Mặc định tắt cho cây gọn đẹp; danh bạ trong sổ vẫn có đủ mọi người."
+
 #: src/components/TreeFolderView.tsx
 msgid "Những người này chưa có cha/mẹ trong gia phả nên chưa nối được vào nhánh nào."
 msgstr "Những người này chưa có cha/mẹ trong gia phả nên chưa nối được vào nhánh nào."
@@ -13265,7 +13344,6 @@ msgstr "Những người này chưa có cha/mẹ trong gia phả nên chưa nố
 msgid "Niên hiệu"
 msgstr "Niên hiệu"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
 msgid "Nơi"
 msgstr "Nơi"
@@ -13282,7 +13360,6 @@ msgid "Nơi an nghỉ"
 msgstr "Nơi an nghỉ"
 
 #. placeholder {0}: names.join(", ")
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
 msgid "Nơi an nghỉ của {0}."
 msgstr "Nơi an nghỉ của {0}."
@@ -13313,7 +13390,6 @@ msgstr "Nơi an nghỉ liên quan"
 #: src/components/ContributionDiffView.tsx
 #: src/components/ContributionDiffView.tsx
 #: src/components/PersonFormFields.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/People.tsx
 #: src/pages/clan/PersonDetail.tsx
@@ -13355,11 +13431,6 @@ msgstr "Nội dung chung về phong tục – nghi lễ Việt Nam từ Sổ tay
 msgid "Nội dung đoạn này…"
 msgstr "Nội dung đoạn này…"
 
-#: src/pages/Share.tsx
-#: src/pages/Share.tsx
-msgid "Nội dung dòng họ"
-msgstr "Nội dung dòng họ"
-
 #: src/pages/Customs.tsx
 msgid "Nội dung mang tính tham khảo; phong tục có thể khác nhau theo vùng."
 msgstr "Nội dung mang tính tham khảo; phong tục có thể khác nhau theo vùng."
@@ -13371,6 +13442,10 @@ msgstr "Nội dung sẽ được nối vào tiểu sử hiện tại. Tiếp t�
 #: src/pages/CustomsDetail.tsx
 msgid "Nội dung tham khảo; phong tục có thể khác nhau theo vùng/gia đình."
 msgstr "Nội dung tham khảo; phong tục có thể khác nhau theo vùng/gia đình."
+
+#: src/pages/admin/Announcements.tsx
+msgid "Nội dung thông báo (hỗ trợ Markdown: ## tiêu đề, - danh sách, > trích dẫn, **đậm**)"
+msgstr "Nội dung thông báo (hỗ trợ Markdown: ## tiêu đề, - danh sách, > trích dẫn, **đậm**)"
 
 #: src/pages/clan/AddParent.tsx
 msgid "Nối một người đã có sẵn trong cây làm cha/mẹ của người này (thay vì tạo mới) — tránh trùng người."
@@ -13406,7 +13481,6 @@ msgstr "Nơi rải tro"
 #: src/components/ContributionDiffView.tsx
 #: src/components/ContributionDiffView.tsx
 #: src/components/PersonFormFields.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
@@ -13453,9 +13527,6 @@ msgstr "Notify thất bại (tổng)"
 #: src/components/PersonFormFields.tsx
 #: src/components/QuickAddSheet.tsx
 #: src/components/RelationshipGroup.tsx
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedPersonCard.tsx
-#: src/components/tree/TreeGuide.tsx
 #: src/components/Tree3DView.tsx
 #: src/pages/clan/Inlaws.tsx
 #: src/pages/clan/Inlaws.tsx
@@ -13483,6 +13554,14 @@ msgstr "Notify thất bại (tổng)"
 msgid "Nữ"
 msgstr "Nữ"
 
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Nữ cùng huyết thống"
+msgstr "Nữ cùng huyết thống"
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Nữ về làm dâu"
+msgstr "Nữ về làm dâu"
+
 #: src/components/BackgroundPicker.tsx
 msgid "Núi sương"
 msgstr "Núi sương"
@@ -13500,7 +13579,6 @@ msgstr "Ô chữ"
 msgid "Ở cuối"
 msgstr "Ở cuối"
 
-#: src/components/SharedHeritageCard.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/clan/HeritageForm.tsx
 msgid "Ở đâu"
@@ -13760,7 +13838,6 @@ msgstr "Qua link"
 
 #: src/components/ContributionDiffView.tsx
 #: src/components/PersonRelationsQuick.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/ContributionDetail.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/clan/Relations.tsx
@@ -13887,7 +13964,6 @@ msgstr "Quay về bảng tin"
 msgid "Quay về tự động"
 msgstr "Quay về tự động"
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "Quê gốc"
 msgstr "Quê gốc"
@@ -13971,6 +14047,10 @@ msgstr "Quỹ"
 msgid "Quỹ chung"
 msgstr "Quỹ chung"
 
+#: src/lib/navModel.tsx
+msgid "Quy định khi dùng GIA PHẢ V3."
+msgstr "Quy định khi dùng GIA PHẢ V3."
+
 #: src/lib/pageTitle.ts
 msgid "Quỹ dòng họ"
 msgstr "Quỹ dòng họ"
@@ -14003,8 +14083,6 @@ msgstr "Quyền khi tham gia"
 msgid "Radio"
 msgstr "Radio"
 
-#: src/components/SharedPersonCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Rải tro"
 msgstr "Rải tro"
@@ -14021,7 +14099,6 @@ msgstr "Rằm tháng Tám — Tết đoàn viên, phá cỗ trông trăng."
 msgid "Rằm tháng Tư — ngày Đức Phật đản sinh."
 msgstr "Rằm tháng Tư — ngày Đức Phật đản sinh."
 
-#: src/components/AppDrawer.tsx
 #: src/components/ClanFormFields.tsx
 #: src/pages/admin/Clans.tsx
 #: src/pages/admin/Clans.tsx
@@ -14267,6 +14344,10 @@ msgstr "Sơ đồ phả hệ — zoom/pan, đặt người làm tâm, đổi hư
 msgid "Số đời"
 msgstr "Số đời"
 
+#: src/components/ClanFormFields.tsx
+msgid "Số đời hiển thị mặc định trên Cây gia phả"
+msgstr "Số đời hiển thị mặc định trên Cây gia phả"
+
 #: src/components/tree/TreeOptionsPanel.tsx
 msgid "Số đời hiển thị quanh người làm tâm"
 msgstr "Số đời hiển thị quanh người làm tâm"
@@ -14389,6 +14470,10 @@ msgstr "Sổ thu chi minh bạch."
 msgid "Sổ thu/chi minh bạch — mọi thành viên đều xem được."
 msgstr "Sổ thu/chi minh bạch — mọi thành viên đều xem được."
 
+#: src/pages/site/SiteHonor.tsx
+msgid "Số tiền"
+msgstr "Số tiền"
+
 #: src/pages/clan/ClanFund.tsx
 #: src/pages/clan/HonorBook.tsx
 msgid "Số tiền (đ)"
@@ -14432,7 +14517,6 @@ msgid "Sự kiện"
 msgstr "Sự kiện"
 
 #: src/components/ShareSectionsCard.tsx
-#: src/pages/Share.tsx
 #: src/pages/site/ClanSiteLayout.tsx
 #: src/pages/site/SiteEvents.tsx
 msgid "Sự kiện & giỗ"
@@ -14562,6 +14646,10 @@ msgstr "Sửa tập"
 #: src/lib/navModel.tsx
 msgid "Sửa tên, mô tả, chi; soạn lời nói đầu, phả ký, ngoại phả."
 msgstr "Sửa tên, mô tả, chi; soạn lời nói đầu, phả ký, ngoại phả."
+
+#: src/pages/clan/Tree.tsx
+msgid "Sửa tên, ngày sinh, ngày mất, nơi ở và các thông tin khác của người này."
+msgstr "Sửa tên, ngày sinh, ngày mất, nơi ở và các thông tin khác của người này."
 
 #: src/pages/clan/Members.tsx
 msgid "Sửa thành viên"
@@ -14730,6 +14818,10 @@ msgstr "Tài khoản tổng"
 msgid "Tải lại"
 msgstr "Tải lại"
 
+#: src/components/HeaderActions.tsx
+msgid "Tải lại dữ liệu"
+msgstr "Tải lại dữ liệu"
+
 #: src/pages/admin/shared.tsx
 msgid "Tải lại dữ liệu mới nhất"
 msgstr "Tải lại dữ liệu mới nhất"
@@ -14834,10 +14926,6 @@ msgstr "Tạo bức ghép"
 msgid "Tạo cây đầu tiên để tự sắp xếp phả đồ theo ý, hoặc mở cây tự xếp để xem thử."
 msgstr "Tạo cây đầu tiên để tự sắp xếp phả đồ theo ý, hoặc mở cây tự xếp để xem thử."
 
-#: src/pages/Share.tsx
-msgid "Tạo cây gia phả cho dòng họ bạn — miễn phí, chỉ vài phút."
-msgstr "Tạo cây gia phả cho dòng họ bạn — miễn phí, chỉ vài phút."
-
 #: src/components/treeCanvas/NewCanvasPanel.tsx
 #: src/pages/clan/TreeCanvases.tsx
 #: src/pages/clan/TreeCanvases.tsx
@@ -14875,10 +14963,6 @@ msgstr "Tạo dòng thời gian riêng cho một thành viên. Sau đó thêm c�
 #: src/pages/site/ClanSiteLayout.tsx
 msgid "Tạo gia phả cho họ bạn"
 msgstr "Tạo gia phả cho họ bạn"
-
-#: src/pages/Share.tsx
-msgid "Tạo gia phả miễn phí"
-msgstr "Tạo gia phả miễn phí"
 
 #: src/pages/clan/ShareHub.tsx
 msgid "Tạo liên kết"
@@ -14933,6 +15017,10 @@ msgstr "Tạo link riêng gửi qua Zalo / Facebook. Người nhận mở link l
 #: src/pages/clan/InlawsNew.tsx
 msgid "Tạo mã mời"
 msgstr "Tạo mã mời"
+
+#: src/pages/Signup.tsx
+msgid "Tạo mật khẩu"
+msgstr "Tạo mật khẩu"
 
 #: src/pages/clan/RestingPlaceDetail.tsx
 msgid "Tảo mộ {title}"
@@ -15048,6 +15136,7 @@ msgstr "Tất cả"
 msgid "Tất cả ({0})"
 msgstr "Tất cả ({0})"
 
+#: src/components/ClanFormFields.tsx
 #: src/components/tree/TreeOptionsPanel.tsx
 msgid "Tất cả các đời"
 msgstr "Tất cả các đời"
@@ -15257,7 +15346,6 @@ msgid "Tên hiển thị trong dòng họ và các sự kiện. Không phải em
 msgstr "Tên hiển thị trong dòng họ và các sự kiện. Không phải email."
 
 #: src/components/ContributionDiffView.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
@@ -15293,7 +15381,6 @@ msgid "Tên thuỵ"
 msgstr "Tên thuỵ"
 
 #: src/components/PersonFormFields.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
@@ -15306,7 +15393,6 @@ msgstr "Tên token"
 
 #: src/components/ContributionDiffView.tsx
 #: src/components/PersonFormFields.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
@@ -15509,7 +15595,6 @@ msgstr "Thao tác nhanh"
 msgid "Thấp"
 msgstr "Thấp"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/lib/queries/restingPlaces.ts
 msgid "Thất lạc"
 msgstr "Thất lạc"
@@ -15619,8 +15704,8 @@ msgid "Thêm {grow} người trong 30 ngày qua"
 msgstr "Thêm {grow} người trong 30 ngày qua"
 
 #: src/pages/clan/NewPerson.tsx
-msgid "Thêm 1 người vào dòng họ. Có thể đánh dấu Thuỷ tổ."
-msgstr "Thêm 1 người vào dòng họ. Có thể đánh dấu Thuỷ tổ."
+msgid "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."
+msgstr "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."
 
 #: src/components/RestingPlacePhotosSection.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
@@ -15677,6 +15762,10 @@ msgstr "Thêm con"
 msgid "Thêm con / vợ-chồng nhanh"
 msgstr "Thêm con / vợ-chồng nhanh"
 
+#: src/pages/clan/Tree.tsx
+msgid "Thêm con, vợ/chồng hoặc cha/mẹ cho người này, nhập nhanh vài thông tin."
+msgstr "Thêm con, vợ/chồng hoặc cha/mẹ cho người này, nhập nhanh vài thông tin."
+
 #: src/lib/nextSteps.ts
 msgid "Thêm để cả họ được nhắc"
 msgstr "Thêm để cả họ được nhắc"
@@ -15698,14 +15787,14 @@ msgstr "Thêm đời trên"
 msgid "Thêm dòng"
 msgstr "Thêm dòng"
 
-#: src/components/InstallAppButton.tsx
-msgid "Thêm Dòng Họ Việt vào màn hình chính"
-msgstr "Thêm Dòng Họ Việt vào màn hình chính"
-
 #: src/pages/clan/TimelineList.tsx
 #: src/pages/clan/TimelineList.tsx
 msgid "Thêm dòng thời gian"
 msgstr "Thêm dòng thời gian"
+
+#: src/components/InstallAppButton.tsx
+msgid "Thêm GIA PHẢ V3 vào màn hình chính"
+msgstr "Thêm GIA PHẢ V3 vào màn hình chính"
 
 #: src/components/gallery/GalleryScene.tsx
 msgid "Thêm hiện vật 3D"
@@ -15775,6 +15864,7 @@ msgstr "Thêm mục di sản"
 #: src/pages/clan/NewPerson.tsx
 #: src/pages/clan/People.tsx
 #: src/pages/clan/People.tsx
+#: src/pages/clan/Tree.tsx
 #: src/pages/clan/Tree.tsx
 msgid "Thêm người"
 msgstr "Thêm người"
@@ -16125,8 +16215,6 @@ msgstr "Thống nhất đất nước"
 msgid "Thống nhất ngày 30/4/1975"
 msgstr "Thống nhất ngày 30/4/1975"
 
-#: src/components/SharedHeritageCard.tsx
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/clan/BoardPostDetail.tsx
 #: src/pages/clan/HeritageDetail.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
@@ -16148,7 +16236,6 @@ msgstr "thông tin bạn đã ghi"
 msgid "Thông tin chính"
 msgstr "Thông tin chính"
 
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/site/SitePerson.tsx
 msgid "Thông tin cơ bản"
@@ -16178,7 +16265,6 @@ msgstr "Thông tin mốc"
 msgid "Thông tin người"
 msgstr "Thông tin người"
 
-#: src/pages/Share.tsx
 #: src/pages/site/SiteNotices.tsx
 msgid "Thông tin nhạy cảm đã được ẩn"
 msgstr "Thông tin nhạy cảm đã được ẩn"
@@ -16401,7 +16487,6 @@ msgstr "Thuộc Minh và khởi nghĩa Lam Sơn"
 msgid "Thuỷ mặc"
 msgstr "Thuỷ mặc"
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "thuỷ tổ"
 msgstr "thuỷ tổ"
@@ -16522,7 +16607,6 @@ msgstr "Tiêu đề tập"
 
 #: src/components/ContributionDiffView.tsx
 #: src/components/PersonFormFields.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/Memories.tsx
 #: src/pages/clan/Merge.tsx
 #: src/pages/clan/PersonDetail.tsx
@@ -16557,6 +16641,10 @@ msgstr "Tìm cập nhật"
 #: src/pages/clan/TreeCanvases.tsx
 msgid "Tìm cây"
 msgstr "Tìm cây"
+
+#: src/pages/clan/NewPerson.tsx
+msgid "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
+msgstr "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
 
 #: src/pages/clan/Branches.tsx
 msgid "Tìm chi"
@@ -16641,6 +16729,10 @@ msgstr "Tìm kiếm (Ctrl/⌘ + K)"
 #: src/pages/clan/ClanMenu.tsx
 msgid "Tìm kiếm, ngôn ngữ, giao diện sáng/tối."
 msgstr "Tìm kiếm, ngôn ngữ, giao diện sáng/tối."
+
+#: src/components/tree/TreeOptionsPanel.tsx
+msgid "Tìm kiểu màu…"
+msgstr "Tìm kiểu màu…"
 
 #: src/components/timeline/TimelineMilestoneForm.tsx
 msgid "Tìm mẫu bối cảnh thời đại"
@@ -17150,6 +17242,7 @@ msgstr "Toàn quyền quản trị nền tảng.{0}"
 
 #: src/components/ClanApiTokensTab.tsx
 #: src/components/ClanApiTokensTab.tsx
+#: src/pages/clan/Tree.tsx
 msgid "Tôi"
 msgstr "Tôi"
 
@@ -17157,6 +17250,11 @@ msgstr "Tôi"
 #: src/pages/clan/TreeCanvas.tsx
 msgid "Tối"
 msgstr "Tối"
+
+#. placeholder {0}: me.full_name
+#: src/pages/clan/Tree.tsx
+msgid "Tôi · {0}"
+msgstr "Tôi · {0}"
 
 #: src/components/ContributeDialog.tsx
 msgid "Tôi có giấy chứng tử, hoặc bố tôi kể lại…"
@@ -17304,7 +17402,6 @@ msgstr "Tông phòng: {0}"
 #: src/components/ClanLayout.tsx
 #: src/lib/navModel.tsx
 #: src/pages/clan/Dashboard.tsx
-#: src/pages/Share.tsx
 msgid "Tổng quan"
 msgstr "Tổng quan"
 
@@ -17389,7 +17486,6 @@ msgid "Trang 'Việc cần làm' tự dò chỗ thiếu năm sinh / cha mẹ —
 msgstr "Trang 'Việc cần làm' tự dò chỗ thiếu năm sinh / cha mẹ — cả họ cùng bổ sung dần."
 
 #: src/components/ShareLinksSection.tsx
-#: src/pages/Share.tsx
 msgid "Trang cá nhân"
 msgstr "Trang cá nhân"
 
@@ -17420,7 +17516,6 @@ msgid "Trang này được bảo vệ bởi reCAPTCHA; áp dụng"
 msgstr "Trang này được bảo vệ bởi reCAPTCHA; áp dụng"
 
 #: src/components/Pagination.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteBoard.tsx
 #: src/pages/site/SiteListParts.tsx
 msgid "Trang sau"
@@ -17430,7 +17525,6 @@ msgstr "Trang sau"
 msgid "Trang sơ đồ cây"
 msgstr "Trang sơ đồ cây"
 
-#: src/components/SharedRestingPlaceCard.tsx
 #: src/pages/admin/Feedback.tsx
 #: src/pages/clan/Memories.tsx
 #: src/pages/clan/RestingPlaceDetail.tsx
@@ -17456,7 +17550,6 @@ msgid "Trang trống hoàn toàn"
 msgstr "Trang trống hoàn toàn"
 
 #: src/components/Pagination.tsx
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteBoard.tsx
 #: src/pages/site/SiteListParts.tsx
 msgid "Trang trước"
@@ -17624,7 +17717,6 @@ msgstr "Trường"
 msgid "Trưởng chi (tuỳ chọn)"
 msgstr "Trưởng chi (tuỳ chọn)"
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "Trưởng họ"
 msgstr "Trưởng họ"
@@ -17682,7 +17774,6 @@ msgstr "Tự chọn theo hình dạng cây"
 msgid "Từ dòng họ:"
 msgstr "Từ dòng họ:"
 
-#: src/components/share/ShareOverview.tsx
 #: src/pages/site/SiteHome.tsx
 msgid "Từ đường"
 msgstr "Từ đường"
@@ -17782,6 +17873,8 @@ msgstr "Tuỳ chỉnh trang chủ"
 
 #: src/components/CollapsibleFilters.tsx
 #: src/components/FormGroup.tsx
+#: src/components/HeaderActions.tsx
+#: src/components/HeaderActions.tsx
 #: src/components/HeaderActions.tsx
 #: src/components/HeaderActions.tsx
 #: src/components/PersonAddressCard.tsx
@@ -17884,6 +17977,10 @@ msgstr "Ưu tiên ghi ngày âm. Chỉ cần ngày giỗ (tháng/ngày), bỏ tr
 msgid "và"
 msgstr "và"
 
+#: src/lib/relations.ts
+msgid "Vãi"
+msgstr "Vãi"
+
 #: src/pages/clan/Mosaics.tsx
 msgid "Vài dòng giới thiệu bức ảnh (tuỳ chọn)…"
 msgstr "Vài dòng giới thiệu bức ảnh (tuỳ chọn)…"
@@ -17901,8 +17998,8 @@ msgid "Vài dòng giới thiệu về dòng họ"
 msgstr "Vài dòng giới thiệu về dòng họ"
 
 #: src/components/PersonFormFields.tsx
-msgid "Vài dòng về cuộc đời, công trạng, nghề nghiệp…"
-msgstr "Vài dòng về cuộc đời, công trạng, nghề nghiệp…"
+msgid "Vài dòng về cuộc đời, công trạng, nghề nghiệp… (hỗ trợ Markdown: ## mục, - danh sách, > trích dẫn, **đậm**)"
+msgstr "Vài dòng về cuộc đời, công trạng, nghề nghiệp… (hỗ trợ Markdown: ## mục, - danh sách, > trích dẫn, **đậm**)"
 
 #: src/pages/clan/EditPerson.tsx
 msgid "Vài giây trước"
@@ -18095,8 +18192,8 @@ msgid "vd: Năm ấy cả nhà góp công góp của dựng lại từ đường
 msgstr "vd: Năm ấy cả nhà góp công góp của dựng lại từ đường, con cháu khắp nơi về dự lễ."
 
 #: src/pages/clan/RestingPlaceForm.tsx
-msgid "vd: năm cải táng, người trông coi, lối vào, ghi chú dòng tộc…"
-msgstr "vd: năm cải táng, người trông coi, lối vào, ghi chú dòng tộc…"
+msgid "vd: năm cải táng, người trông coi, lối vào, ghi chú dòng tộc… (hỗ trợ Markdown)"
+msgstr "vd: năm cải táng, người trông coi, lối vào, ghi chú dòng tộc… (hỗ trợ Markdown)"
 
 #: src/lib/queries/restingPlaces.ts
 msgid "vd: Nghĩa trang Lạc Hồng / khu mộ họ"
@@ -18298,10 +18395,6 @@ msgstr "Vì sao là ngày tốt?"
 msgid "Vì sao làm phả, ai làm, làm thế nào; lời kêu gọi con cháu bổ sung; lời cảm ơn, ngày viết, người chủ trì…"
 msgstr "Vì sao làm phả, ai làm, làm thế nào; lời kêu gọi con cháu bổ sung; lời cảm ơn, ngày viết, người chủ trì…"
 
-#: src/components/SharedRestingPlaceCard.tsx
-msgid "Vị trí"
-msgstr "Vị trí"
-
 #: src/pages/clan/RestingPlaceDetail.tsx
 msgid "Vị trí chi tiết"
 msgstr "Vị trí chi tiết"
@@ -18319,7 +18412,6 @@ msgstr "Vị trí trên bản đồ (tuỳ chọn)"
 msgid "Video"
 msgstr "Video"
 
-#: src/components/SharedHeritageCard.tsx
 #: src/pages/clan/HeritageDetail.tsx
 msgid "Video di sản"
 msgstr "Video di sản"
@@ -18329,8 +18421,8 @@ msgid "Video hướng dẫn"
 msgstr "Video hướng dẫn"
 
 #: src/lib/pageTitle.ts
-msgid "Video hướng dẫn từng bước cách lập gia phả dòng họ trên Dòng Họ Việt."
-msgstr "Video hướng dẫn từng bước cách lập gia phả dòng họ trên Dòng Họ Việt."
+msgid "Video hướng dẫn từng bước cách lập gia phả dòng họ trên GIA PHẢ V3."
+msgstr "Video hướng dẫn từng bước cách lập gia phả dòng họ trên GIA PHẢ V3."
 
 #: src/components/PodcastViewer.tsx
 msgid "Video không phát được? Xem trên Facebook"
@@ -18408,7 +18500,6 @@ msgstr "Vợ"
 #: src/components/InlawFamilyCard.tsx
 #: src/components/PersonRelationsQuick.tsx
 #: src/components/QuickAddSheet.tsx
-#: src/components/SharedPersonCard.tsx
 #: src/pages/clan/PersonDetail.tsx
 #: src/pages/clan/Relations.tsx
 #: src/pages/site/SitePerson.tsx
@@ -18648,7 +18739,6 @@ msgstr "Xem cả cây"
 msgid "Xem cây + đề xuất bổ sung (bạn duyệt mới vào cây). An toàn nhất."
 msgstr "Xem cây + đề xuất bổ sung (bạn duyệt mới vào cây). An toàn nhất."
 
-#: src/components/share/ShareOverview.tsx
 #: src/lib/nextSteps.ts
 #: src/pages/KhoeCard.tsx
 #: src/pages/site/SiteHome.tsx
@@ -18672,8 +18762,14 @@ msgid "Xem cây tự xếp"
 msgstr "Xem cây tự xếp"
 
 #: src/pages/clan/EditPerson.tsx
+#: src/pages/clan/Tree.tsx
 msgid "Xem chi tiết"
 msgstr "Xem chi tiết"
+
+#. placeholder {0}: h.honoree_name
+#: src/pages/site/SiteHonor.tsx
+msgid "Xem chi tiết {0}"
+msgstr "Xem chi tiết {0}"
 
 #: src/pages/Clans.tsx
 msgid "Xem cộng đồng"
@@ -18691,6 +18787,7 @@ msgstr "Xem dòng thời gian"
 msgid "Xem gia phả họ {clanName} (link chỉ-đọc):"
 msgstr "Xem gia phả họ {clanName} (link chỉ-đọc):"
 
+#: src/components/share/ShareTree.tsx
 #: src/pages/site/SiteTree.tsx
 msgid "Xem hồ sơ"
 msgstr "Xem hồ sơ"
@@ -18747,6 +18844,11 @@ msgstr "Xem ngày tốt/xấu, giờ hoàng đạo của ngày này"
 msgid "Xem nguồn"
 msgstr "Xem nguồn"
 
+#: src/components/share/ShareTree.tsx
+#: src/pages/clan/Tree.tsx
+msgid "Xem nhánh người này trên cây"
+msgstr "Xem nhánh người này trên cây"
+
 #: src/components/RecentActivityPanel.tsx
 msgid "Xem nhật ký →"
 msgstr "Xem nhật ký →"
@@ -18788,6 +18890,7 @@ msgstr "Xem tất cả thông báo"
 
 #: src/components/BioText.tsx
 #: src/components/community/MemoryCard.tsx
+#: src/components/timeline/TimelinePoster.tsx
 #: src/pages/admin/shared.tsx
 #: src/pages/clan/Dashboard.tsx
 #: src/pages/clan/GoodDays.tsx
@@ -19286,79 +19389,3 @@ msgstr "Ý kiến"
 #: src/pages/ConnectAiAuthorize.tsx
 msgid "Yêu cầu kết nối không hợp lệ"
 msgstr "Yêu cầu kết nối không hợp lệ"
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Không tìm thấy người cha đã chọn."
-msgstr "Không tìm thấy người cha đã chọn."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Không tìm thấy người mẹ đã chọn."
-msgstr "Không tìm thấy người mẹ đã chọn."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Chọn cha hoặc mẹ trong danh sách."
-msgstr "Chọn cha hoặc mẹ trong danh sách."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Ẩn lựa chọn cha/mẹ"
-msgstr "Ẩn lựa chọn cha/mẹ"
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Chọn cha/mẹ đã có (không bắt buộc)"
-msgstr "Chọn cha/mẹ đã có (không bắt buộc)"
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
-msgstr "Tìm cha hoặc mẹ đã có trong dòng họ. Có thể chọn một người, cả hai, hoặc bỏ trống để bổ sung sau."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Không tải được danh sách người trong dòng họ."
-msgstr "Không tải được danh sách người trong dòng họ."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Chọn người nam làm cha."
-msgstr "Chọn người nam làm cha."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Nếu chưa rõ cha, có thể để trống."
-msgstr "Nếu chưa rõ cha, có thể để trống."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Không tải được danh sách người."
-msgstr "Không tải được danh sách người."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Không tìm thấy người cha phù hợp."
-msgstr "Không tìm thấy người cha phù hợp."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Nhập tên để tìm cha."
-msgstr "Nhập tên để tìm cha."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Bỏ chọn cha"
-msgstr "Bỏ chọn cha"
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Chọn người nữ làm mẹ."
-msgstr "Chọn người nữ làm mẹ."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Nếu chưa rõ mẹ, có thể để trống."
-msgstr "Nếu chưa rõ mẹ, có thể để trống."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Không tìm thấy người mẹ phù hợp."
-msgstr "Không tìm thấy người mẹ phù hợp."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Nhập tên để tìm mẹ."
-msgstr "Nhập tên để tìm mẹ."
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Bỏ chọn mẹ"
-msgstr "Bỏ chọn mẹ"
-
-#: src/pages/clan/NewPerson.tsx
-msgid "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."
-msgstr "Thêm 1 người vào dòng họ, có thể chọn cha/mẹ đã có."

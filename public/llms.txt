@@ -1,8 +1,8 @@
-# Dòng Họ Việt
+# GIA PHẢ V3
 
-> Dòng Họ Việt là phần mềm gia phả bằng tiếng Việt cho dòng họ và gia đình Việt Nam: cả họ cùng dựng cây gia phả nhiều đời, ghi ngày giỗ theo âm lịch và được nhắc trước, lưu giữ giọng kể, ảnh và di sản của ông bà, xuất sổ gia phả PDF. Miễn phí để bắt đầu. Chạy trên web và cài như ứng dụng trên điện thoại (Android, iOS).
+> GIA PHẢ V3 là phần mềm gia phả bằng tiếng Việt cho dòng họ và gia đình Việt Nam: cả họ cùng dựng cây gia phả nhiều đời, ghi ngày giỗ theo âm lịch và được nhắc trước, lưu giữ giọng kể, ảnh và di sản của ông bà, xuất sổ gia phả PDF. Miễn phí để bắt đầu. Chạy trên web và cài như ứng dụng trên điện thoại (Android, iOS).
 
-Dòng Họ Việt hiểu cách tổ chức dòng họ Việt: thuỷ tổ và số đời, chi/nhánh, phả hệ – phả đồ – phả ký, tên tự/huý/thuỵ, ngày giỗ âm lịch (kể cả tháng nhuận), xưng hô họ hàng (bác, chú, cô, cậu, dì, thím, mợ…), mộ phần và nhà thờ họ. Thông tin người còn sống được ẩn khi chia sẻ công khai; chủ dòng họ quyết định ai xem, ai sửa.
+GIA PHẢ V3 hiểu cách tổ chức dòng họ Việt: thuỷ tổ và số đời, chi/nhánh, phả hệ – phả đồ – phả ký, tên tự/huý/thuỵ, ngày giỗ âm lịch (kể cả tháng nhuận), xưng hô họ hàng (bác, chú, cô, cậu, dì, thím, mợ…), mộ phần và nhà thờ họ. Thông tin người còn sống được ẩn khi chia sẻ công khai; chủ dòng họ quyết định ai xem, ai sửa.
 
 ## Dùng thử và bắt đầu
 - [Xem thử gia phả mẫu (không cần đăng nhập)](https://giapha.thaohk.com/xem/demo): một dòng họ mẫu để xem cây, ngày giỗ, di sản.

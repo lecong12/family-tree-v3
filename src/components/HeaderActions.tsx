@@ -57,7 +57,7 @@ export function HeaderActions() {
         open={qrOpen}
         onClose={() => setQrOpen(false)}
         url={url}
-        title={t`Mở Dòng Họ Việt trên điện thoại`}
+        title={t`Mở GIA PHẢ V3 trên điện thoại`}
         description={t`Mở camera điện thoại, hướng vào mã QR để mở app.`}
       />
     </>

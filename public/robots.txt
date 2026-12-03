@@ -1,4 +1,4 @@
-# Dòng Họ Việt — app gia phả (giapha.thaohk.com)
+# GIA PHẢ V3 — app gia phả (giapha.thaohk.com)
 # Trang CÔNG KHAI (trang chủ, Sổ tay Văn hoá, Hướng dẫn, gia phả mẫu, chính sách) cho phép mọi bot, kể cả bot của
 # công cụ tìm kiếm AI. Dữ liệu dòng họ của người dùng nằm sau đăng nhập và các đường dẫn bí mật (share/khoe/join)
 # nên bị chặn khỏi mọi bot.

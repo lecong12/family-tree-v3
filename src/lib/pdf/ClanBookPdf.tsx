@@ -866,7 +866,7 @@ export function ClanBookPdf({ clan, data, include, photoByPersonId, coverByItemI
 
   if (tocOnly) {
     return (
-      <Document title={`Gia phả - ${cleanName}`} author="Dòng Họ Việt" subject={`Sổ gia phả dòng họ ${cleanName}`}>
+      <Document title={`Gia phả - ${cleanName}`} author="GIA PHẢ V3" subject={`Sổ gia phả dòng họ ${cleanName}`}>
         <WatermarkContext.Provider value={watermarkValue}>
           <Page size="A4" style={styles.page} />
           {showGenealogy && <TocPage items={tocItems} pages={tocPages} />}
@@ -878,7 +878,7 @@ export function ClanBookPdf({ clan, data, include, photoByPersonId, coverByItemI
   return (
     <Document
       title={`Gia phả - ${cleanName}`}
-      author="Dòng Họ Việt"
+      author="GIA PHẢ V3"
       subject={`Sổ gia phả dòng họ ${cleanName}`}
     >
       <WatermarkContext.Provider value={watermarkValue}>

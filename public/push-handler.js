@@ -87,7 +87,7 @@ async function handlePush(event) {
     }
   }
 
-  const title = data.title || "Dòng Họ Việt";
+  const title = data.title || "GIA PHẢ V3";
   const options = {
     body: data.body || "",
     icon: "/icons/icon-192.png",
@@ -186,7 +186,7 @@ async function handleAction(notificationId, actionToken, actionId, fallbackUrl) 
         : confirm.action === "rejected"
           ? "Đã từ chối đề xuất"
           : "Đã ghi nhận";
-    await self.registration.showNotification("Dòng Họ Việt", {
+    await self.registration.showNotification("GIA PHẢ V3", {
       body: label,
       icon: "/icons/icon-192.png",
       badge: "/icons/badge.png",

@@ -34,8 +34,8 @@ export const pdfAssets: PdfAssets = {
     dancing: ["/fonts/name-dancing-600.ttf", "/fonts/name-dancing-700.ttf"],
   },
   logo: "/icons/app-icon-192.png",
-  avatarM: "/avatars/male-royal.png",
-  avatarF: "/avatars/female-royal.png",
+  avatarM: "/avatars/male.png",
+  avatarF: "/avatars/female.png",
   watermarks: {},
 };
 

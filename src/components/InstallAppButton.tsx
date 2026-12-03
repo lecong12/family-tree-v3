@@ -82,7 +82,7 @@ export function useInstallApp(): {
     }
     // iOS Safari — show the manual recipe.
     await confirm({
-      title: t`Thêm Dòng Họ Việt vào màn hình chính`,
+      title: t`Thêm GIA PHẢ V3 vào màn hình chính`,
       description: t`Bấm nút Chia sẻ ở thanh dưới Safari (biểu tượng ☐ có mũi tên lên), kéo xuống chọn "Thêm vào Màn hình Chính". App sẽ mở như ứng dụng riêng, không có thanh URL.`,
       confirmLabel: t`Đã hiểu`,
     });

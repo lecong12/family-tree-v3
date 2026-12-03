@@ -317,7 +317,7 @@ interface NodeProps {
 
 const CardNode = memo(function CardNode(p: NodeProps) {
   const fallback =
-    p.gender === "M" ? "/avatars/male-royal.svg" : "/avatars/female-royal.svg";
+    p.gender === "M" ? "/avatars/male.png" : "/avatars/female.png";
   const img = useImage(p.photoUrl);
   const fb = useImage(fallback);
   const shown = img ?? fb;

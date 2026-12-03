@@ -95,8 +95,8 @@ function isDarkNow() {
 }
 
 const DEFAULT_AVATARS_ROYAL = {
-  M: "/avatars/male-royal.svg",
-  F: "/avatars/female-royal.svg",
+  M: "/avatars/male.png",
+  F: "/avatars/female.png",
 };
 const DEFAULT_AVATARS_CLASSIC = {
   M: "/avatars/male.png",

@@ -9,7 +9,7 @@ import { cardImageUrl, renderOgKhoe, type OgKhoeEnv } from "../../../supabase/fu
  */
 
 const TOKEN = "abcdefghijklmnopqrstuvwxyz012345";
-const ENV: OgKhoeEnv = { siteOrigin: "https://app.example", cardImageBase: "https://st.example/storage/v1/object/public/card-shares", defaultImage: "https://app.example/icons/og-banner.png", siteName: "Dòng Họ Việt" };
+const ENV: OgKhoeEnv = { siteOrigin: "https://app.example", cardImageBase: "https://st.example/storage/v1/object/public/card-shares", defaultImage: "https://app.example/icons/og-banner.png", siteName: "GIA PHẢ V3" };
 
 type Tables = Record<string, { single?: unknown; data?: unknown }>;
 function fakeSb(tables: Tables, calls: { table: string; gt?: unknown[] }[] = []) {
@@ -80,7 +80,7 @@ describe("cardImageUrl", () => {
 });
 
 describe("og-post?kind=person", () => {
-  const OENV: OgEnv = { siteOrigin: "https://app.example", defaultImage: "https://app.example/icons/og-banner.png", siteName: "Dòng Họ Việt" };
+  const OENV: OgEnv = { siteOrigin: "https://app.example", defaultImage: "https://app.example/icons/og-banner.png", siteName: "GIA PHẢ V3" };
   const PID = "11111111-1111-4111-8111-111111111111";
   const live = { clan_id: "c1", scope: "tree_view", is_revoked: false, expires_at: "2999-01-01", root_person_id: null };
   const dead = { id: PID, full_name: "Trần Hưng Đạo", generation: 6, is_living: false, bio: "Tiểu sử <i>ngắn</i>.", courtesy_name: null, posthumous_name: null, nickname: null, birth_place: null, burial_place: null };

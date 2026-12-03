@@ -356,7 +356,7 @@ export function buildSections(
     {
       to: "/dieu-khoan-su-dung",
       label: t`Điều khoản sử dụng`,
-      hint: t`Quy định khi dùng Dòng Họ Việt.`,
+      hint: t`Quy định khi dùng GIA PHẢ V3.`,
       icon: <IconScroll className={ic} />,
     },
   ];

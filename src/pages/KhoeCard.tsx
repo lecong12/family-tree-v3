@@ -143,7 +143,7 @@ export default function KhoeCard() {
     // Khung trang dòng họ chỉ cần tên họ; thiệp không có cây / mục nào khác.
     data: {
       clan_id: clanId ?? "",
-      clan_name: clanName || "Dòng Họ Việt",
+      clan_name: clanName || "GIA PHẢ V3",
     } as unknown as ShareViewPayload,
     sections: [],
     canContribute: false,

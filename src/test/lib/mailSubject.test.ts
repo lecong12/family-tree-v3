@@ -42,14 +42,14 @@ describe("encodeSubject", () => {
   it("KHÔNG bắt đầu bằng '=?' — nếu có, denomailer mã hoá chồng lần nữa", () => {
     // Xem ghi chú trong encodeSubject: thư viện bọc thêm quoted-printable
     // cho mọi tiêu đề mở đầu bằng "=?", và Gmail in ra chuỗi thô.
-    const enc = encodeSubject("[Dòng Họ Việt] Ngày mai: Sinh nhật Nguyễn Thị Hạnh");
+    const enc = encodeSubject("[GIA PHẢ V3] Ngày mai: Sinh nhật Nguyễn Thị Hạnh");
     expect(enc.startsWith("=?")).toBe(false);
     expect(enc.trimStart().startsWith("=?UTF-8?B?")).toBe(true);
     // Vẫn thuần ASCII, để thư viện không có cớ nào khác mà mã hoá lại.
     expect(/^[\x20-\x7E\r\n]*$/.test(enc)).toBe(true);
   });
 
-  const real = "[Dòng Họ Việt] Còn 7 ngày: Giỗ Huỳnh Xuân Tại";
+  const real = "[GIA PHẢ V3] Còn 7 ngày: Giỗ Huỳnh Xuân Tại";
 
   it("giải mã ngược ra đúng tiêu đề gốc", () => {
     expect(decodeSubject(encodeSubject(real))).toBe(real);
@@ -61,7 +61,7 @@ describe("encodeSubject", () => {
 
   it("tiêu đề rất dài vẫn đúng và vẫn trong giới hạn", () => {
     const long =
-      "[Dòng Họ Việt] Nhắc giỗ cụ tổ Nguyễn Văn Đại Đường và các cụ trong chi thứ ba — còn đúng bảy ngày nữa, mời con cháu về dự";
+      "[GIA PHẢ V3] Nhắc giỗ cụ tổ Nguyễn Văn Đại Đường và các cụ trong chi thứ ba — còn đúng bảy ngày nữa, mời con cháu về dự";
     const enc = encodeSubject(long);
     expect(decodeSubject(enc)).toBe(long);
     expect(longestWord(enc)).toBeLessThanOrEqual(75);
@@ -92,7 +92,7 @@ describe("chunkByBytes", () => {
   });
 
   it("ghép lại phải ra đúng chuỗi ban đầu", () => {
-    const s = "Dòng Họ Việt — nhắc giỗ";
+    const s = "GIA PHẢ V3 — nhắc giỗ";
     expect(chunkByBytes(s, 10).join("")).toBe(s);
   });
 

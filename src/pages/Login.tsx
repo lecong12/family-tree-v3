@@ -82,7 +82,7 @@ export default function Login() {
       const url = new URL(text, window.location.origin);
       if (url.origin !== window.location.origin) {
         setError(
-          t`Mã QR không thuộc Dòng Họ Việt. Bỏ qua để bảo vệ tài khoản.`,
+          t`Mã QR không thuộc GIA PHẢ V3. Bỏ qua để bảo vệ tài khoản.`,
         );
         return;
       }

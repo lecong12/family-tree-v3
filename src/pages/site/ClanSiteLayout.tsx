@@ -381,7 +381,7 @@ function SiteFooter({ name }: { name: string }) {
         <span className="min-w-0 break-words">
           © {new Date().getFullYear()} {name}
         </span>
-        <span>{t`Làm bằng Dòng Họ Việt`}</span>
+        <span>{t`Làm bằng GIA PHẢ V3`}</span>
       </div>
     </footer>
   );

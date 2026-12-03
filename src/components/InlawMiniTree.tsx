@@ -197,7 +197,7 @@ function genderAvatar(g: "M" | "F"): string {
   if (readAvatarStyle() === "classic") {
     return g === "M" ? "/avatars/male.png" : "/avatars/female.png";
   }
-  return g === "M" ? "/avatars/male-royal.svg" : "/avatars/female-royal.svg";
+  return g === "M" ? "/avatars/male.png" : "/avatars/female.png";
 }
 
 function entryFor(r: InlawRelativeCard, rels: F3Datum["rels"]): F3Datum {

@@ -30,12 +30,12 @@ export default function TermsOfUse() {
         <PageHeader
           icon={<IconScroll className="h-7 w-7" />}
           title="Điều khoản sử dụng"
-          description={`Cập nhật ${UPDATED}. Áp dụng cho Dòng Họ Việt trên web và trong Zalo.`}
+          description={`Cập nhật ${UPDATED}. Áp dụng cho GIA PHẢ V3 trên web và trong Zalo.`}
         />
 
         <Section title="Dịch vụ">
           <p>
-            Dòng Họ Việt là công cụ lập và gìn giữ gia phả dòng họ: cây gia phả, hồ sơ người
+            GIA PHẢ V3 là công cụ lập và gìn giữ gia phả dòng họ: cây gia phả, hồ sơ người
             trong họ, ngày giỗ âm lịch, mộ phần, quỹ họ, bảng tin, di sản. Dùng được trên web
             và trong Zalo (Zalo Mini App) với cùng một tài khoản.
           </p>
@@ -71,7 +71,7 @@ export default function TermsOfUse() {
         </Section>
 
         <Section title="Dữ liệu nhận từ Zalo">
-          <p>Khi bạn dùng Dòng Họ Việt trong Zalo, chúng tôi nhận từ Zalo:</p>
+          <p>Khi bạn dùng GIA PHẢ V3 trong Zalo, chúng tôi nhận từ Zalo:</p>
           <ul className="list-disc space-y-1.5 pl-5">
             <li>
               <b>Mã định danh của bạn trong Mini App này</b> — để nhận ra bạn ở lần sau và nối với
@@ -117,7 +117,7 @@ export default function TermsOfUse() {
             Zalo. Khi đó Zalo báo cho chúng tôi và chúng tôi:
           </p>
           <ul className="list-disc space-y-1.5 pl-5">
-            <li>xoá mối nối giữa tài khoản Zalo của bạn và tài khoản Dòng Họ Việt;</li>
+            <li>xoá mối nối giữa tài khoản Zalo của bạn và tài khoản GIA PHẢ V3;</li>
             <li>xoá tài khoản tạo từ Zalo nếu nó chưa đứng tên dòng họ nào;</li>
             <li>
               nếu tài khoản đó đang đứng tên dòng họ (xoá sẽ mất dữ liệu của cả họ): giữ dữ liệu
@@ -156,7 +156,7 @@ export default function TermsOfUse() {
             Hỏi đáp, khiếu nại: <Link to="/lien-he" className="underline">trang Liên hệ</Link> hoặc
             nhắn{" "}
             <a href="https://www.facebook.com/donghoviet2026" target="_blank" rel="noopener noreferrer" className="underline">
-              Fanpage Dòng Họ Việt
+              Fanpage GIA PHẢ V3
             </a>
             .
           </p>

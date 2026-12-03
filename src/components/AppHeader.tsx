@@ -76,14 +76,14 @@ export function AppHeader() {
             </button>
           </div>
           {/* Logo only on mobile — the persistent drawer on lg+
-              already shows "Dòng Họ Việt" at top-left, so repeating it in
+              already shows "GIA PHẢ V3" at top-left, so repeating it in
               the page header creates a visible duplicate. */}
           <Link
             to="/clans"
             className={`clan-name shrink-0 whitespace-nowrap text-xl sm:text-2xl font-semibold text-primary inline-flex items-center gap-1.5 sm:gap-2 ${sidebarHidden ? "" : "lg:hidden"}`}
           >
             <AppLogo size={28} className="rounded" />
-            {t`Dòng Họ Việt`}
+            {t`GIA PHẢ V3`}
           </Link>
           <div className="hidden lg:block flex-1" aria-hidden="true" />
           <HeaderActions />

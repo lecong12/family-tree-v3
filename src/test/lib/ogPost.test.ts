@@ -8,7 +8,7 @@ import { buildOgHtml, escapeHtml, postPageUrl, renderOgPost, type OgEnv } from "
  */
 
 const ID = "11111111-1111-4111-8111-111111111111";
-const ENV: OgEnv = { siteOrigin: "https://app.example", defaultImage: "https://app.example/icons/og-banner.png", siteName: "Dòng Họ Việt" };
+const ENV: OgEnv = { siteOrigin: "https://app.example", defaultImage: "https://app.example/icons/og-banner.png", siteName: "GIA PHẢ V3" };
 
 type Tables = Record<string, { data?: unknown; single?: unknown }>;
 function fakeSb(tables: Tables) {

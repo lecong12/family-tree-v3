@@ -11,7 +11,7 @@
  *   - this table, matched against the pathname by <DocumentTitle/>,
  *     gives every route a sensible static title;
  *   - `usePageTitle()` lets a page override once its data has loaded,
- *     so `/xem/clans/:id` becomes "Gia phả họ Nguyễn — Dòng Họ Việt"
+ *     so `/xem/clans/:id` becomes "Gia phả họ Nguyễn — GIA PHẢ V3"
  *     rather than the generic fallback.
  *
  * Entries are matched in order, so list specific paths before the
@@ -22,12 +22,12 @@ import { matchPath } from "react-router-dom";
 
 import { lazyMessages } from "@/lib/i18n/lazy";
 
-export const SITE_NAME = "Dòng Họ Việt";
+export const SITE_NAME = "GIA PHẢ V3";
 
 /** Tên miền chính thức của app (dùng cho canonical / og:url). */
 export const SITE_ORIGIN = "https://giapha.thaohk.com";
 
-export const DEFAULT_TITLE = "Dòng Họ Việt — Quản lý gia phả dòng họ";
+export const DEFAULT_TITLE = "GIA PHẢ V3";
 
 export const DEFAULT_DESCRIPTION =
   "Ứng dụng quản lý gia phả dòng họ — lưu phả hệ, cây gia phả nhiều đời, ngày giỗ âm lịch, sự kiện và thông báo.";
@@ -77,17 +77,17 @@ export const ROUTE_META: RouteMeta[] = lazyMessages([
   {
     pattern: "/docs/:slug",
     title: msg`Hướng dẫn sử dụng`,
-    description: msg`Hướng dẫn dùng Dòng Họ Việt: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung.`,
+    description: msg`Hướng dẫn dùng GIA PHẢ V3: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung.`,
   },
   {
     pattern: "/docs",
     title: msg`Hướng dẫn sử dụng`,
-    description: msg`Hướng dẫn dùng Dòng Họ Việt: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung.`,
+    description: msg`Hướng dẫn dùng GIA PHẢ V3: tạo dòng họ, thêm người, vẽ cây gia phả, mời người thân cùng bổ sung.`,
   },
   {
     pattern: "/huong-dan-video",
     title: msg`Video hướng dẫn`,
-    description: msg`Video hướng dẫn từng bước cách lập gia phả dòng họ trên Dòng Họ Việt.`,
+    description: msg`Video hướng dẫn từng bước cách lập gia phả dòng họ trên GIA PHẢ V3.`,
   },
   { pattern: "/lien-he", title: msg`Liên hệ` },
   { pattern: "/changelog", title: msg`Có gì mới` },
@@ -116,7 +116,7 @@ export const ROUTE_META: RouteMeta[] = lazyMessages([
   {
     pattern: "/login",
     title: msg`Đăng nhập`,
-    description: msg`Đăng nhập Dòng Họ Việt để quản lý gia phả dòng họ của bạn.`,
+    description: msg`Đăng nhập GIA PHẢ V3 để quản lý gia phả dòng họ của bạn.`,
   },
   {
     pattern: "/signup",
@@ -196,7 +196,7 @@ export const ROUTE_META: RouteMeta[] = lazyMessages([
   {
     pattern: "/clans",
     title: msg`Dòng họ của tôi`,
-    description: msg`Danh sách dòng họ bạn đang quản lý hoặc tham gia trên Dòng Họ Việt.`,
+    description: msg`Danh sách dòng họ bạn đang quản lý hoặc tham gia trên GIA PHẢ V3.`,
   },
   { pattern: "/announcements/:id", title: msg`Thông báo` },
   { pattern: "/announcements", title: msg`Thông báo` },

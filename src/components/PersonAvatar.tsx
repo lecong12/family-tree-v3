@@ -86,8 +86,8 @@ export function PersonAvatar({
         ? "/avatars/male.png"
         : "/avatars/female.png"
       : gender === "M"
-        ? "/avatars/male-royal.svg"
-        : "/avatars/female-royal.svg";
+        ? "/avatars/male.png"
+        : "/avatars/female.png";
   const framed = isAvatarFrame(frame);
   // Khung chiếm ~10% mỗi bên; ảnh nằm gọn trong vòng.
   const inner = framed ? Math.round(size * 0.8) : size;

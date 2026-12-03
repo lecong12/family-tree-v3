@@ -137,7 +137,7 @@ export function KhoeOgImage({
           </div>
         )}
         <div style={{ marginTop: 6, fontSize: 22, color: "#d4a045" }}>
-          Dòng Họ Việt
+          GIA PHẢ V3
         </div>
       </div>
     </div>

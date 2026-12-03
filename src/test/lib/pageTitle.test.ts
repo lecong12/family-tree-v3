@@ -60,17 +60,15 @@ describe("noindex", () => {
 
 describe("formatTitle", () => {
   it("appends the site name", () => {
-    expect(formatTitle("Cây gia phả")).toBe("Cây gia phả — Dòng Họ Việt");
+    expect(formatTitle("Cây gia phả")).toBe("Cây gia phả — GIA PHẢ V3");
   });
 
   it("falls back to the full default when empty", () => {
-    expect(formatTitle("")).toBe("Dòng Họ Việt — Quản lý gia phả dòng họ");
-    expect(formatTitle(null)).toBe("Dòng Họ Việt — Quản lý gia phả dòng họ");
+    expect(formatTitle("")).toBe("GIA PHẢ V3");
+    expect(formatTitle(null)).toBe("GIA PHẢ V3");
   });
 
   it("does not repeat the site name", () => {
-    expect(formatTitle("Dòng Họ Việt")).toBe(
-      "Dòng Họ Việt — Quản lý gia phả dòng họ",
-    );
+    expect(formatTitle("GIA PHẢ V3")).toBe("GIA PHẢ V3");
   });
 });

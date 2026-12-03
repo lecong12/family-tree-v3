@@ -132,7 +132,7 @@ export function ClanOgImage({
           color: s.accent,
         }}
       >
-        Dòng Họ Việt
+        GIA PHẢ V3
       </div>
     </div>
   );

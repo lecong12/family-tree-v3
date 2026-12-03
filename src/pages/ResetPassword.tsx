@@ -116,8 +116,8 @@ export default function ResetPassword() {
                     <Trans>
                       <Trans>
                         Đang xác thực liên kết… Nếu bạn mở trực tiếp trang này,
-                        hãy bấm vào liên kết trong email "Đặt lại mật khẩu Dòng
-                        Họ Việt".
+                        hãy bấm vào liên kết trong email "Đặt lại mật khẩu GIA
+                        PHẢ V3".
                       </Trans>
                     </Trans>
                   </Trans>

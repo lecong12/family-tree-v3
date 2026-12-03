@@ -58,7 +58,7 @@ export default function PrivacyPolicy() {
 
         <Section title="Đăng nhập bằng Zalo">
           <p>
-            Khi bạn mở Dòng Họ Việt trong Zalo, chúng tôi chỉ nhận từ Zalo{" "}
+            Khi bạn mở GIA PHẢ V3 trong Zalo, chúng tôi chỉ nhận từ Zalo{" "}
             <b>mã định danh của bạn trong ứng dụng này, tên và ảnh đại diện</b>{" "}
             — để tạo tài khoản và hiện đúng tên bạn. Chúng tôi{" "}
             <b>không xin số điện thoại hay danh bạ Zalo</b> của bạn.
@@ -149,7 +149,7 @@ export default function PrivacyPolicy() {
                 rel="noopener noreferrer"
                 className="underline"
               >
-                Fanpage Dòng Họ Việt
+                Fanpage GIA PHẢ V3
               </a>
               .
             </li>

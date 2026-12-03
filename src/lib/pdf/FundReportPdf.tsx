@@ -147,7 +147,7 @@ export function FundReportPdf({ clan, txs, summary, generatedAt }: Props) {
   return (
     <Document
       title={`Báo cáo Quỹ họ - ${cleanName}`}
-      author="Dòng Họ Việt"
+      author="GIA PHẢ V3"
       subject={`Báo cáo thu chi quỹ dòng họ ${cleanName}`}
     >
       <Page size="A4" style={styles.page}>

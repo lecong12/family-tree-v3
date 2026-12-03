@@ -86,7 +86,7 @@ function genderAvatar(
   if (style === "classic") {
     return gender === "M" ? "/avatars/male.png" : "/avatars/female.png";
   }
-  return gender === "M" ? "/avatars/male-royal.svg" : "/avatars/female-royal.svg";
+  return gender === "M" ? "/avatars/male.png" : "/avatars/female.png";
 }
 
 /**

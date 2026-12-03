@@ -21,7 +21,7 @@ export function AuthLayout({ title, subtitle, children }: Props) {
       <div className="w-full max-w-md space-y-8">
         <header className="text-center space-y-3">
           <AppLogo size={72} className="rounded-2xl mx-auto shadow-sm" />
-          <h1 className="clan-name text-4xl font-semibold">{t`Dòng Họ Việt`}</h1>
+          <h1 className="clan-name text-4xl font-semibold">{t`GIA PHẢ V3`}</h1>
           <h2 className="text-2xl">{title}</h2>
           {subtitle && <p className="text-muted-foreground">{subtitle}</p>}
         </header>
