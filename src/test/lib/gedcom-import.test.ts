@@ -1,111 +1,119 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 const mocks = vi.hoisted(() => ({
-  from: vi.fn(),
+  rpc: vi.fn(),
 }));
 
 vi.mock("@/lib/supabase", () => ({
-  supabase: { from: mocks.from },
+  supabase: { rpc: mocks.rpc },
 }));
 
-import {
-  importGedcomIntoClan,
-  replaceClanDirectory,
-} from "@/lib/gedcom/import";
+import { importGedcomIntoClan } from "@/lib/gedcom/import";
 import { parseGedcom } from "@/lib/gedcom/parse";
+import { inspectGedcom } from "@/lib/gedcom/validate";
 
-describe("replaceClanDirectory", () => {
+const validGedcom = [
+  "0 HEAD",
+  "1 CHAR UTF-8",
+  "0 @I1@ INDI",
+  "1 NAME /Nguyen/ Van A",
+  "1 SEX M",
+  "1 FAMS @F1@",
+  "0 @I2@ INDI",
+  "1 NAME /Tran/ Thi B",
+  "1 SEX F",
+  "1 FAMS @F1@",
+  "0 @I3@ INDI",
+  "1 NAME /Nguyen/ Van C",
+  "1 SEX M",
+  "1 FAMC @F1@",
+  "0 @F1@ FAM",
+  "1 HUSB @I1@",
+  "1 WIFE @I2@",
+  "1 CHIL @I3@",
+  "0 TRLR",
+].join("\n");
+
+describe("GEDCOM inspection", () => {
+  it("counts people, families and relationships in a valid tree", () => {
+    const report = inspectGedcom(parseGedcom(validGedcom));
+    expect(report.errors).toEqual([]);
+    expect(report.personCount).toBe(3);
+    expect(report.familyCount).toBe(1);
+    expect(report.relationshipCount).toBe(2);
+  });
+
+  it("rejects dangling family pointers before import", () => {
+    const parsed = parseGedcom([
+      "0 HEAD",
+      "0 @I1@ INDI",
+      "1 NAME /Test/ Person",
+      "1 FAMC @F404@",
+      "0 TRLR",
+    ].join("\n"));
+    expect(inspectGedcom(parsed).errors.join(" ")).toContain("FAMC @F404@");
+  });
+
+  it("reports inconsistent reciprocal FAMC/FAMS pointers as warnings", () => {
+    const parsed = parseGedcom(validGedcom.replace("1 FAMS @F1@\n", ""));
+    const report = inspectGedcom(parsed);
+    expect(report.errors).toEqual([]);
+    expect(report.warnings.some((warning) => warning.includes("FAMS/HUSB/WIFE"))).toBe(true);
+  });
+});
+
+describe("importGedcomIntoClan", () => {
   beforeEach(() => {
-    mocks.from.mockReset();
-    mocks.from.mockImplementation(() => {
-      const result = Promise.resolve({ error: null });
-      const query = {
-        update: vi.fn(() => query),
-        eq: vi.fn(() => query),
-        is: vi.fn(() => result),
-      };
-      return query;
+    mocks.rpc.mockReset();
+    mocks.rpc.mockResolvedValue({
+      data: {
+        imported_persons: 3,
+        imported_families: 1,
+        imported_branches: 0,
+      },
+      error: null,
     });
   });
 
-  describe("importGedcomIntoClan", () => {
-    it("continues after an individual insert rejects and reports the failure", async () => {
-      let personInsertCount = 0;
-      mocks.from.mockImplementation((table: string) => {
-        const query = {
-          insert: vi.fn(() => query),
-          select: vi.fn(() => query),
-          single: vi.fn(async () => {
-            if (table !== "persons") {
-              return { data: { id: `${table}-1` }, error: null };
-            }
-            const index = personInsertCount++;
-            if (index === 0) throw new Error("network interrupted");
-            return { data: { id: `person-${index}` }, error: null };
-          }),
-          update: vi.fn(() => query),
-          eq: vi.fn(() => query),
-          is: vi.fn(() => query),
-        };
-        return query;
-      });
+  it("sends the complete graph in one atomic RPC and verifies returned counts", async () => {
+    const parsed = parseGedcom(validGedcom);
+    const result = await importGedcomIntoClan("clan-1", parsed);
 
-      const parsed = parseGedcom(
-        [
-          "0 HEAD",
-          "1 SOUR test",
-          "0 @I1@ INDI",
-          "1 NAME First /Person/",
-          "0 @I2@ INDI",
-          "1 NAME Second /Person/",
-          "0 TRLR",
-        ].join("\n"),
-      );
-      const result = await importGedcomIntoClan("clan-1", parsed);
-
-      expect(result.personsCreated).toBe(1);
-      expect(result.warnings).toEqual([
-        "person First Person: network interrupted",
-      ]);
+    expect(mocks.rpc).toHaveBeenCalledTimes(1);
+    const [functionName, args] = mocks.rpc.mock.calls[0];
+    expect(functionName).toBe("bulk_import_persons");
+    expect(args.target_clan).toBe("clan-1");
+    expect(args.payload.replace_existing).toBe(true);
+    expect(args.payload.persons).toHaveLength(3);
+    expect(args.payload.families).toHaveLength(1);
+    expect(result).toMatchObject({
+      personsCreated: 3,
+      familiesCreated: 1,
+      branchesCreated: 0,
     });
   });
 
-  it("soft-deletes the existing families, people, and branches", async () => {
-    await replaceClanDirectory("clan-1");
+  it("does not call the database when the GEDCOM graph is invalid", async () => {
+    const parsed = parseGedcom([
+      "0 HEAD",
+      "0 @I1@ INDI",
+      "1 NAME /Test/ Person",
+      "1 FAMC @F404@",
+      "0 TRLR",
+    ].join("\n"));
 
-    expect(mocks.from.mock.calls.map(([table]) => table)).toEqual([
-      "families",
-      "persons",
-      "branches",
-    ]);
-    for (const call of mocks.from.mock.results) {
-      expect(call.value.update).toHaveBeenCalledWith({
-        deleted_at: expect.any(String),
-      });
-      expect(call.value.eq).toHaveBeenCalledWith("clan_id", "clan-1");
-      expect(call.value.is).toHaveBeenCalledWith("deleted_at", null);
-    }
+    await expect(importGedcomIntoClan("clan-1", parsed)).rejects.toThrow("FAMC @F404@");
+    expect(mocks.rpc).not.toHaveBeenCalled();
   });
 
-  it("stops and reports an error if clearing a table fails", async () => {
-    mocks.from.mockImplementation((table: string) => {
-      const result = Promise.resolve({
-        error: table === "persons" ? { message: "permission denied" } : null,
-      });
-      const query = {
-        update: vi.fn(() => query),
-        eq: vi.fn(() => query),
-        is: vi.fn(() => result),
-      };
-      return query;
+  it("surfaces RPC errors without reporting a partial success", async () => {
+    mocks.rpc.mockResolvedValue({
+      data: null,
+      error: { message: "statement timeout" },
     });
 
-    await expect(replaceClanDirectory("clan-1")).rejects.toThrow(
-      "Could not replace existing persons: permission denied",
-    );
-    expect(mocks.from.mock.calls.map(([table]) => table)).toEqual([
-      "families",
-      "persons",
-    ]);
+    await expect(
+      importGedcomIntoClan("clan-1", parseGedcom(validGedcom)),
+    ).rejects.toThrow("statement timeout");
   });
 });
