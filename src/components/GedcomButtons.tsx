@@ -10,6 +10,7 @@ import { track } from "@/lib/analytics";
 import { invalidateClanData } from "@/lib/cache";
 import type { ClanDetail } from "@/lib/queries/clan-detail";
 import type { ParsedGedcom } from "@/lib/gedcom/parse";
+import { inspectGedcom } from "@/lib/gedcom/validate";
 
 import { Trans } from "@lingui/react/macro";
 import { t } from "@lingui/core/macro";
@@ -89,19 +90,36 @@ export function GedcomButtons({ clan }: Props) {
       const text = await file.text();
       const { parseGedcom } = await import("@/lib/gedcom/parse");
       const parsed = parseGedcom(text);
-      if (parsed.indis.length === 0) {
-        throw new Error(t`Tệp GEDCOM không có dữ liệu người để nhập.`);
+      const inspection = inspectGedcom(parsed);
+      if (inspection.personCount === 0) {
+        throw new Error(t`Tệp GEDCOM không có dữ liệu người (INDI) hợp lệ.`);
       }
-      if (parsed.indis.length > clan.max_persons) {
+      if (inspection.errors.length) {
         throw new Error(
-          t`Tệp có ${parsed.indis.length} người, vượt giới hạn ${clan.max_persons} người của dòng họ. Dữ liệu hiện tại chưa bị thay đổi.`,
+          t`Tệp GEDCOM có ${inspection.errors.length} lỗi cấu trúc. Ví dụ: ${inspection.errors.slice(0, 3).join(" | ")}. Dữ liệu hiện tại chưa bị thay đổi.`,
+        );
+      }
+      if (inspection.personCount > clan.max_persons) {
+        throw new Error(
+          t`Tệp có ${inspection.personCount} người, vượt giới hạn ${clan.max_persons} người của dòng họ. Dữ liệu hiện tại chưa bị thay đổi.`,
         );
       }
 
+      const preview = [
+        `• ${inspection.personCount} người`,
+        `• ${inspection.familyCount} gia đình`,
+        `• ${inspection.relationshipCount} liên kết cha mẹ/con và vợ/chồng`,
+        `• ${inspection.branchCount} chi`,
+        inspection.warnings.length
+          ? `• ${inspection.warnings.length} cảnh báo: ${inspection.warnings.slice(0, 2).join(" | ")}`
+          : "• Không có cảnh báo cấu trúc",
+        "",
+        "Dữ liệu người, gia đình và chi hiện có sẽ được thay thế. Nếu giao dịch nhập thất bại, dữ liệu cũ được giữ nguyên.",
+      ].join("\n");
       const ok = await confirm({
-        title: t`Thay thế dữ liệu cây gia phả?`,
-        description: t`Người, gia đình và chi hiện có sẽ được thay thế bằng dữ liệu trong tệp GEDCOM.`,
-        confirmLabel: t`Thay thế`,
+        title: t`Kiểm tra dữ liệu trước khi thay thế`,
+        description: preview,
+        confirmLabel: t`Xác nhận nhập và thay thế`,
         destructive: true,
       });
       if (ok) importM.mutate(parsed);
