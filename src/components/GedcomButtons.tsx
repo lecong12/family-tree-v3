@@ -109,15 +109,29 @@ export function GedcomButtons({ clan }: Props) {
           ? `• ${inspection.warnings.length} cảnh báo: ${inspection.warnings.slice(0, 2).join(" | ")}`
           : "• Không có cảnh báo cấu trúc",
         "",
-        "Dữ liệu người, gia đình và chi hiện có sẽ được thay thế. Nếu giao dịch nhập thất bại, dữ liệu cũ được giữ nguyên.",
+        "THAO TÁC SẮP THỰC HIỆN:",
+        "• Xóa khỏi cây gia phả đang hoạt động toàn bộ người, gia đình và chi hiện có.",
+        "• Nhập dữ liệu mới từ tệp GEDCOM này.",
+        "• Dữ liệu cũ được đánh dấu đã xóa để phục vụ khôi phục/đối soát; không xóa vật lý khỏi cơ sở dữ liệu.",
+        "• Xóa và nhập nằm trong cùng một giao dịch. Nếu nhập lỗi, toàn bộ thao tác được hoàn tác và dữ liệu cũ vẫn còn nguyên.",
       ].join("\n");
-      const ok = await confirm({
-        title: t`Kiểm tra dữ liệu trước khi thay thế`,
+      const review = await confirm({
+        title: t`Rà soát dữ liệu trước khi xóa và nhập`,
         description: preview,
-        confirmLabel: t`Xác nhận nhập và thay thế`,
+        confirmLabel: t`Tiếp tục`,
+        cancelLabel: t`Hủy`,
         destructive: true,
       });
-      if (ok) importM.mutate(parsed);
+      if (!review) return;
+
+      const finalConfirm = await confirm({
+        title: t`Xác nhận xóa toàn bộ dữ liệu hiện có?`,
+        description: `Bạn đang thay thế dữ liệu của dòng họ ${clan.name ?? ""}. Toàn bộ người, gia đình và chi đang hoạt động sẽ được đánh dấu đã xóa trước khi nhập ${inspection.personCount} người mới. Nếu giao dịch thất bại, dữ liệu cũ sẽ được khôi phục nguyên trạng.`,
+        confirmLabel: t`Xóa dữ liệu cũ và nhập GEDCOM`,
+        cancelLabel: t`Không xóa`,
+        destructive: true,
+      });
+      if (finalConfirm) importM.mutate(parsed);
     } catch (e) {
       toast.error(t`Không nhập được`, {
         description: (e as Error).message,
@@ -201,8 +215,10 @@ export function GedcomButtons({ clan }: Props) {
         <Trans>
           <Trans>
             <Trans>
-              GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế
-              người, gia đình và chi hiện có bằng dữ liệu trong tệp.
+              GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Khi nhập, bạn sẽ
+              được xác nhận riêng trước khi xóa dữ liệu đang hoạt động và thay
+              bằng dữ liệu trong tệp. Dữ liệu cũ được đánh dấu đã xóa, không
+              bị xóa vật lý; nếu nhập lỗi, giao dịch sẽ hoàn tác.
             </Trans>
           </Trans>
         </Trans>
