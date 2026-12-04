@@ -117,7 +117,7 @@ create or replace function public.bulk_import_persons(
     if current_count + persons_to_add > coalesce(clan_limit, 5000) then
       raise exception
         'Import would exceed max_persons (% existing + % new > %)',
-        current_count, persons_to_add, coalesce(clan_limit, 500)
+        current_count, persons_to_add, coalesce(clan_limit, 5000)
         using errcode = 'check_violation';
     end if;
 
