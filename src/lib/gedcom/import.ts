@@ -1,6 +1,7 @@
 import { supabase } from "@/lib/supabase";
 
 import type { ParsedGedcom, ParsedIndi } from "./parse";
+import { inspectGedcom } from "./validate";
 
 export interface GedcomImportResult {
   personsCreated: number;
@@ -19,8 +20,14 @@ export async function importGedcomIntoClan(
   clanId: string,
   parsed: ParsedGedcom,
 ): Promise<GedcomImportResult> {
-  if (!parsed.indis.length) {
+  const inspection = inspectGedcom(parsed);
+  if (!inspection.personCount) {
     throw new Error("Tệp GEDCOM không có bản ghi cá nhân (INDI) hợp lệ.");
+  }
+  if (inspection.errors.length) {
+    throw new Error(
+      "GEDCOM không hợp lệ: " + inspection.errors.slice(0, 5).join(" | "),
+    );
   }
 
   const ptrToId = new Map<string, string>();
@@ -134,7 +141,7 @@ export async function importGedcomIntoClan(
     );
   }
 
-  return { personsCreated, familiesCreated, branchesCreated, warnings: [] };
+  return { personsCreated, familiesCreated, branchesCreated, warnings: inspection.warnings };
 }
 
 function indiToPayload(indi: ParsedIndi) {
