@@ -195,7 +195,7 @@ export const ROUTE_META: RouteMeta[] = lazyMessages([
   { pattern: "/clans/:clanId", title: msg`Tổng quan dòng họ` },
   {
     pattern: "/clans",
-    title: msg`Dòng họ của tôi`,
+    title: msg`Gia phả V3`,
     description: msg`Danh sách dòng họ bạn đang quản lý hoặc tham gia trên GIA PHẢ V3.`,
   },
   { pattern: "/announcements/:id", title: msg`Thông báo` },
@@ -209,6 +209,7 @@ export const ROUTE_META: RouteMeta[] = lazyMessages([
 export function formatTitle(title: string | null | undefined): string {
   const t = title?.trim();
   if (!t) return DEFAULT_TITLE;
+  if (t === "Gia phả V3") return t;
   return t === SITE_NAME ? DEFAULT_TITLE : `${t} — ${SITE_NAME}`;
 }
 

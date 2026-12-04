@@ -27,6 +27,7 @@ export function GedcomButtons({ clan }: Props) {
   const toast = useToast();
   const confirm = useConfirm();
   const [importMsg, setImportMsg] = useState<string | null>(null);
+  const [importWarnings, setImportWarnings] = useState<string[]>([]);
   const [preparingImport, setPreparingImport] = useState(false);
 
   const exportM = useMutation({
@@ -59,9 +60,19 @@ export function GedcomButtons({ clan }: Props) {
           ? t`. Có ${res.warnings.length} cảnh báo (xem console).`
           : ".");
       setImportMsg(summary);
-      if (res.warnings.length) console.warn(res.warnings);
+      setImportWarnings(res.warnings);
       invalidateClanData(qc, clan.id);
-      toast.success(t`Đã nhập GEDCOM`, { description: summary });
+      if (res.warnings.length) {
+        toast.error(t`GEDCOM chỉ được nhập một phần`, {
+          description: summary,
+          durationMs: 0,
+        });
+      } else {
+        toast.success(t`Đã nhập GEDCOM`, {
+          description: summary,
+          durationMs: 0,
+        });
+      }
     },
     onError: (e) =>
       toast.error(t`Không nhập được`, { description: (e as Error).message }),
@@ -71,6 +82,7 @@ export function GedcomButtons({ clan }: Props) {
   async function handleImportFile(file: File) {
     setPreparingImport(true);
     setImportMsg(null);
+    setImportWarnings([]);
     try {
       const text = await file.text();
       const { parseGedcom } = await import("@/lib/gedcom/parse");
@@ -146,8 +158,20 @@ export function GedcomButtons({ clan }: Props) {
         </Alert>
       )}
       {importMsg && (
-        <Alert>
-          <AlertDescription>{importMsg}</AlertDescription>
+        <Alert variant={importWarnings.length ? "warning" : "success"}>
+          <AlertDescription>
+            <p>{importMsg}</p>
+            {importWarnings.length > 0 && (
+              <ul className="mt-2 list-disc pl-5">
+                {importWarnings.slice(0, 5).map((warning, index) => (
+                  <li key={`${warning}-${index}`}>{warning}</li>
+                ))}
+                {importWarnings.length > 5 && (
+                  <li>{t`${importWarnings.length - 5} cảnh báo khác.`}</li>
+                )}
+              </ul>
+            )}
+          </AlertDescription>
         </Alert>
       )}
       <p className="text-xs text-muted-foreground">

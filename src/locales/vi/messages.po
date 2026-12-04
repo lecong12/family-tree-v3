@@ -413,6 +413,11 @@ msgstr "{0} ảnh"
 msgid "{0} bức"
 msgstr "{0} bức"
 
+#. placeholder {0}: importWarnings.length - 5
+#: src/components/GedcomButtons.tsx
+msgid "{0} cảnh báo khác."
+msgstr "{0} cảnh báo khác."
+
 #. placeholder {0}: q.answers
 #: src/pages/clan/Memories.tsx
 msgid "{0} câu trả lời"
@@ -7247,7 +7252,6 @@ msgid "Dòng họ của bạn"
 msgstr "Dòng họ của bạn"
 
 #: src/lib/navModel.tsx
-#: src/lib/pageTitle.ts
 msgid "Dòng họ của tôi"
 msgstr "Dòng họ của tôi"
 
@@ -7647,6 +7651,10 @@ msgstr "Gây dựng cơ nghiệp, làm ăn"
 msgid "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế người, gia đình và chi hiện có bằng dữ liệu trong tệp."
 msgstr "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế người, gia đình và chi hiện có bằng dữ liệu trong tệp."
 
+#: src/components/GedcomButtons.tsx
+msgid "GEDCOM chỉ được nhập một phần"
+msgstr "GEDCOM chỉ được nhập một phần"
+
 #: src/lib/navModel.tsx
 msgid "GEDCOM, CSV — đem dữ liệu đi hoặc nạp từ phần mềm khác."
 msgstr "GEDCOM, CSV — đem dữ liệu đi hoặc nạp từ phần mềm khác."
@@ -7836,6 +7844,10 @@ msgstr "Gia phả dòng họ"
 #: src/pages/admin/GiaPha.tsx
 msgid "Gia phả lớn có thể mất vài phút. Có thể tạm dừng rồi tiếp tục sau — tiến độ được lưu trên máy chủ."
 msgstr "Gia phả lớn có thể mất vài phút. Có thể tạm dừng rồi tiếp tục sau — tiến độ được lưu trên máy chủ."
+
+#: src/lib/pageTitle.ts
+msgid "Gia phả V3"
+msgstr "Gia phả V3"
 
 #: src/components/AppDrawer.tsx
 #: src/components/AppHeader.tsx

@@ -5,7 +5,7 @@ import { formatTitle, metaForPath, ROUTE_META } from "@/lib/pageTitle";
 describe("metaForPath", () => {
   it("resolves specific routes before their prefixes", () => {
     expect(metaForPath("/clans/new")?.title).toBe("Tạo dòng họ mới");
-    expect(metaForPath("/clans")?.title).toBe("Dòng họ của tôi");
+    expect(metaForPath("/clans")?.title).toBe("Gia phả V3");
     expect(metaForPath("/so-tay/abc")?.title).toBe("Sổ tay Văn hoá");
   });
 
@@ -61,6 +61,10 @@ describe("noindex", () => {
 describe("formatTitle", () => {
   it("appends the site name", () => {
     expect(formatTitle("Cây gia phả")).toBe("Cây gia phả — GIA PHẢ V3");
+  });
+
+  it("uses the requested title without a suffix on the home page", () => {
+    expect(formatTitle("Gia phả V3")).toBe("Gia phả V3");
   });
 
   it("falls back to the full default when empty", () => {

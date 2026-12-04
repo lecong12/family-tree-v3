@@ -413,6 +413,11 @@ msgstr "{0} photos"
 msgid "{0} bức"
 msgstr "{0} mosaics"
 
+#. placeholder {0}: importWarnings.length - 5
+#: src/components/GedcomButtons.tsx
+msgid "{0} cảnh báo khác."
+msgstr "{0} more warnings."
+
 #. placeholder {0}: q.answers
 #: src/pages/clan/Memories.tsx
 msgid "{0} câu trả lời"
@@ -7247,7 +7252,6 @@ msgid "Dòng họ của bạn"
 msgstr "Your clan"
 
 #: src/lib/navModel.tsx
-#: src/lib/pageTitle.ts
 msgid "Dòng họ của tôi"
 msgstr "My clan"
 
@@ -7647,6 +7651,10 @@ msgstr "Building a livelihood"
 msgid "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế người, gia đình và chi hiện có bằng dữ liệu trong tệp."
 msgstr "GEDCOM 5.5.1 is the standard for exchanging genealogy data. Importing replaces the existing people, families, and branches with the data in the file."
 
+#: src/components/GedcomButtons.tsx
+msgid "GEDCOM chỉ được nhập một phần"
+msgstr "Only part of the GEDCOM file was imported"
+
 #: src/lib/navModel.tsx
 msgid "GEDCOM, CSV — đem dữ liệu đi hoặc nạp từ phần mềm khác."
 msgstr "GEDCOM, CSV — take your data elsewhere or load it from other software."
@@ -7836,6 +7844,10 @@ msgstr "Clan family tree"
 #: src/pages/admin/GiaPha.tsx
 msgid "Gia phả lớn có thể mất vài phút. Có thể tạm dừng rồi tiếp tục sau — tiến độ được lưu trên máy chủ."
 msgstr "A large family tree can take several minutes. You can pause and resume later — progress is saved on the server."
+
+#: src/lib/pageTitle.ts
+msgid "Gia phả V3"
+msgstr "Gia phả V3"
 
 #: src/components/AppDrawer.tsx
 #: src/components/AppHeader.tsx
