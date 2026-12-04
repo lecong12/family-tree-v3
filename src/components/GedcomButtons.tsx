@@ -47,9 +47,8 @@ export function GedcomButtons({ clan }: Props) {
 
   const importM = useMutation({
     mutationFn: async (parsed: ParsedGedcom) => {
-      const { importGedcomIntoClan, replaceClanDirectory } =
+      const { importGedcomIntoClan } =
         await import("@/lib/gedcom/import");
-      await replaceClanDirectory(clan.id);
       return importGedcomIntoClan(clan.id, parsed);
     },
     onSuccess: (res) => {
