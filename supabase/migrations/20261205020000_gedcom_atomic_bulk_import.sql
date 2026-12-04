@@ -5,24 +5,31 @@
 -- Skip per-row audit writes during this transaction-local bulk operation.
 -- Normal edits continue to use the original audit behavior.
 create or replace function public.write_audit_log()
-  returns trigger
-  language plpgsql
-  security definer
-  set search_path = public, pg_temp
-  as $$
+returns trigger
+language plpgsql
+security definer
+set search_path to 'public', 'pg_temp'
+as $$
   declare
     e_type text;
     is_soft_delete boolean := false;
+    v_clan uuid := case TG_OP when 'DELETE' then OLD.clan_id else NEW.clan_id end;
   begin
+    -- Do not create thousands of per-row audit entries during one atomic
+    -- GEDCOM replacement. The setting is transaction-local.
     if current_setting('app.bulk_import', true) = 'on' then
-      if TG_OP = 'DELETE' then
-        return OLD;
-      end if;
-      return NEW;
+      return case TG_OP when 'DELETE' then OLD else NEW end;
+    end if;
+
+    -- Preserve the historical-import service-role exemption.
+    if coalesce(nullif(current_setting('request.jwt.claims', true), '')::json ->> 'role', '') = 'service_role'
+       and exists (select 1 from public.clans where id = v_clan and kind = 'historical')
+    then
+      return case TG_OP when 'DELETE' then OLD else NEW end;
     end if;
 
     e_type := case TG_TABLE_NAME
-      when 'persons' then 'person'
+      when 'persons'  then 'person'
       when 'families' then 'family'
       when 'branches' then 'branch'
     end;
@@ -37,6 +44,12 @@ create or replace function public.write_audit_log()
         insert into public.audit_log(clan_id, entity_type, entity_id, action, before, after, changed_by)
         values (OLD.clan_id, e_type, OLD.id, 'delete', to_jsonb(OLD), null, auth.uid());
       else
+        -- Keep the existing derived-column suppression behavior.
+        if (to_jsonb(OLD) - 'generation' - 'full_name_unaccent' - 'search_text')
+           = (to_jsonb(NEW) - 'generation' - 'full_name_unaccent' - 'search_text')
+        then
+          return NEW;
+        end if;
         insert into public.audit_log(clan_id, entity_type, entity_id, action, before, after, changed_by)
         values (NEW.clan_id, e_type, NEW.id, 'update', to_jsonb(OLD), to_jsonb(NEW), auth.uid());
       end if;
@@ -48,7 +61,7 @@ create or replace function public.write_audit_log()
     end if;
     return null;
   end;
-  $$;
+$$;
 
 -- Replace the earlier fast RPC with a variant that can replace the active
 -- directory atomically and preserves all fields supported by ParsedIndi.
@@ -101,7 +114,7 @@ create or replace function public.bulk_import_persons(
     select max_persons into clan_limit
       from public.clans where id = target_clan;
 
-    if current_count + persons_to_add > coalesce(clan_limit, 500) then
+    if current_count + persons_to_add > coalesce(clan_limit, 5000) then
       raise exception
         'Import would exceed max_persons (% existing + % new > %)',
         current_count, persons_to_add, coalesce(clan_limit, 500)
