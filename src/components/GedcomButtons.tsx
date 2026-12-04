@@ -62,17 +62,12 @@ export function GedcomButtons({ clan }: Props) {
       setImportMsg(summary);
       setImportWarnings(res.warnings);
       invalidateClanData(qc, clan.id);
-      if (res.warnings.length) {
-        toast.error(t`GEDCOM chỉ được nhập một phần`, {
-          description: summary,
-          durationMs: 0,
-        });
-      } else {
-        toast.success(t`Đã nhập GEDCOM`, {
-          description: summary,
-          durationMs: 0,
-        });
-      }
+      toast.success(
+        res.warnings.length
+          ? t`Đã nhập GEDCOM; có cảnh báo cần xem`
+          : t`Đã nhập GEDCOM`,
+        { description: summary, durationMs: 0 },
+      );
     },
     onError: (e) =>
       toast.error(t`Không nhập được`, {
