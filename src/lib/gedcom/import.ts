@@ -10,10 +10,27 @@ export interface GedcomImportResult {
 }
 
 /**
+ * Hide the current directory before importing a replacement GEDCOM.
+ * The existing soft-delete model keeps the old records available to the
+ * audit/restore flow while removing them from the active tree.
+ */
+export async function replaceClanDirectory(clanId: string): Promise<void> {
+  for (const table of ["families", "persons", "branches"] as const) {
+    const { error } = await supabase
+      .from(table)
+      .update({ deleted_at: new Date().toISOString() })
+      .eq("clan_id", clanId)
+      .is("deleted_at", null);
+    if (error) {
+      throw new Error(`Could not replace existing ${table}: ${error.message}`);
+    }
+  }
+}
+
+/**
  * Applies a parsed GEDCOM file to the given clan as NEW data.
- * No merge / dedupe — every individual is created fresh. Operators
- * intending to merge with an existing clan should import into an empty
- * clan first and then move people via the UI.
+ * No merge / dedupe — every individual is created fresh. Call
+ * replaceClanDirectory first when the import should replace the active tree.
  *
  * Implemented as plain INSERTs (vs bulk_import_persons) because:
  *   - We need to round-trip GEDCOM pointers (@I1@, @F1@) to our UUIDs,
@@ -50,53 +67,70 @@ export async function importGedcomIntoClan(
   // 2) Create persons. Map GEDCOM pointer → new UUID.
   const ptrToId = new Map<string, string>();
 
-  for (const indi of parsed.indis) {
-    const row = indiToInsert(indi, clanId, branchByName);
-    const { data, error } = await supabase
-      .from("persons")
-      .insert(row)
-      .select("id")
-      .single();
-    if (error) {
-      warnings.push(`person ${indi.fullName}: ${error.message}`);
-      continue;
-    }
-    ptrToId.set(indi.ptr, data.id);
+  for (const batch of chunks(parsed.indis, 20)) {
+    await Promise.all(
+      batch.map(async (indi) => {
+        const row = indiToInsert(indi, clanId, branchByName);
+        const { data, error } = await supabase
+          .from("persons")
+          .insert(row)
+          .select("id")
+          .single();
+        if (error) {
+          warnings.push(`person ${indi.fullName}: ${error.message}`);
+          return;
+        }
+        ptrToId.set(indi.ptr, data.id);
+      }),
+    );
   }
 
   // 3) Create families now that persons exist. Then UPDATE each
   //    child's birth_family_id pointer.
   const famPtrToId = new Map<string, string>();
-  for (const fam of parsed.fams) {
-    const husbandId = fam.husbandPtr ? ptrToId.get(fam.husbandPtr) : null;
-    const wifeId = fam.wifePtr ? ptrToId.get(fam.wifePtr) : null;
-    const { data, error } = await supabase
-      .from("families")
-      .insert({
-        clan_id: clanId,
-        husband_id: husbandId ?? null,
-        wife_id: wifeId ?? null,
-      })
-      .select("id")
-      .single();
-    if (error) {
-      warnings.push(`family ${fam.ptr}: ${error.message}`);
-      continue;
-    }
-    famPtrToId.set(fam.ptr, data.id);
+  const childFamilyUpdates: Array<{ childPtr: string; familyId: string }> = [];
+  for (const batch of chunks(parsed.fams, 20)) {
+    await Promise.all(
+      batch.map(async (fam) => {
+        const husbandId = fam.husbandPtr ? ptrToId.get(fam.husbandPtr) : null;
+        const wifeId = fam.wifePtr ? ptrToId.get(fam.wifePtr) : null;
+        const { data, error } = await supabase
+          .from("families")
+          .insert({
+            clan_id: clanId,
+            husband_id: husbandId ?? null,
+            wife_id: wifeId ?? null,
+          })
+          .select("id")
+          .single();
+        if (error) {
+          warnings.push(`family ${fam.ptr}: ${error.message}`);
+          return;
+        }
+        famPtrToId.set(fam.ptr, data.id);
+        for (const childPtr of fam.childPtrs) {
+          if (ptrToId.has(childPtr)) {
+            childFamilyUpdates.push({ childPtr, familyId: data.id });
+          }
+        }
+      }),
+    );
+  }
 
-    // Set birth_family_id on each child
-    for (const childPtr of fam.childPtrs) {
-      const childId = ptrToId.get(childPtr);
-      if (!childId) continue;
-      const { error: upErr } = await supabase
-        .from("persons")
-        .update({ birth_family_id: data.id })
-        .eq("id", childId);
-      if (upErr) {
-        warnings.push(`child ${childPtr}: ${upErr.message}`);
-      }
-    }
+  for (const batch of chunks(childFamilyUpdates, 20)) {
+    await Promise.all(
+      batch.map(async ({ childPtr, familyId }) => {
+        const childId = ptrToId.get(childPtr);
+        if (!childId) return;
+        const { error } = await supabase
+          .from("persons")
+          .update({ birth_family_id: familyId })
+          .eq("id", childId);
+        if (error) {
+          warnings.push(`child ${childPtr}: ${error.message}`);
+        }
+      }),
+    );
   }
 
   return {
@@ -105,6 +139,14 @@ export async function importGedcomIntoClan(
     branchesCreated: branchByName.size,
     warnings,
   };
+}
+
+function chunks<T>(items: T[], size: number): T[][] {
+  const result: T[][] = [];
+  for (let i = 0; i < items.length; i += size) {
+    result.push(items.slice(i, i + size));
+  }
+  return result;
 }
 
 function indiToInsert(

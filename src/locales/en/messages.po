@@ -7644,8 +7644,8 @@ msgid "Gây dựng cơ nghiệp, làm ăn"
 msgstr "Building a livelihood"
 
 #: src/components/GedcomButtons.tsx
-msgid "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ tạo người mới — không hợp nhất với dữ liệu hiện có."
-msgstr "GEDCOM 5.5.1 is the standard for exchanging genealogy data. Importing creates new people — it does not merge with existing data."
+msgid "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế người, gia đình và chi hiện có bằng dữ liệu trong tệp."
+msgstr "GEDCOM 5.5.1 is the standard for exchanging genealogy data. Importing replaces the existing people, families, and branches with the data in the file."
 
 #: src/lib/navModel.tsx
 msgid "GEDCOM, CSV — đem dữ liệu đi hoặc nạp từ phần mềm khác."
@@ -9894,6 +9894,7 @@ msgstr "Could not duplicate"
 msgid "Không nhận được link"
 msgstr "Did not receive a link"
 
+#: src/components/GedcomButtons.tsx
 #: src/components/GedcomButtons.tsx
 #: src/pages/clan/Import.tsx
 msgid "Không nhập được"
@@ -12991,6 +12992,10 @@ msgstr "Public viewers can see"
 msgid "Người xem đề xuất sửa hoặc thêm thông tin — admin duyệt trước khi áp dụng vào gia phả."
 msgstr "Viewers suggest edits or additions — an admin reviews them before they are applied to the family tree."
 
+#: src/components/GedcomButtons.tsx
+msgid "Người, gia đình và chi hiện có sẽ được thay thế bằng dữ liệu trong tệp GEDCOM."
+msgstr "The existing people, families, and branches will be replaced with the data in the GEDCOM file."
+
 #: src/pages/clan/ClanMenu.tsx
 msgid "Người, mộ phần, di sản, hướng dẫn…"
 msgstr "People, graves, heritage, guides…"
@@ -15427,6 +15432,10 @@ msgstr "Name Z → A"
 msgid "Tên, khu vực, người an nghỉ đã mất — không có toạ độ."
 msgstr "Name, area, deceased people resting there — no coordinates."
 
+#: src/components/GedcomButtons.tsx
+msgid "Tệp GEDCOM không có dữ liệu người để nhập."
+msgstr "This GEDCOM file has no people to import."
+
 #: src/lib/festivals.ts
 msgid "Tết Đoan Ngọ"
 msgstr "Dragon Boat Festival (Tết Đoan Ngọ)"
@@ -15622,6 +15631,14 @@ msgstr "Spot a wrong date or name? Tell us so the clan manager can review it."
 #: src/components/BookTextsSection.tsx
 msgid "Thay nội dung đang có bằng mẫu?"
 msgstr "Replace the existing text with the template?"
+
+#: src/components/GedcomButtons.tsx
+msgid "Thay thế"
+msgstr "Replace"
+
+#: src/components/GedcomButtons.tsx
+msgid "Thay thế dữ liệu cây gia phả?"
+msgstr "Replace the family tree data?"
 
 #: src/components/community/MemoryForm.tsx
 msgid "Thấy thông tin trong gia phả bị sai hoặc thiếu? Sửa ô cần sửa — người quản lý dòng họ sẽ đối chiếu rồi mới cập nhật."

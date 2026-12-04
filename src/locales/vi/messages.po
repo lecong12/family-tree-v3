@@ -7644,8 +7644,8 @@ msgid "Gây dựng cơ nghiệp, làm ăn"
 msgstr "Gây dựng cơ nghiệp, làm ăn"
 
 #: src/components/GedcomButtons.tsx
-msgid "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ tạo người mới — không hợp nhất với dữ liệu hiện có."
-msgstr "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ tạo người mới — không hợp nhất với dữ liệu hiện có."
+msgid "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế người, gia đình và chi hiện có bằng dữ liệu trong tệp."
+msgstr "GEDCOM 5.5.1 là chuẩn trao đổi dữ liệu phả hệ. Nhập sẽ thay thế người, gia đình và chi hiện có bằng dữ liệu trong tệp."
 
 #: src/lib/navModel.tsx
 msgid "GEDCOM, CSV — đem dữ liệu đi hoặc nạp từ phần mềm khác."
@@ -9894,6 +9894,7 @@ msgstr "Không nhân bản được"
 msgid "Không nhận được link"
 msgstr "Không nhận được link"
 
+#: src/components/GedcomButtons.tsx
 #: src/components/GedcomButtons.tsx
 #: src/pages/clan/Import.tsx
 msgid "Không nhập được"
@@ -12991,6 +12992,10 @@ msgstr "Người xem công khai được xem"
 msgid "Người xem đề xuất sửa hoặc thêm thông tin — admin duyệt trước khi áp dụng vào gia phả."
 msgstr "Người xem đề xuất sửa hoặc thêm thông tin — admin duyệt trước khi áp dụng vào gia phả."
 
+#: src/components/GedcomButtons.tsx
+msgid "Người, gia đình và chi hiện có sẽ được thay thế bằng dữ liệu trong tệp GEDCOM."
+msgstr "Người, gia đình và chi hiện có sẽ được thay thế bằng dữ liệu trong tệp GEDCOM."
+
 #: src/pages/clan/ClanMenu.tsx
 msgid "Người, mộ phần, di sản, hướng dẫn…"
 msgstr "Người, mộ phần, di sản, hướng dẫn…"
@@ -15427,6 +15432,10 @@ msgstr "Tên Z → A"
 msgid "Tên, khu vực, người an nghỉ đã mất — không có toạ độ."
 msgstr "Tên, khu vực, người an nghỉ đã mất — không có toạ độ."
 
+#: src/components/GedcomButtons.tsx
+msgid "Tệp GEDCOM không có dữ liệu người để nhập."
+msgstr "Tệp GEDCOM không có dữ liệu người để nhập."
+
 #: src/lib/festivals.ts
 msgid "Tết Đoan Ngọ"
 msgstr "Tết Đoan Ngọ"
@@ -15622,6 +15631,14 @@ msgstr "Thấy ngày tháng hay tên chưa đúng? Báo để người quản l�
 #: src/components/BookTextsSection.tsx
 msgid "Thay nội dung đang có bằng mẫu?"
 msgstr "Thay nội dung đang có bằng mẫu?"
+
+#: src/components/GedcomButtons.tsx
+msgid "Thay thế"
+msgstr "Thay thế"
+
+#: src/components/GedcomButtons.tsx
+msgid "Thay thế dữ liệu cây gia phả?"
+msgstr "Thay thế dữ liệu cây gia phả?"
 
 #: src/components/community/MemoryForm.tsx
 msgid "Thấy thông tin trong gia phả bị sai hoặc thiếu? Sửa ô cần sửa — người quản lý dòng họ sẽ đối chiếu rồi mới cập nhật."
