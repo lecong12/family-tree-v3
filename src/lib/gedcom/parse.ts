@@ -285,6 +285,10 @@ function parseIndi(
               record.deathDate = d;
               record.deathDatePrecision = p;
             },
+          }));
+          continue;
+        case "BURI":
+          ({ i } = readEventBlock(lines, i, {
             onPlac: (p) => (record.burialPlace = p),
           }));
           continue;
