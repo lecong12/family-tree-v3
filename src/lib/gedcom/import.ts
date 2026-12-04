@@ -73,7 +73,7 @@ export async function importGedcomIntoClan(
     };
   });
 
-  // Reuse same-named branches already in the clan; only create missing ones.
+  // This import replaces the active directory, so create fresh branch rows.
   const branchNames = [
     ...new Set(
       parsed.indis
@@ -82,25 +82,11 @@ export async function importGedcomIntoClan(
     ),
   ];
   const branchByName = new Map<string, string>();
-  if (branchNames.length) {
-    const { data, error } = await supabase
-      .from("branches")
-      .select("id,name")
-      .eq("clan_id", clanId)
-      .is("deleted_at", null);
-    if (error) throw new Error(`Không đọc được danh sách chi: ${error.message}`);
-    for (const row of data ?? []) {
-      if (branchNames.includes(row.name)) branchByName.set(row.name, row.id);
-    }
-  }
-
-  const branches = branchNames
-    .filter((name) => !branchByName.has(name))
-    .map((name) => {
-      const id = crypto.randomUUID();
-      branchByName.set(name, id);
-      return { id, name };
-    });
+  const branches = branchNames.map((name) => {
+    const id = crypto.randomUUID();
+    branchByName.set(name, id);
+    return { id, name };
+  });
 
   const persons = parsed.indis.map((indi) => ({
     id: ptrToId.get(indi.ptr)!,
