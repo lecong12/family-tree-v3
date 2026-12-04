@@ -8,7 +8,11 @@ vi.mock("@/lib/supabase", () => ({
   supabase: { from: mocks.from },
 }));
 
-import { replaceClanDirectory } from "@/lib/gedcom/import";
+import {
+  importGedcomIntoClan,
+  replaceClanDirectory,
+} from "@/lib/gedcom/import";
+import { parseGedcom } from "@/lib/gedcom/parse";
 
 describe("replaceClanDirectory", () => {
   beforeEach(() => {
@@ -21,6 +25,48 @@ describe("replaceClanDirectory", () => {
         is: vi.fn(() => result),
       };
       return query;
+    });
+  });
+
+  describe("importGedcomIntoClan", () => {
+    it("continues after an individual insert rejects and reports the failure", async () => {
+      let personInsertCount = 0;
+      mocks.from.mockImplementation((table: string) => {
+        const query = {
+          insert: vi.fn(() => query),
+          select: vi.fn(() => query),
+          single: vi.fn(async () => {
+            if (table !== "persons") {
+              return { data: { id: `${table}-1` }, error: null };
+            }
+            const index = personInsertCount++;
+            if (index === 0) throw new Error("network interrupted");
+            return { data: { id: `person-${index}` }, error: null };
+          }),
+          update: vi.fn(() => query),
+          eq: vi.fn(() => query),
+          is: vi.fn(() => query),
+        };
+        return query;
+      });
+
+      const parsed = parseGedcom(
+        [
+          "0 HEAD",
+          "1 SOUR test",
+          "0 @I1@ INDI",
+          "1 NAME First /Person/",
+          "0 @I2@ INDI",
+          "1 NAME Second /Person/",
+          "0 TRLR",
+        ].join("\n"),
+      );
+      const result = await importGedcomIntoClan("clan-1", parsed);
+
+      expect(result.personsCreated).toBe(1);
+      expect(result.warnings).toEqual([
+        "person First Person: network interrupted",
+      ]);
     });
   });
 

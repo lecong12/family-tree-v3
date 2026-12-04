@@ -2,6 +2,8 @@ import { supabase } from "@/lib/supabase";
 
 import type { ParsedGedcom, ParsedIndi } from "./parse";
 
+const IMPORT_CONCURRENCY = 5;
+
 export interface GedcomImportResult {
   personsCreated: number;
   familiesCreated: number;
@@ -52,35 +54,43 @@ export async function importGedcomIntoClan(
   );
   const branchByName = new Map<string, string>();
   for (const name of branchNames) {
-    const { data, error } = await supabase
-      .from("branches")
-      .insert({ clan_id: clanId, name })
-      .select("id")
-      .single();
-    if (error) {
-      warnings.push(`branch "${name}": ${error.message}`);
-      continue;
+    try {
+      const { data, error } = await supabase
+        .from("branches")
+        .insert({ clan_id: clanId, name })
+        .select("id")
+        .single();
+      if (error) {
+        warnings.push(`branch "${name}": ${error.message}`);
+        continue;
+      }
+      branchByName.set(name, data.id);
+    } catch (error) {
+      warnings.push(`branch "${name}": ${errorMessage(error)}`);
     }
-    branchByName.set(name, data.id);
   }
 
   // 2) Create persons. Map GEDCOM pointer → new UUID.
   const ptrToId = new Map<string, string>();
 
-  for (const batch of chunks(parsed.indis, 20)) {
+  for (const batch of chunks(parsed.indis, IMPORT_CONCURRENCY)) {
     await Promise.all(
       batch.map(async (indi) => {
-        const row = indiToInsert(indi, clanId, branchByName);
-        const { data, error } = await supabase
-          .from("persons")
-          .insert(row)
-          .select("id")
-          .single();
-        if (error) {
-          warnings.push(`person ${indi.fullName}: ${error.message}`);
-          return;
+        try {
+          const row = indiToInsert(indi, clanId, branchByName);
+          const { data, error } = await supabase
+            .from("persons")
+            .insert(row)
+            .select("id")
+            .single();
+          if (error) {
+            warnings.push(`person ${indi.fullName}: ${error.message}`);
+            return;
+          }
+          ptrToId.set(indi.ptr, data.id);
+        } catch (error) {
+          warnings.push(`person ${indi.fullName}: ${errorMessage(error)}`);
         }
-        ptrToId.set(indi.ptr, data.id);
       }),
     );
   }
@@ -89,45 +99,53 @@ export async function importGedcomIntoClan(
   //    child's birth_family_id pointer.
   const famPtrToId = new Map<string, string>();
   const childFamilyUpdates: Array<{ childPtr: string; familyId: string }> = [];
-  for (const batch of chunks(parsed.fams, 20)) {
+  for (const batch of chunks(parsed.fams, IMPORT_CONCURRENCY)) {
     await Promise.all(
       batch.map(async (fam) => {
-        const husbandId = fam.husbandPtr ? ptrToId.get(fam.husbandPtr) : null;
-        const wifeId = fam.wifePtr ? ptrToId.get(fam.wifePtr) : null;
-        const { data, error } = await supabase
-          .from("families")
-          .insert({
-            clan_id: clanId,
-            husband_id: husbandId ?? null,
-            wife_id: wifeId ?? null,
-          })
-          .select("id")
-          .single();
-        if (error) {
-          warnings.push(`family ${fam.ptr}: ${error.message}`);
-          return;
-        }
-        famPtrToId.set(fam.ptr, data.id);
-        for (const childPtr of fam.childPtrs) {
-          if (ptrToId.has(childPtr)) {
-            childFamilyUpdates.push({ childPtr, familyId: data.id });
+        try {
+          const husbandId = fam.husbandPtr ? ptrToId.get(fam.husbandPtr) : null;
+          const wifeId = fam.wifePtr ? ptrToId.get(fam.wifePtr) : null;
+          const { data, error } = await supabase
+            .from("families")
+            .insert({
+              clan_id: clanId,
+              husband_id: husbandId ?? null,
+              wife_id: wifeId ?? null,
+            })
+            .select("id")
+            .single();
+          if (error) {
+            warnings.push(`family ${fam.ptr}: ${error.message}`);
+            return;
           }
+          famPtrToId.set(fam.ptr, data.id);
+          for (const childPtr of fam.childPtrs) {
+            if (ptrToId.has(childPtr)) {
+              childFamilyUpdates.push({ childPtr, familyId: data.id });
+            }
+          }
+        } catch (error) {
+          warnings.push(`family ${fam.ptr}: ${errorMessage(error)}`);
         }
       }),
     );
   }
 
-  for (const batch of chunks(childFamilyUpdates, 20)) {
+  for (const batch of chunks(childFamilyUpdates, IMPORT_CONCURRENCY)) {
     await Promise.all(
       batch.map(async ({ childPtr, familyId }) => {
         const childId = ptrToId.get(childPtr);
         if (!childId) return;
-        const { error } = await supabase
-          .from("persons")
-          .update({ birth_family_id: familyId })
-          .eq("id", childId);
-        if (error) {
-          warnings.push(`child ${childPtr}: ${error.message}`);
+        try {
+          const { error } = await supabase
+            .from("persons")
+            .update({ birth_family_id: familyId })
+            .eq("id", childId);
+          if (error) {
+            warnings.push(`child ${childPtr}: ${error.message}`);
+          }
+        } catch (error) {
+          warnings.push(`child ${childPtr}: ${errorMessage(error)}`);
         }
       }),
     );
@@ -147,6 +165,10 @@ function chunks<T>(items: T[], size: number): T[][] {
     result.push(items.slice(i, i + size));
   }
   return result;
+}
+
+function errorMessage(error: unknown): string {
+  return error instanceof Error ? error.message : String(error);
 }
 
 function indiToInsert(

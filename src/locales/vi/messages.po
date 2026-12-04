@@ -215,8 +215,8 @@ msgstr ": tải ảnh lên, bấm \"Chia sẻ\" → \"Bất kỳ ai có liên k�
 
 #. placeholder {0}: res.warnings.length
 #: src/components/GedcomButtons.tsx
-msgid ". Có {0} cảnh báo (xem console)."
-msgstr ". Có {0} cảnh báo (xem console)."
+msgid ". Có {0} cảnh báo."
+msgstr ". Có {0} cảnh báo."
 
 #: src/components/ClanPostCard.tsx
 msgid "· Chờ duyệt"
@@ -15443,6 +15443,12 @@ msgstr "Tên Z → A"
 #: src/components/ShareSectionsCard.tsx
 msgid "Tên, khu vực, người an nghỉ đã mất — không có toạ độ."
 msgstr "Tên, khu vực, người an nghỉ đã mất — không có toạ độ."
+
+#. placeholder {0}: parsed.indis.length
+#. placeholder {1}: clan.max_persons
+#: src/components/GedcomButtons.tsx
+msgid "Tệp có {0} người, vượt giới hạn {1} người của dòng họ. Dữ liệu hiện tại chưa bị thay đổi."
+msgstr "Tệp có {0} người, vượt giới hạn {1} người của dòng họ. Dữ liệu hiện tại chưa bị thay đổi."
 
 #: src/components/GedcomButtons.tsx
 msgid "Tệp GEDCOM không có dữ liệu người để nhập."

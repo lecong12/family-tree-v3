@@ -57,7 +57,7 @@ export function GedcomButtons({ clan }: Props) {
         t`Đã nhập ${res.personsCreated} người, ${res.familiesCreated} gia đình` +
         (res.branchesCreated ? `, ${res.branchesCreated} chi` : "") +
         (res.warnings.length
-          ? t`. Có ${res.warnings.length} cảnh báo (xem console).`
+          ? t`. Có ${res.warnings.length} cảnh báo.`
           : ".");
       setImportMsg(summary);
       setImportWarnings(res.warnings);
@@ -75,7 +75,10 @@ export function GedcomButtons({ clan }: Props) {
       }
     },
     onError: (e) =>
-      toast.error(t`Không nhập được`, { description: (e as Error).message }),
+      toast.error(t`Không nhập được`, {
+        description: (e as Error).message,
+        durationMs: 0,
+      }),
   });
   const importBusy = importM.isPending || preparingImport;
 
@@ -90,6 +93,11 @@ export function GedcomButtons({ clan }: Props) {
       if (parsed.indis.length === 0) {
         throw new Error(t`Tệp GEDCOM không có dữ liệu người để nhập.`);
       }
+      if (parsed.indis.length > clan.max_persons) {
+        throw new Error(
+          t`Tệp có ${parsed.indis.length} người, vượt giới hạn ${clan.max_persons} người của dòng họ. Dữ liệu hiện tại chưa bị thay đổi.`,
+        );
+      }
 
       const ok = await confirm({
         title: t`Thay thế dữ liệu cây gia phả?`,
@@ -99,7 +107,10 @@ export function GedcomButtons({ clan }: Props) {
       });
       if (ok) importM.mutate(parsed);
     } catch (e) {
-      toast.error(t`Không nhập được`, { description: (e as Error).message });
+      toast.error(t`Không nhập được`, {
+        description: (e as Error).message,
+        durationMs: 0,
+      });
     } finally {
       setPreparingImport(false);
     }
