@@ -104,7 +104,7 @@ describe("importGedcomIntoClan", () => {
     });
     const conflictingGedcom = validGedcom
       .replace("1 FAMC @F1@", "1 FAMC @F2@")
-      .replace("0 TRLR", "0 @F2@ FAM\\n0 TRLR");
+      .replace("0 TRLR", "0 @F2@ FAM\n0 TRLR");
     const parsed = parseGedcom(conflictingGedcom);
 
     const result = await importGedcomIntoClan("clan-1", parsed);
