@@ -101,9 +101,12 @@ export async function importGedcomIntoClan(
     branch_id: indi.branchName
       ? branchByName.get(indi.branchName.trim()) ?? null
       : null,
+    // FAM.CHIL is authoritative when an INDI.FAMC pointer disagrees.
+    // inspectGedcom reports the mismatch and the import must follow the
+    // same precedence to avoid attaching a child to the wrong birth family.
     birth_family_id:
-      (indi.famcPtr ? famPtrToId.get(indi.famcPtr) : null) ??
       childToFamily.get(indi.ptr) ??
+      (indi.famcPtr ? famPtrToId.get(indi.famcPtr) : null) ??
       null,
   }));
 

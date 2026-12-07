@@ -93,6 +93,35 @@ describe("importGedcomIntoClan", () => {
     });
   });
 
+  it("prefers FAM.CHIL over a conflicting INDI.FAMC pointer", async () => {
+    mocks.rpc.mockResolvedValue({
+      data: {
+        imported_persons: 3,
+        imported_families: 2,
+        imported_branches: 0,
+      },
+      error: null,
+    });
+    const conflictingGedcom = validGedcom
+      .replace("1 FAMC @F1@", "1 FAMC @F2@")
+      .replace("0 TRLR", "0 @F2@ FAM\\n0 TRLR");
+    const parsed = parseGedcom(conflictingGedcom);
+
+    const result = await importGedcomIntoClan("clan-1", parsed);
+    const [, args] = mocks.rpc.mock.calls[0];
+    const child = args.payload.persons.find(
+      (person: { full_name: string }) => person.full_name === "Nguyen Van C",
+    );
+    const familyFromChild = args.payload.families.find(
+      (family: { husband_id: string | null; wife_id: string | null }) =>
+        family.husband_id !== null && family.wife_id !== null,
+    );
+
+    expect(child.birth_family_id).toBe(familyFromChild.id);
+    expect(result.familiesCreated).toBe(2);
+    expect(result.warnings.some((warning) => warning.includes("FAMC/CHIL"))).toBe(true);
+  });
+
   it("does not call the database when the GEDCOM graph is invalid", async () => {
     const parsed = parseGedcom([
       "0 HEAD",
